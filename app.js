@@ -22,6 +22,8 @@ const CHIPPY_SYSTEM =
 // Reserved RAM is the GGUF size plus the f16 K+V cache at nCtx plus 80 MB of runtime.
 // Cache bytes = nCtx * 2 * layers * kvHeads * headDim * 2, except Gemma 3, where 22
 // layers keep a 512-token sliding window and every 6th layer keeps the full window.
+// DeepSeek V4 Pro is hybrid: 8 full-attention layers use that cache, and 24 linear
+// layers add a fixed f32 state (50.25 MiB) that does not grow with context.
 function chatModel(spec) {
   return {
     temperature: 0.7,
@@ -119,6 +121,16 @@ const MODELS = [
     url: "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
     ramMb: 2453.8,
     nCtx: 4096,
+  }),
+  chatModel({
+    id: "deepseek-v4-pro-4b",
+    name: "DeepSeek V4 Pro 4B Q4",
+    url: "https://huggingface.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF/resolve/main/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic.Q4_K_M.gguf",
+    ramMb: 2912.7,
+    nCtx: 4096,
+    topK: 20,
+    topP: 0.8,
+    thinkingKey: "enable_thinking",
   }),
 ];
 
