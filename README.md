@@ -50,7 +50,7 @@ The model list is ordered by reserved memory: file size, plus the f16 key/value 
 - Qwen3 1.7B Q4, 4096 context, ~1.5 GB
 - SmolLM2 1.7B Instruct Q4, 4096 context, ~1.8 GB
 - Llama 3.2 3B Instruct Q4, 4096 context, ~2.4 GB
-- DeepSeek V4 Pro 4B Q4, 4096 context, ~2.8 GB
+- DeepSeek V4 Pro 4B Q4, 4096 context, ~2.8 GB. Chrome and Edge run it on the GPU. Firefox stays on the CPU.
 
 ## Chat
 

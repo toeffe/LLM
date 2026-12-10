@@ -131,6 +131,8 @@ const MODELS = [
     topK: 20,
     topP: 0.8,
     thinkingKey: "enable_thinking",
+    // 4B hybrid is too slow on CPU WASM. Chromium WebGPU runs the matmuls and the linear layers.
+    gpu: true,
   }),
 ];
 
@@ -170,6 +172,18 @@ let loading = false;
 let abort = null;
 let runId = 0;
 let activeId = MODELS[0].id;
+let usingGpu = false;
+
+// Firefox in this runtime polls WebGPU about every 100 ms, which is slower than the CPU.
+function gpuLayerCount(model) {
+  if (!model.gpu || !navigator.gpu) return 0;
+  if (/Firefox\//.test(navigator.userAgent)) return 0;
+  return 999;
+}
+
+function readyStatus() {
+  return usingGpu ? "Ready · GPU" : "Ready";
+}
 
 function modelById(id) {
   return MODELS.find((model) => model.id === id) || MODELS[0];
@@ -546,7 +560,7 @@ async function speakLoop(run) {
     if (speechRun === run) speechRun = null;
     syncInterrupt();
     if (!run.cancelled && !generating && statusEl.textContent === "Speaking…") {
-      setStatus("Ready", "ready");
+      setStatus(readyStatus(), "ready");
     }
   }
 }
@@ -742,7 +756,7 @@ function openSavedChat(id) {
   restoreChat(chat);
   if (!loading && wllama) {
     setReady(true);
-    setStatus(`Ready`, "ready");
+    setStatus(readyStatus(), "ready");
   }
 }
 
@@ -810,6 +824,7 @@ async function boot(model) {
   loading = true;
   generating = false;
   abort = null;
+  usingGpu = false;
   setReady(false);
   sendBtn.disabled = true;
   clearBtn.disabled = true;
@@ -826,16 +841,16 @@ async function boot(model) {
     }
     if (myLoad !== runId) return;
     setStatus("Loading WASM…");
-    const engine = new Wllama({ default: wasmUrl });
+    const layers = gpuLayerCount(model);
+    let onGpu = layers > 0;
+    let engine = new Wllama({ default: wasmUrl });
     wllama = engine;
-    setStatus(`Loading ${model.name} (${formatRam(model.ramMb)})…`);
-    await engine.loadModelFromUrl(model.url, {
+    const loadOptions = (nGpu) => ({
       n_ctx: model.nCtx,
       n_batch: 512,
       n_ubatch: 512,
       n_parallel: 1,
-      // WebGPU here cannot run flash attention, so each token waits on a CPU/GPU split.
-      n_gpu_layers: 0,
+      n_gpu_layers: nGpu,
       n_threads: navigator.hardwareConcurrency || 4,
       flash_attn: true,
       reasoning: false,
@@ -846,6 +861,24 @@ async function boot(model) {
         setStatus(`Loading ${model.name} (${formatRam(model.ramMb)})… ${pct}%`);
       },
     });
+    try {
+      setStatus(`Loading ${model.name} (${formatRam(model.ramMb)})…`);
+      await engine.loadModelFromUrl(model.url, loadOptions(layers));
+    } catch (gpuErr) {
+      if (layers === 0 || myLoad !== runId) throw gpuErr;
+      onGpu = false;
+      console.warn(gpuErr);
+      try {
+        await engine.exit();
+      } catch (err) {
+        console.warn(err);
+      }
+      if (myLoad !== runId) return;
+      engine = new Wllama({ default: wasmUrl });
+      wllama = engine;
+      setStatus("GPU load failed, using CPU…");
+      await engine.loadModelFromUrl(model.url, loadOptions(0));
+    }
     if (myLoad !== runId || wllama !== engine) {
       try {
         await engine.exit();
@@ -854,8 +887,9 @@ async function boot(model) {
       }
       return;
     }
+    usingGpu = onGpu;
     progressWrap.classList.remove("visible");
-    setStatus(`Ready`, "ready");
+    setStatus(readyStatus(), "ready");
     loading = false;
     setReady(true);
     if (pendingChat && pendingChat.modelId === model.id) {
@@ -962,7 +996,7 @@ async function send() {
       addMessage("system", "No reply.");
     }
     if (voice && !voice.finished && !voice.cancelled) setStatus("Speaking…");
-    else setStatus(`Ready`, "ready");
+    else setStatus(readyStatus(), "ready");
   } catch (err) {
     if (voice && !voice.cancelled) stopSpeech();
     if (myRun !== runId) return;
@@ -973,7 +1007,7 @@ async function send() {
         assistantDiv.remove();
         dropLastUserBubble();
       }
-      setStatus(`Ready`, "ready");
+      setStatus(readyStatus(), "ready");
     } else {
       console.error(err);
       messages.pop();
@@ -1018,7 +1052,7 @@ function clearChat() {
   updateContext();
   if (!loading && wllama) {
     setReady(true);
-    setStatus(`Ready`, "ready");
+    setStatus(readyStatus(), "ready");
   }
 }
 
@@ -1088,7 +1122,7 @@ sendBtn.addEventListener("click", () => {
 
 interruptBtn.addEventListener("click", () => {
   stopSpeech();
-  if (!generating) setStatus("Ready", "ready");
+  if (!generating) setStatus(readyStatus(), "ready");
 });
 
 inputEl.addEventListener("keydown", (event) => {
