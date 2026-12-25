@@ -1,0 +1,47 @@
+{
+  "paradee": {
+    "repo": "https://github.com/sahilmahendrakar/paradee",
+    "commit": "2de547e45da92840a636c499eb0782e988be1e47",
+    "package_version": "1.3.1",
+    "student_baseline": "sahilmahendrakar/Paradee-8M-v1.3",
+    "student_hf_sha": "b569f5efb789af5ba643a44af348427242ceb784"
+  },
+  "kokoro_teacher": {
+    "repo": "hexgrad/Kokoro-82M",
+    "note": "Frozen Kokoro has no Danish voice. Danish teacher must be a Kokoro-compatible fine-tune."
+  },
+  "kikiri_tts": {
+    "repo": "https://github.com/semidark/kikiri-tts",
+    "commit": "a12d0410e89841e6f3c09958ae5c072f90ae1d49",
+    "note": "Community Kokoro fine-tune recipe. Inspect after clone; do not assume German configs transfer unchanged."
+  },
+  "coral_tts": {
+    "repo": "CoRal-project/coral-tts",
+    "revision": "3dd07186e806fdc3931a3d17b4a16373b2a81e8a",
+    "license": "cc0-1.0",
+    "rows": 18863,
+    "speakers_verified_on_revision": {
+      "mic": {"start_row": 0, "end_row": 9696, "count": 9697},
+      "nic": {"start_row": 9697, "end_row": 18862, "count": 9166}
+    }
+  },
+  "roest_v3_chatterbox_500m": {
+    "repo": "CoRal-project/roest-v3-chatterbox-500m",
+    "role": "evaluation baseline only"
+  },
+  "danish_asr": {
+    "preferred": [
+      "CoRal-project/roest-v3-whisper-1.5b",
+      "syvai/hviske-v5.3"
+    ]
+  },
+  "environment": {
+    "assignment_python": "3.11.7",
+    "upstream_training_requires_python": ">=3.12",
+    "gpu": "NVIDIA GeForce RTX 4090 24564 MiB",
+    "driver": "621.40",
+    "cuda_umd": "13.5",
+    "nvcc": "12.9",
+    "espeak_ng": "1.52.0"
+  }
+}
