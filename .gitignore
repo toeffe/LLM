@@ -5,8 +5,15 @@ danish-paradee/data/raw/
 danish-paradee/data/processed/
 danish-paradee/data/hf-cache/
 danish-paradee/data/teacher/
+danish-paradee/data/frontend/python_ids.json
+danish-paradee/teacher/StyleTTS2/
+danish-paradee/teacher/monotonic_align/
 danish-paradee/data/listen/
 danish-paradee/**/.venv/
+danish-paradee/.venv-train/
+danish-paradee/node_modules/
+danish-paradee/package-lock.json
+danish-paradee/package.json
 danish-paradee/**/checkpoints/
 danish-paradee/**/*.pt
 danish-paradee/**/*.pth

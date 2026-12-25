@@ -1,0 +1,1044 @@
+{
+  "voice": "da",
+  "espeak": "C:\\Program Files\\eSpeak NG\\espeak-ng.exe",
+  "transcripts": 9556,
+  "map": {
+    "?": "ʔ",
+    "ε": "ɛ",
+    "g": "ɡ"
+  },
+  "probes": [
+    {
+      "text": "Hej",
+      "raw": "hˈ?ɑj",
+      "mapped": "hˈʔɑj",
+      "codepoints": [
+        "U+0068",
+        "U+02C8",
+        "U+003F",
+        "U+0251",
+        "U+006A"
+      ]
+    },
+    {
+      "text": "hjælpe",
+      "raw": "jˈεlpə",
+      "mapped": "jˈɛlpə",
+      "codepoints": [
+        "U+006A",
+        "U+02C8",
+        "U+03B5",
+        "U+006C",
+        "U+0070",
+        "U+0259"
+      ]
+    },
+    {
+      "text": "hundrede",
+      "raw": "hˈʔunɐ̯ʌðə",
+      "mapped": "hˈʔunɐ̯ʌðə",
+      "codepoints": [
+        "U+0068",
+        "U+02C8",
+        "U+0294",
+        "U+0075",
+        "U+006E",
+        "U+0250",
+        "U+032F",
+        "U+028C",
+        "U+00F0",
+        "U+0259"
+      ]
+    },
+    {
+      "text": "rødgrød med fløde",
+      "raw": "ʁˈʔœðɡʁʔœð mεð flˈœðə",
+      "mapped": "ʁˈʔœðɡʁʔœð mɛð flˈœðə",
+      "codepoints": [
+        "U+0281",
+        "U+02C8",
+        "U+0294",
+        "U+0153",
+        "U+00F0",
+        "U+0261",
+        "U+0281",
+        "U+0294",
+        "U+0153",
+        "U+00F0",
+        "U+0020",
+        "U+006D",
+        "U+03B5",
+        "U+00F0",
+        "U+0020",
+        "U+0066",
+        "U+006C",
+        "U+02C8",
+        "U+0153",
+        "U+00F0",
+        "U+0259"
+      ]
+    },
+    {
+      "text": "stød",
+      "raw": "stˈʔœð",
+      "mapped": "stˈʔœð",
+      "codepoints": [
+        "U+0073",
+        "U+0074",
+        "U+02C8",
+        "U+0294",
+        "U+0153",
+        "U+00F0"
+      ]
+    },
+    {
+      "text": "København",
+      "raw": "kœbənhˈɑwn",
+      "mapped": "kœbənhˈɑwn",
+      "codepoints": [
+        "U+006B",
+        "U+0153",
+        "U+0062",
+        "U+0259",
+        "U+006E",
+        "U+0068",
+        "U+02C8",
+        "U+0251",
+        "U+0077",
+        "U+006E"
+      ]
+    },
+    {
+      "text": "26 rigtige.",
+      "raw": "sˈεɡsʌtˈyːʔu ʁˈʔeɡtˌʔiə",
+      "mapped": "sˈɛɡsʌtˈyːʔu ʁˈʔeɡtˌʔiə",
+      "codepoints": [
+        "U+0073",
+        "U+02C8",
+        "U+03B5",
+        "U+0261",
+        "U+0073",
+        "U+028C",
+        "U+0074",
+        "U+02C8",
+        "U+0079",
+        "U+02D0",
+        "U+0294",
+        "U+0075",
+        "U+0020",
+        "U+0281",
+        "U+02C8",
+        "U+0294",
+        "U+0065",
+        "U+0261",
+        "U+0074",
+        "U+02CC",
+        "U+0294",
+        "U+0069",
+        "U+0259"
+      ]
+    }
+  ],
+  "raw_symbols": [
+    {
+      "char": " ",
+      "codepoint": "U+0020",
+      "name": "SPACE",
+      "count": 114483,
+      "in_vocab": true
+    },
+    {
+      "char": "ˈ",
+      "codepoint": "U+02C8",
+      "name": "MODIFIER LETTER VERTICAL LINE",
+      "count": 86919,
+      "in_vocab": true
+    },
+    {
+      "char": "ʔ",
+      "codepoint": "U+0294",
+      "name": "LATIN LETTER GLOTTAL STOP",
+      "count": 84344,
+      "in_vocab": true
+    },
+    {
+      "char": "n",
+      "codepoint": "U+006E",
+      "name": "LATIN SMALL LETTER N",
+      "count": 42698,
+      "in_vocab": true
+    },
+    {
+      "char": "s",
+      "codepoint": "U+0073",
+      "name": "LATIN SMALL LETTER S",
+      "count": 38959,
+      "in_vocab": true
+    },
+    {
+      "char": "ʌ",
+      "codepoint": "U+028C",
+      "name": "LATIN SMALL LETTER TURNED V",
+      "count": 35755,
+      "in_vocab": true
+    },
+    {
+      "char": "ə",
+      "codepoint": "U+0259",
+      "name": "LATIN SMALL LETTER SCHWA",
+      "count": 35621,
+      "in_vocab": true
+    },
+    {
+      "char": "e",
+      "codepoint": "U+0065",
+      "name": "LATIN SMALL LETTER E",
+      "count": 33509,
+      "in_vocab": true
+    },
+    {
+      "char": "t",
+      "codepoint": "U+0074",
+      "name": "LATIN SMALL LETTER T",
+      "count": 30867,
+      "in_vocab": true
+    },
+    {
+      "char": "l",
+      "codepoint": "U+006C",
+      "name": "LATIN SMALL LETTER L",
+      "count": 30467,
+      "in_vocab": true
+    },
+    {
+      "char": "a",
+      "codepoint": "U+0061",
+      "name": "LATIN SMALL LETTER A",
+      "count": 28342,
+      "in_vocab": true
+    },
+    {
+      "char": "i",
+      "codepoint": "U+0069",
+      "name": "LATIN SMALL LETTER I",
+      "count": 23116,
+      "in_vocab": true
+    },
+    {
+      "char": "ˌ",
+      "codepoint": "U+02CC",
+      "name": "MODIFIER LETTER LOW VERTICAL LINE",
+      "count": 20675,
+      "in_vocab": true
+    },
+    {
+      "char": "d",
+      "codepoint": "U+0064",
+      "name": "LATIN SMALL LETTER D",
+      "count": 20151,
+      "in_vocab": true
+    },
+    {
+      "char": "m",
+      "codepoint": "U+006D",
+      "name": "LATIN SMALL LETTER M",
+      "count": 18327,
+      "in_vocab": true
+    },
+    {
+      "char": "k",
+      "codepoint": "U+006B",
+      "name": "LATIN SMALL LETTER K",
+      "count": 17734,
+      "in_vocab": true
+    },
+    {
+      "char": "ε",
+      "codepoint": "U+03B5",
+      "name": "GREEK SMALL LETTER EPSILON",
+      "count": 17693,
+      "in_vocab": false
+    },
+    {
+      "char": "ð",
+      "codepoint": "U+00F0",
+      "name": "LATIN SMALL LETTER ETH",
+      "count": 17463,
+      "in_vocab": true
+    },
+    {
+      "char": "ɑ",
+      "codepoint": "U+0251",
+      "name": "LATIN SMALL LETTER ALPHA",
+      "count": 15570,
+      "in_vocab": true
+    },
+    {
+      "char": "f",
+      "codepoint": "U+0066",
+      "name": "LATIN SMALL LETTER F",
+      "count": 13770,
+      "in_vocab": true
+    },
+    {
+      "char": "ɐ",
+      "codepoint": "U+0250",
+      "name": "LATIN SMALL LETTER TURNED A",
+      "count": 13417,
+      "in_vocab": true
+    },
+    {
+      "char": "̯",
+      "codepoint": "U+032F",
+      "name": "COMBINING INVERTED BREVE BELOW",
+      "count": 13416,
+      "in_vocab": false
+    },
+    {
+      "char": "ɒ",
+      "codepoint": "U+0252",
+      "name": "LATIN SMALL LETTER TURNED ALPHA",
+      "count": 13340,
+      "in_vocab": true
+    },
+    {
+      "char": "ʁ",
+      "codepoint": "U+0281",
+      "name": "LATIN LETTER SMALL CAPITAL INVERTED R",
+      "count": 12762,
+      "in_vocab": true
+    },
+    {
+      "char": "u",
+      "codepoint": "U+0075",
+      "name": "LATIN SMALL LETTER U",
+      "count": 12132,
+      "in_vocab": true
+    },
+    {
+      "char": "b",
+      "codepoint": "U+0062",
+      "name": "LATIN SMALL LETTER B",
+      "count": 10987,
+      "in_vocab": true
+    },
+    {
+      "char": "ʋ",
+      "codepoint": "U+028B",
+      "name": "LATIN SMALL LETTER V WITH HOOK",
+      "count": 10867,
+      "in_vocab": true
+    },
+    {
+      "char": "o",
+      "codepoint": "U+006F",
+      "name": "LATIN SMALL LETTER O",
+      "count": 10599,
+      "in_vocab": true
+    },
+    {
+      "char": "p",
+      "codepoint": "U+0070",
+      "name": "LATIN SMALL LETTER P",
+      "count": 9752,
+      "in_vocab": true
+    },
+    {
+      "char": "h",
+      "codepoint": "U+0068",
+      "name": "LATIN SMALL LETTER H",
+      "count": 8881,
+      "in_vocab": true
+    },
+    {
+      "char": "j",
+      "codepoint": "U+006A",
+      "name": "LATIN SMALL LETTER J",
+      "count": 8622,
+      "in_vocab": true
+    },
+    {
+      "char": "?",
+      "codepoint": "U+003F",
+      "name": "QUESTION MARK",
+      "count": 8502,
+      "in_vocab": true
+    },
+    {
+      "char": "ɡ",
+      "codepoint": "U+0261",
+      "name": "LATIN SMALL LETTER SCRIPT G",
+      "count": 7788,
+      "in_vocab": true
+    },
+    {
+      "char": "ɛ",
+      "codepoint": "U+025B",
+      "name": "LATIN SMALL LETTER OPEN E",
+      "count": 6999,
+      "in_vocab": true
+    },
+    {
+      "char": "œ",
+      "codepoint": "U+0153",
+      "name": "LATIN SMALL LIGATURE OE",
+      "count": 6059,
+      "in_vocab": true
+    },
+    {
+      "char": "ŋ",
+      "codepoint": "U+014B",
+      "name": "LATIN SMALL LETTER ENG",
+      "count": 5789,
+      "in_vocab": true
+    },
+    {
+      "char": "w",
+      "codepoint": "U+0077",
+      "name": "LATIN SMALL LETTER W",
+      "count": 5177,
+      "in_vocab": true
+    },
+    {
+      "char": "y",
+      "codepoint": "U+0079",
+      "name": "LATIN SMALL LETTER Y",
+      "count": 4437,
+      "in_vocab": true
+    },
+    {
+      "char": "ː",
+      "codepoint": "U+02D0",
+      "name": "MODIFIER LETTER TRIANGULAR COLON",
+      "count": 2361,
+      "in_vocab": true
+    },
+    {
+      "char": "ʃ",
+      "codepoint": "U+0283",
+      "name": "LATIN SMALL LETTER ESH",
+      "count": 2230,
+      "in_vocab": true
+    },
+    {
+      "char": "(",
+      "codepoint": "U+0028",
+      "name": "LEFT PARENTHESIS",
+      "count": 1586,
+      "in_vocab": true
+    },
+    {
+      "char": ")",
+      "codepoint": "U+0029",
+      "name": "RIGHT PARENTHESIS",
+      "count": 1586,
+      "in_vocab": true
+    },
+    {
+      "char": "ɔ",
+      "codepoint": "U+0254",
+      "name": "LATIN SMALL LETTER OPEN O",
+      "count": 649,
+      "in_vocab": true
+    },
+    {
+      "char": "ɪ",
+      "codepoint": "U+026A",
+      "name": "LATIN LETTER SMALL CAPITAL I",
+      "count": 620,
+      "in_vocab": true
+    },
+    {
+      "char": "ʒ",
+      "codepoint": "U+0292",
+      "name": "LATIN SMALL LETTER EZH",
+      "count": 268,
+      "in_vocab": true
+    },
+    {
+      "char": "ɾ",
+      "codepoint": "U+027E",
+      "name": "LATIN SMALL LETTER R WITH FISHHOOK",
+      "count": 257,
+      "in_vocab": true
+    },
+    {
+      "char": "ɜ",
+      "codepoint": "U+025C",
+      "name": "LATIN SMALL LETTER REVERSED OPEN E",
+      "count": 82,
+      "in_vocab": true
+    },
+    {
+      "char": "-",
+      "codepoint": "U+002D",
+      "name": "HYPHEN-MINUS",
+      "count": 79,
+      "in_vocab": false
+    },
+    {
+      "char": "ɹ",
+      "codepoint": "U+0279",
+      "name": "LATIN SMALL LETTER TURNED R",
+      "count": 41,
+      "in_vocab": true
+    },
+    {
+      "char": "ʊ",
+      "codepoint": "U+028A",
+      "name": "LATIN SMALL LETTER UPSILON",
+      "count": 31,
+      "in_vocab": true
+    },
+    {
+      "char": "θ",
+      "codepoint": "U+03B8",
+      "name": "GREEK SMALL LETTER THETA",
+      "count": 28,
+      "in_vocab": true
+    },
+    {
+      "char": "z",
+      "codepoint": "U+007A",
+      "name": "LATIN SMALL LETTER Z",
+      "count": 23,
+      "in_vocab": true
+    },
+    {
+      "char": "ɟ",
+      "codepoint": "U+025F",
+      "name": "LATIN SMALL LETTER DOTLESS J WITH STROKE",
+      "count": 9,
+      "in_vocab": true
+    },
+    {
+      "char": "v",
+      "codepoint": "U+0076",
+      "name": "LATIN SMALL LETTER V",
+      "count": 9,
+      "in_vocab": true
+    },
+    {
+      "char": "x",
+      "codepoint": "U+0078",
+      "name": "LATIN SMALL LETTER X",
+      "count": 4,
+      "in_vocab": true
+    },
+    {
+      "char": "r",
+      "codepoint": "U+0072",
+      "name": "LATIN SMALL LETTER R",
+      "count": 3,
+      "in_vocab": true
+    },
+    {
+      "char": "ɲ",
+      "codepoint": "U+0272",
+      "name": "LATIN SMALL LETTER N WITH LEFT HOOK",
+      "count": 2,
+      "in_vocab": true
+    },
+    {
+      "char": "̃",
+      "codepoint": "U+0303",
+      "name": "COMBINING TILDE",
+      "count": 2,
+      "in_vocab": true
+    },
+    {
+      "char": "β",
+      "codepoint": "U+03B2",
+      "name": "GREEK SMALL LETTER BETA",
+      "count": 1,
+      "in_vocab": true
+    },
+    {
+      "char": "̩",
+      "codepoint": "U+0329",
+      "name": "COMBINING VERTICAL LINE BELOW",
+      "count": 1,
+      "in_vocab": false
+    },
+    {
+      "char": "ø",
+      "codepoint": "U+00F8",
+      "name": "LATIN SMALL LETTER O WITH STROKE",
+      "count": 1,
+      "in_vocab": true
+    }
+  ],
+  "mapped_symbols": [
+    {
+      "char": " ",
+      "codepoint": "U+0020",
+      "name": "SPACE",
+      "count": 114483,
+      "in_vocab": true
+    },
+    {
+      "char": "ʔ",
+      "codepoint": "U+0294",
+      "name": "LATIN LETTER GLOTTAL STOP",
+      "count": 92846,
+      "in_vocab": true
+    },
+    {
+      "char": "ˈ",
+      "codepoint": "U+02C8",
+      "name": "MODIFIER LETTER VERTICAL LINE",
+      "count": 86919,
+      "in_vocab": true
+    },
+    {
+      "char": "n",
+      "codepoint": "U+006E",
+      "name": "LATIN SMALL LETTER N",
+      "count": 42698,
+      "in_vocab": true
+    },
+    {
+      "char": "s",
+      "codepoint": "U+0073",
+      "name": "LATIN SMALL LETTER S",
+      "count": 38959,
+      "in_vocab": true
+    },
+    {
+      "char": "ʌ",
+      "codepoint": "U+028C",
+      "name": "LATIN SMALL LETTER TURNED V",
+      "count": 35755,
+      "in_vocab": true
+    },
+    {
+      "char": "ə",
+      "codepoint": "U+0259",
+      "name": "LATIN SMALL LETTER SCHWA",
+      "count": 35621,
+      "in_vocab": true
+    },
+    {
+      "char": "e",
+      "codepoint": "U+0065",
+      "name": "LATIN SMALL LETTER E",
+      "count": 33509,
+      "in_vocab": true
+    },
+    {
+      "char": "t",
+      "codepoint": "U+0074",
+      "name": "LATIN SMALL LETTER T",
+      "count": 30867,
+      "in_vocab": true
+    },
+    {
+      "char": "l",
+      "codepoint": "U+006C",
+      "name": "LATIN SMALL LETTER L",
+      "count": 30467,
+      "in_vocab": true
+    },
+    {
+      "char": "a",
+      "codepoint": "U+0061",
+      "name": "LATIN SMALL LETTER A",
+      "count": 28342,
+      "in_vocab": true
+    },
+    {
+      "char": "ɛ",
+      "codepoint": "U+025B",
+      "name": "LATIN SMALL LETTER OPEN E",
+      "count": 24692,
+      "in_vocab": true
+    },
+    {
+      "char": "i",
+      "codepoint": "U+0069",
+      "name": "LATIN SMALL LETTER I",
+      "count": 23116,
+      "in_vocab": true
+    },
+    {
+      "char": "ˌ",
+      "codepoint": "U+02CC",
+      "name": "MODIFIER LETTER LOW VERTICAL LINE",
+      "count": 20675,
+      "in_vocab": true
+    },
+    {
+      "char": "d",
+      "codepoint": "U+0064",
+      "name": "LATIN SMALL LETTER D",
+      "count": 20151,
+      "in_vocab": true
+    },
+    {
+      "char": "m",
+      "codepoint": "U+006D",
+      "name": "LATIN SMALL LETTER M",
+      "count": 18327,
+      "in_vocab": true
+    },
+    {
+      "char": "k",
+      "codepoint": "U+006B",
+      "name": "LATIN SMALL LETTER K",
+      "count": 17734,
+      "in_vocab": true
+    },
+    {
+      "char": "ð",
+      "codepoint": "U+00F0",
+      "name": "LATIN SMALL LETTER ETH",
+      "count": 17463,
+      "in_vocab": true
+    },
+    {
+      "char": "ɑ",
+      "codepoint": "U+0251",
+      "name": "LATIN SMALL LETTER ALPHA",
+      "count": 15570,
+      "in_vocab": true
+    },
+    {
+      "char": "f",
+      "codepoint": "U+0066",
+      "name": "LATIN SMALL LETTER F",
+      "count": 13770,
+      "in_vocab": true
+    },
+    {
+      "char": "ɐ",
+      "codepoint": "U+0250",
+      "name": "LATIN SMALL LETTER TURNED A",
+      "count": 13417,
+      "in_vocab": true
+    },
+    {
+      "char": "̯",
+      "codepoint": "U+032F",
+      "name": "COMBINING INVERTED BREVE BELOW",
+      "count": 13416,
+      "in_vocab": false
+    },
+    {
+      "char": "ɒ",
+      "codepoint": "U+0252",
+      "name": "LATIN SMALL LETTER TURNED ALPHA",
+      "count": 13340,
+      "in_vocab": true
+    },
+    {
+      "char": "ʁ",
+      "codepoint": "U+0281",
+      "name": "LATIN LETTER SMALL CAPITAL INVERTED R",
+      "count": 12762,
+      "in_vocab": true
+    },
+    {
+      "char": "u",
+      "codepoint": "U+0075",
+      "name": "LATIN SMALL LETTER U",
+      "count": 12132,
+      "in_vocab": true
+    },
+    {
+      "char": "b",
+      "codepoint": "U+0062",
+      "name": "LATIN SMALL LETTER B",
+      "count": 10987,
+      "in_vocab": true
+    },
+    {
+      "char": "ʋ",
+      "codepoint": "U+028B",
+      "name": "LATIN SMALL LETTER V WITH HOOK",
+      "count": 10867,
+      "in_vocab": true
+    },
+    {
+      "char": "o",
+      "codepoint": "U+006F",
+      "name": "LATIN SMALL LETTER O",
+      "count": 10599,
+      "in_vocab": true
+    },
+    {
+      "char": "p",
+      "codepoint": "U+0070",
+      "name": "LATIN SMALL LETTER P",
+      "count": 9752,
+      "in_vocab": true
+    },
+    {
+      "char": "h",
+      "codepoint": "U+0068",
+      "name": "LATIN SMALL LETTER H",
+      "count": 8881,
+      "in_vocab": true
+    },
+    {
+      "char": "j",
+      "codepoint": "U+006A",
+      "name": "LATIN SMALL LETTER J",
+      "count": 8622,
+      "in_vocab": true
+    },
+    {
+      "char": "ɡ",
+      "codepoint": "U+0261",
+      "name": "LATIN SMALL LETTER SCRIPT G",
+      "count": 7788,
+      "in_vocab": true
+    },
+    {
+      "char": "œ",
+      "codepoint": "U+0153",
+      "name": "LATIN SMALL LIGATURE OE",
+      "count": 6059,
+      "in_vocab": true
+    },
+    {
+      "char": "ŋ",
+      "codepoint": "U+014B",
+      "name": "LATIN SMALL LETTER ENG",
+      "count": 5789,
+      "in_vocab": true
+    },
+    {
+      "char": "w",
+      "codepoint": "U+0077",
+      "name": "LATIN SMALL LETTER W",
+      "count": 5177,
+      "in_vocab": true
+    },
+    {
+      "char": "y",
+      "codepoint": "U+0079",
+      "name": "LATIN SMALL LETTER Y",
+      "count": 4437,
+      "in_vocab": true
+    },
+    {
+      "char": "ː",
+      "codepoint": "U+02D0",
+      "name": "MODIFIER LETTER TRIANGULAR COLON",
+      "count": 2361,
+      "in_vocab": true
+    },
+    {
+      "char": "ʃ",
+      "codepoint": "U+0283",
+      "name": "LATIN SMALL LETTER ESH",
+      "count": 2230,
+      "in_vocab": true
+    },
+    {
+      "char": "(",
+      "codepoint": "U+0028",
+      "name": "LEFT PARENTHESIS",
+      "count": 1586,
+      "in_vocab": true
+    },
+    {
+      "char": ")",
+      "codepoint": "U+0029",
+      "name": "RIGHT PARENTHESIS",
+      "count": 1586,
+      "in_vocab": true
+    },
+    {
+      "char": "ɔ",
+      "codepoint": "U+0254",
+      "name": "LATIN SMALL LETTER OPEN O",
+      "count": 649,
+      "in_vocab": true
+    },
+    {
+      "char": "ɪ",
+      "codepoint": "U+026A",
+      "name": "LATIN LETTER SMALL CAPITAL I",
+      "count": 620,
+      "in_vocab": true
+    },
+    {
+      "char": "ʒ",
+      "codepoint": "U+0292",
+      "name": "LATIN SMALL LETTER EZH",
+      "count": 268,
+      "in_vocab": true
+    },
+    {
+      "char": "ɾ",
+      "codepoint": "U+027E",
+      "name": "LATIN SMALL LETTER R WITH FISHHOOK",
+      "count": 257,
+      "in_vocab": true
+    },
+    {
+      "char": "ɜ",
+      "codepoint": "U+025C",
+      "name": "LATIN SMALL LETTER REVERSED OPEN E",
+      "count": 82,
+      "in_vocab": true
+    },
+    {
+      "char": "-",
+      "codepoint": "U+002D",
+      "name": "HYPHEN-MINUS",
+      "count": 79,
+      "in_vocab": false
+    },
+    {
+      "char": "ɹ",
+      "codepoint": "U+0279",
+      "name": "LATIN SMALL LETTER TURNED R",
+      "count": 41,
+      "in_vocab": true
+    },
+    {
+      "char": "ʊ",
+      "codepoint": "U+028A",
+      "name": "LATIN SMALL LETTER UPSILON",
+      "count": 31,
+      "in_vocab": true
+    },
+    {
+      "char": "θ",
+      "codepoint": "U+03B8",
+      "name": "GREEK SMALL LETTER THETA",
+      "count": 28,
+      "in_vocab": true
+    },
+    {
+      "char": "z",
+      "codepoint": "U+007A",
+      "name": "LATIN SMALL LETTER Z",
+      "count": 23,
+      "in_vocab": true
+    },
+    {
+      "char": "ɟ",
+      "codepoint": "U+025F",
+      "name": "LATIN SMALL LETTER DOTLESS J WITH STROKE",
+      "count": 9,
+      "in_vocab": true
+    },
+    {
+      "char": "v",
+      "codepoint": "U+0076",
+      "name": "LATIN SMALL LETTER V",
+      "count": 9,
+      "in_vocab": true
+    },
+    {
+      "char": "x",
+      "codepoint": "U+0078",
+      "name": "LATIN SMALL LETTER X",
+      "count": 4,
+      "in_vocab": true
+    },
+    {
+      "char": "r",
+      "codepoint": "U+0072",
+      "name": "LATIN SMALL LETTER R",
+      "count": 3,
+      "in_vocab": true
+    },
+    {
+      "char": "ɲ",
+      "codepoint": "U+0272",
+      "name": "LATIN SMALL LETTER N WITH LEFT HOOK",
+      "count": 2,
+      "in_vocab": true
+    },
+    {
+      "char": "̃",
+      "codepoint": "U+0303",
+      "name": "COMBINING TILDE",
+      "count": 2,
+      "in_vocab": true
+    },
+    {
+      "char": "β",
+      "codepoint": "U+03B2",
+      "name": "GREEK SMALL LETTER BETA",
+      "count": 1,
+      "in_vocab": true
+    },
+    {
+      "char": "̩",
+      "codepoint": "U+0329",
+      "name": "COMBINING VERTICAL LINE BELOW",
+      "count": 1,
+      "in_vocab": false
+    },
+    {
+      "char": "ø",
+      "codepoint": "U+00F8",
+      "name": "LATIN SMALL LETTER O WITH STROKE",
+      "count": 1,
+      "in_vocab": true
+    }
+  ],
+  "unknown_raw": [
+    {
+      "char": "ε",
+      "codepoint": "U+03B5",
+      "name": "GREEK SMALL LETTER EPSILON",
+      "count": 17693,
+      "in_vocab": false
+    },
+    {
+      "char": "̯",
+      "codepoint": "U+032F",
+      "name": "COMBINING INVERTED BREVE BELOW",
+      "count": 13416,
+      "in_vocab": false
+    },
+    {
+      "char": "-",
+      "codepoint": "U+002D",
+      "name": "HYPHEN-MINUS",
+      "count": 79,
+      "in_vocab": false
+    },
+    {
+      "char": "̩",
+      "codepoint": "U+0329",
+      "name": "COMBINING VERTICAL LINE BELOW",
+      "count": 1,
+      "in_vocab": false
+    }
+  ],
+  "unknown_mapped": [
+    {
+      "char": "̯",
+      "codepoint": "U+032F",
+      "name": "COMBINING INVERTED BREVE BELOW",
+      "count": 13416,
+      "in_vocab": false
+    },
+    {
+      "char": "-",
+      "codepoint": "U+002D",
+      "name": "HYPHEN-MINUS",
+      "count": 79,
+      "in_vocab": false
+    },
+    {
+      "char": "̩",
+      "codepoint": "U+0329",
+      "name": "COMBINING VERTICAL LINE BELOW",
+      "count": 1,
+      "in_vocab": false
+    }
+  ],
+  "unknown_mapped_chars": [
+    "-",
+    "̩",
+    "̯"
+  ]
+}

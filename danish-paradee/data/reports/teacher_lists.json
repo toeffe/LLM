@@ -1,0 +1,128 @@
+{
+  "backend": "runtime-lexicon-onnx",
+  "espeak_reference": "hˈʔɑj",
+  "train": {
+    "split": "train",
+    "kept": 8575,
+    "skipped": 26,
+    "skip_examples": [
+      {
+        "text": "Admirably, these Danish surround enthusiasts have put together a DVD-Audio which not only demonstrates the full potential of the format, but also contains some cracking contemporary rock music”…” If you wish to support a pioneering attempt to make DVD-Audio away from the majors, and get some great surround rock music as part of the bargain, I can’t recommend this disc highly enough.”",
+        "error": "length",
+        "ps": "ˈaðmʔiʁˌʔɑblʔy, thˈʔesə dˈanʔish sˈʔuʁɑwnd ˈɛnthʔusˌʔiasts hˈaʋə pˈʔut tˈɒwʔethˌʔʌ ˈa dˌeʋˌedˈeˈɑwðʔiˌʔo whˈʔiʃ nˈʔot ˈʔonlʔy dˈɛmʔonstʁˌɑdəs ðˈə fˈʔul pˌotɛntʔiˈal ˈʔof ðˈə fʔʌmˈat, bˈʔut ˈalsʔo kʔʌntˈɛjns sˈomə kʁˈakʔeŋ kˈʔʌntɛmpˌʔoʁɑʁˌʔy ɐ̯ˈʔʌk mˈʔusʔik”…” ˈʔif ˈʔyʔu wˈʔish tˈʔo sɒpˈʌɐ̯d ˈa pʔiˈʔonˈʔeʔʌˌʔeŋ ˈatɛmpt tˈʔo mˈʔɑkə dˌeʋˌedˈeˈɑwðʔiˌʔo ˈawɛj fɐ̯ˈʔʌm ðˈə mʔɑjˈʔoɐ̯s, ˈan ɡˈʔet sˈomə ɡʁˈɛjt sˈʔuʁɑwnd ɐ̯ˈʔʌk mˈʔusʔik ˈas pˈɑt ˈʔof ðˈə bˈɑɡaˌʔin, ˈi kˈan tˈeː ʁˈɛkʔʌmˌɛn thˈʔis dˈʔisk hˈaɪlʔy ˈʔenʌf.”"
+      },
+      {
+        "text": "Al-Haram-moskeen (arabisk: المسجد الحرام, Den hellige moské), også kendt som Masjid al-Haram, Haram eller Haram sjarif, er en stor moské som ligger rundt om Ka'baen i Mekka i Saudi-Arabien.",
+        "error": "runtime G2P unknown symbols: '1'/U+0031 for \"Al-Haram-moskeen (arabisk: المسجد الحرام, Den hellige moské), også kendt som Masjid al-Haram, Haram eller Haram sjarif, er en stor moské som ligger rundt om Ka'baen i Mekka i Saudi-Arabien.\" -> 'ˈalhˈɑʁʔɑmmʔʌskˈʔeən (ɑʁˈʔɑbʔisɡ: ˈaɹəbɪkalˈif ˈaɹəbɪklˈam ˈaɹəbɪkmˈiːm ˈaɹəbɪksˈiːn ˈaɹəbɪkdʒˈiːm ˈaɹəbɪkdˈal1 ˈaɹəbɪkalˈif ˈaɹəbɪklˈam ˈaɹəbɪkhˈɛʔ ˈaɹəbɪkrˈɑːʔ ˈaɹəbɪkalˈif ˈaɹəbɪkmˈiːm, dˈɛn hˈɛlˌiə mʔoskˈʔe), ˈʔʌsə kˈɛnt sˈʔʌm mˈasjʔið ˈalhˈɑʁʔɑm, hˈɑʁʔɑm ˈɛlʔʌ hˈɑʁʔɑm sjˈɑʁʔef, ˈɛɐ̯ ˈʔen stˈʔoɐ̯ mʔoskˈʔe sˈʔʌm lˈʔeɡʔʌ ʁˈɒnt ˈʔʌm kˈa bˈaən ˈi mˈʔeka ˈi sˈɑwðʔiɑʁˈʔɑbjən.'"
+      },
+      {
+        "text": "For at få et fuldstændigt billede af denne mand, der i sit århundrede gjaldt for den største af alle tyske tonemestre, må man dog foruden hans \"evangeliske historier\" nødvendigvis også kende hans egentlige hovedværk, de såkaldte: \"Symfoniae sacrae\", hvis tre dele (der udkom i 1629, 1647 og 1650) ligeledes omspænde en længere periode af den mærkelige mesters liv.",
+        "error": "length",
+        "ps": "fˈʌ ˈa fˈɒ ˈet fˈʔulstɛndˌʔit bˈʔeləðə ˈa dˈɛnə mˈan, dˈɛɐ̯ ˈi sˈit ɒɒhˈunɐ̯ʌðə ɡjˈalt fˈʌ dˈɛn stˈʔœɐ̯sdə ˈa ˈalə tˈʔyskə tˈonəmɛstʁˌʔʌ, mˈɒ mˈan dˈʔʌw fɒɒˈuðən hˈans \"ˌʔeʋʔɑnɡˈʔelʔisɡə hʔistˈʔoɐ̯jʔʌɐ̯\" nˌœðʋˈɛndiʋˌʔis ˈʔʌsə kˈɛnə hˈans ˈʔejəntlˌiə hˈoəðʋɛɐ̯k, dˈʔi sˈʌkaldə: \"sˌʔymfonˈʔiaə sˈʔɑkʁaə\", ʋˈes tʁˈɛ dˈelə (dˈɛɐ̯ ˈʔuðkʔʌm ˈi ˈet tˈʔusən sˈʔeks hˈʔunɐ̯ʌðə ˈʌ nˈʔiʔʌtˌyːw, ˈet tˈʔusən sˈʔeks hˈʔunɐ̯ʌðə ˈʌ sˈywɒwfˌʔœːʌ ˈʌ ˈet tˈʔusən sˈʔeks hˈʔunɐ̯ʌðə ˈʌ hˈaltʁɛðs) lˈiələðəs ˈʔʌmspɛnə ˈʔen lˈɛŋʌˌʔʌ pˌɛʁʔiˈoðə ˈa dˈɛn mˈɛɐ̯kəlˌiə mˈʔestʔʌs lˈʔiw."
+      },
+      {
+        "text": "Berger havde en frodig komisk fantasi, og mange af hans bøger parodierer accepterede forestillinger, bl.a. hans bedste roman, Little Big Man (1964, filmatiseret med Dustin Hoffman i hovedrollen 1970), om indianere og hvide i vesten, Regiment of Women (1973) og kriminalparodien Who is Teddy Villanova (1977).",
+        "error": "length",
+        "ps": "bʔeɐ̯ˈuʔʌ hˈaðə ˈʔen fʁˈʔoðʔi kˈʔomʔisk fˌantasˈʔi, ˈʌ mˈʔɑŋə ˈa hˈans bˈʔœjʔʌ pˌɑʁʔoðˌiˈʔeʌɐ̯ ʔɑksˌɛptˈʔeɐ̯ʔʌðə fˈɒɒstˌʔelʔeŋˌʔʌ, blˈant ˈanəð hˈans bˈɛsdə ʁʔomˈan, lˈedəl bˈʔiɡ mˈan (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ fˈiːʌtɐ̯ˌʔʌs, fˌʔilmatisˈʔeʌð mˈɛð dˈʔʌstʔin hˈʔʌfman ˈi hˈoəðɐ̯ʔʌlən ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ hˈalfjʔeɐ̯ds), ˈʔʌm ˌʔendʔiˈanʔʌʔʌ ˈʌ ʋˈiðə ˈi ʋˈɛsdən, ʁˌɛɡʔimˈɛnt ˈʔof wˈomən (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ tʁˈɛʔoɡhˌalfjʔeɐ̯ds) ˈʌ kʁˌʔimʔinˈalpɑʁˌʔoðʔiən whˈʔo ˈis tˈʔeði ʋˈʔilanˌoʋa (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ sˈywɒwhˌalfjʔeɐ̯ds)."
+      },
+      {
+        "text": "“Men nu da den sad her på tagryggen efter sin flugt fra sit bur – en flugt, som ejeren, der var ankommet i kassevognen, sværgede var en fysisk umulighed – var dens attraktionsværdi pludselig blevet voldsomt forøget, den var genstand for ikke mindre end fyrre-halvtreds menneskers ubetingede opmærksomhed, og det alene fordi den nu ikke længere befandt sig i det abesikre bur, men på en tagryg en lille kilometers penge væk.”",
+        "error": "length",
+        "ps": "“mˈɛn nˈʔu dˈa dˈɛn sˈað hˈʔeɐ̯ pˈɒ tˈʔɑwʁʔœɡən ˈɛftʔʌ sˈin flˈɒɡt fʁˈɑ sˈit bˈʔuɐ̯ — ˈʔen flˈɒɡt, sˈʔʌm ˈʔɑjʌːʌn, dˈɛɐ̯ ʋˈɑ ˈankʔʌməð ˈi kˈasəʋʔʌwnən, sʋˈɛɐ̯ʔuəðə ʋˈɑ ˈʔen fˈysʔisk umˈulʔihˌʔeð — ʋˈɑ dˈɛns ˌatʁʔɑkʃˈʔonsʋɛɐ̯dˈi plˈʔusəlʔi blˈeəð ʋˈʔʌlsʔʌmt fʔʌˈœjət, dˈɛn ʋˈɑ ɡˈɛnstan fˈʌ ˈʔekə mˈʔendʁʔʌ ˈɛn fˈʔœːʌhˈaltʁɛðs mˈɛnɛskˌʔʌs ˈubetˌʔeŋəðə ʔʌpmˈɛɐ̯ksʔʌmhˌʔeð, ˈʌ dˈe alˈʔenə fʔʌdˈʔi dˈɛn nˈʔu ˈʔekə lˈɛŋʌˌʔʌ bʔefˈant sˈɑj ˈi dˈe ˈabəsʔekʁˌʔʌ bˈʔuɐ̯, mˈɛn pˈɒ ˈʔen tˈʔɑwʁœɡ ˈʔen lˈʔilə kˌʔilʔomˈʔetʔʌs pˈɛŋə ʋˈɛk.”"
+      },
+      {
+        "text": "Før det tre-farvede flag, var nationen Siam's (Thailands navn før 1939) flag en rød dug med en hvid elefant fra 1855 til 1917, en rød dug med en hvid chakra omkransende en hvid elefant fra ca. 1820 til 1855, en rød dug med en hvid chakra fra ca. 1790 til ca. 1820, og en rød dug fra ca. 1700 til ca. 1790.",
+        "error": "length",
+        "ps": "fˈʔœɐ̯ dˈe tʁˈɛfˈɑʋəðə flˈaj, ʋˈɑ naʃˈʔonən sˈʔiam ˈes (tˈaɪlans nˈʔɑwn fˈʔœɐ̯ ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ nˈʔiʔʌtʁˌʔaðʋə) flˈaj ˈʔen ʁˈʔœð dˈʔuɡ mˈɛð ˈʔen ʋˈʔið eləfˈant fʁˈɑ ˈet tˈʔusən ˈʔotə hˈʔunɐ̯ʌðə ˈʌ fˈɛmɒwhˌaltʁɛðs tˈʔel ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ sˈʔœdən, ˈʔen ʁˈʔœð dˈʔuɡ mˈɛð ˈʔen ʋˈʔið ʃˈʔɑkʁɑ ˈʔʌmkʁʔɑnsənə ˈʔen ʋˈʔið eləfˈant fʁˈɑ sˈʔiɐ̯ka ˈet tˈʔusən ˈʔotə hˈʔunɐ̯ʌðə ˈʌ tˈyːw tˈʔel ˈet tˈʔusən ˈʔotə hˈʔunɐ̯ʌðə ˈʌ fˈɛmɒwhˌaltʁɛðs, ˈʔen ʁˈʔœð dˈʔuɡ mˈɛð ˈʔen ʋˈʔið ʃˈʔɑkʁɑ fʁˈɑ sˈʔiɐ̯ka ˈet tˈʔusən sˈyw hˈʔunɐ̯ʌðə ˈʌ hˈalfɛms tˈʔel sˈʔiɐ̯ka ˈet tˈʔusən ˈʔotə hˈʔunɐ̯ʌðə ˈʌ tˈyːw, ˈʌ ˈʔen ʁˈʔœð dˈʔuɡ fʁˈɑ sˈʔiɐ̯ka ˈet tˈʔusən sˈyw hˈʔunɐ̯ʌðə tˈʔel sˈʔiɐ̯ka ˈet tˈʔusən sˈyw hˈʔunɐ̯ʌðə ˈʌ hˈalfɛms."
+      },
+      {
+        "text": "Hans og hans undergivnes virksomhed her gavnede vel i og for sig ikke sagen stort, da hovedmanden i forsvaret, general Peymann, kun så lidet var opgaven voksen; men de mange udfald, kanonbådene gjorde både mod de engelske kystbatterier og den engelske flåde, der forgæves søgte at bombardere hovedstaden fra søsiden, bør dog billigvis regnes Bille til ære, lige så meget som at han traf dispositioner til at sænke eller ødelægge flåden, hvis kapitulation blev uundgåelig.",
+        "error": "length",
+        "ps": "hˈans ˈʌ hˈans ˈɒnʔʌɡˌʔiwnəs ʋˈʔiɐ̯ksʔʌmhˌʔeð hˈʔeɐ̯ ɡˈʔɑwnəðə ʋˈɛl ˈi ˈʌ fˈʌ sˈɑj ˈʔekə sˈajən stˈoɐ̯t, dˈa hˈoəðmanən ˈi fʔʌsʋˈɑʔɑəð, ɡenəʁˈʔɑl pˈʔeʔymˌan, kˈɔn sˈɒ lˈiðəð ʋˈɑ ˈʔʌpɡaʋən ʋˈʔʌksən; mˈɛn dˈʔi mˈʔɑŋə ˈʔuðfal, kanˈʔonbɒðənə ɡjˈoʌ bˈɒðə mˈʔoð dˈʔi ˈɛŋɛlskə kˈœstbatɐ̯jˌʔʌ ˈʌ dˈɛn ˈɛŋɛlskə flˈɒðə, dˈɛɐ̯ fʔʌɡˈɛʋəs sˈʔœɡdə ˈa bˌʔombɑdˈʔeʔʌ hˈoəðstaðən fʁˈɑ sˈœsʔiðən, bˈʔœɐ̯ dˈʔʌw bˈʔilʔiʋˌʔis ʁˈʔɑjnəs bˈʔilə tˈʔel ˈɛʔʌ, lˈiə sˈɒ mˈɑɑəð sˈʔʌm ˈa hˈan tʁˈʔɑf dˌʔisposiʃˈʔonʔʌ tˈʔel ˈa sˈɛnkə ˈɛlʔʌ ˈœðəlɛɡə flˈɒðən, ʋˈes kˌapʔitˌʔulaʃˈʔon blˈʔe uɒnɡˈɒlʔi."
+      },
+      {
+        "text": "(1940), Tre piger på viften (1941), Coney Island (1943), Pin Up Girl (1944), Dolly Sisters (1945), Mother Wore Tights (1947), Damen i hermelin (1948), When My Baby Smiles at Me (1948).",
+        "error": "length",
+        "ps": "(ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ fˈʔœːʌ), tʁˈɛ pˈiʌ pˈɒ ʋˈʔefdən (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ ˈʔenɒwfˌʔœːʌ), kˈonʔi ˈʔislan (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ tʁˈɛʔoɡfˌʔœːʌ), pˈʔin ˈʔup ɡˈʔiɐ̯l (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ fˈiːʌfˌʔœːʌ), dˈʔʌlʔy sˈʔistʔʌs (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ fˈɛmɒwfˌʔœːʌ), mˈʔʌðʔʌ wˈoʔʌ tˈaɪts (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ sˈywɒwfˌʔœːʌ), dˈamən ˈi hˌɛɐ̯mʔelˈʔin (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ ˈʔotəʔoɡfˌʔœːʌ), whˈɛn mˈʔy bˈɛjbʔi smˈiləs ˈa mˈʔe (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ ˈʔotəʔoɡfˌʔœːʌ)."
+      },
+      {
+        "text": "I det Bernstorff endnu på denne tid gik ud fra, at Sverige var Danmark-Norges \"altid virksomme og uforsonlige Fjende\", ja \"dets eneste naturlige Fjende, saa længe Grænselandene til Holsten ejedes af svagere Magter\", kom han til også at opfatte Frankrig, der stedse i denne tid stod Sverige nær og betalte det subsidier, som en \"fjendtlig Magt\", mens Frankrigs bitre modstander England ikke mindre end Rusland måtte gælde for at være statens \"naturlige Ven\".",
+        "error": "length",
+        "ps": "ˈi dˈe bʔeɐ̯nstˈʔoɐ̯f ˈʔenˈʔu pˈɒ dˈɛnə tˈʔið ɡˈʔik ˈʔuð fʁˈɑ, ˈa sʋˈɛʁˌiə ʋˈɑ dˈanmɑɑknˈɒɒwəs \"ˈaltʔið ʋˈʔiɐ̯ksʔʌmə ˈʌ ˈʔufʌːsˌʔonlˌiə fjˈʔenə\", jˈa \"dˈes ˈenəsdə natˈʔuɐ̯lʔiə fjˈʔenə, sˈaa lˈɛŋə ɡʁˈʔansəlanənə tˈʔel hˈʔʌlsdʔen ˈʔɑjəðəs ˈa sʋˈajʌˌʔʌ mˈɑɡtʔʌ\", kˈʔʌm hˈan tˈʔel ˈʔʌsə ˈa ˈʔʌpfatə fʁˈʔɑnkʁʔi, dˈɛɐ̯ stˈɛðsə ˈi dˈɛnə tˈʔið stˈʔoð sʋˈɛʁˌiə nˈɛɐ̯ ˈʌ bʔetˈaldə dˈe sˌʔubsʔiðjˈʔeɐ̯, sˈʔʌm ˈʔen \"fjˈɛntlʔi mˈɑɡt\", mˈɛns fʁˈʔɑnkʁis bˈʔetʁʔʌ mˈʔoðstanˌʔʌ ˈɛŋlan ˈʔekə mˈʔendʁʔʌ ˈɛn ʁˈʔuslan mˈʔʌtə ɡˈɛlə fˈʌ ˈa ʋˈɛʔʌ stˈatəns \"natˈʔuɐ̯lʔiə ʋˈɛn\"."
+      },
+      {
+        "text": "komponeret af Aiko Okumura og udført af Rie Kitagawa, mens slutsangen er \"Cure Up￪ Ra♡Pa☆Pa!~ Hohoemi ni Naru Mahou ~\" (CURE UP↑RA♡PA☆PA!〜ほほえみになる魔法〜 Cure Up↑ Ra♡Pa☆Pa!",
+        "error": "runtime G2P unknown symbols: '~'/U+007E '↑'/U+2191 '☆'/U+2606 '♡'/U+2661 '〜'/U+301C '￪'/U+FFEA for 'komponeret af Aiko Okumura og udført af Rie Kitagawa, mens slutsangen er \"Cure Up￪ Ra♡Pa☆Pa!~ Hohoemi ni Naru Mahou ~\" (CURE UP↑RA♡PA☆PA!〜ほほえみになる魔法〜 Cure Up↑ Ra♡Pa☆Pa!' -> 'kˌʔʌmponˈʔeʌð ˈa ˈaʔikˌʔo ˈʔokʔumˌʔuʁɑ ˈʌ ˈʔuðfʔœɐ̯t ˈa ɐ̯jˈʔe kˈʔitʔɑɡˌawa, mˈɛns slˈʔutsʔɑŋən ˈɛɐ̯ \"kˈuʔʌ ˈʔup￪ ʁˈɑ♡pˈa☆pˈa!~ hˈʔohʔoˌɛmʔi nˈʔi nˈɑʁʔu mˈahʔu ~\" (kˈuʔʌ ˈʔup↑ʁˈɑ♡pˈa☆pˈa!〜dʒˈapəniːz boustaw dʒˈapəniːz boustaw dʒˈapəniːz boustaw dʒˈapəniːz boustaw dʒˈapəniːz boustaw dʒˈapəniːz boustaw dʒˈapəniːz boustaw tʃˈaɪniːz boustaw tʃˈaɪniːz boustaw〜 kˈuʔʌ ˈʔup↑ ʁˈɑ♡pˈa☆pˈa!'"
+      },
+      {
+        "text": "Til trods for inkluderingen af den usædvanligt melodiske \"Psychiatric Explorations of the Fetus with Needles,\" \"Christmas at the Zoo\" (rygtes for at være under overvejelse til inkludering i kommende John Tesh plade) og den storslåede \"Guy Who Got a Headache and Accidentally Saves the World\" lykkedes det alligevel ikke albummet at leve op til den kommercielle succes, som Transmissions from the Satellite Heart fik.",
+        "error": "length",
+        "ps": "tˈʔel tʁˈʔoðs fˈʌ ˌʔenklʔuðˈʔeɐ̯ʔeŋən ˈa dˈɛn usɛðʋˈanlit mʔelˈʔodʔisɡə \"psˈʔyʃʔiˌatʁʔek ˈɛɡsplʔoʁˌʔɑʃʔons ˈʔof ðˈə fˈʔetʔus wˈʔith nˈʔeʔeðləs,\" \"kʁˈʔestmas ˈa ðˈə sˈoː\" (ʁˈʔœɡdəs fˈʌ ˈa ʋˈɛʔʌ ˈɒnʔʌ ˈɒwʔʌʋˌʔɑjəlsə tˈʔel ˌʔenklʔuðˈʔeɐ̯ʔeŋ ˈi kˈʔʌmənə dʒˈʌn tˈʔesh plˈaðə) ˈʌ dˈɛn stˈʔoɐ̯slɒəðə \"ɡˈɑɑj whˈʔo ɡˈʔot ˈa hˈɛdʔɑʃə ˈan ˈʔɑksiðəntˌalʔy sˈaʋəs ðˈə wˈœld\" lˈʔœkəðəs dˈe alˈiəʋɛl ˈʔekə ˈalbɒməð ˈa lˈeʋə ˈʔʌp tˈʔel dˈɛn kˌʔomʔeɐ̯sʔiˈɛlə sʔyksˈʔe, sˈʔʌm tʁˌʔɑnsmʔiʃˈʔons fɐ̯ˈʔʌm ðˈə sˌatɛlˈʔitə hˈɑɑd fˈʔek."
+      },
+      {
+        "text": "Et hold, ofte anført af en kendt dansker som f.eks. Annette Heick, Lotte Heise eller Asbjørn Riis, skulle i udsendelserne kæmpe for at få nogle nøgler gennem forskellige prøvelser og udfordringer, her iblandt et slangehul, en edderkoppekælder samt klatrevægge osv, som de så til sidst skulle bruge på at låse op for nogle porte til fortets tigergård, hvorfra de skulle skynde sig at få fat i så mange guldmønter (i serien kaldet boyarder) som muligt.",
+        "error": "length",
+        "ps": "ˈet hˈʔʌl, ˈʔʌfdə ˈanfʔœɐ̯t ˈa ˈʔen kˈɛnt dˈanskʔʌ sˈʔʌm fˈʌ ɛksˈɛmpəl ˈanɛtə hˈʔeʔik, lˈʔʌtə hˈʔeʔisə ˈɛlʔʌ ˈasbjʔœɐ̯n ʁˈʔiʔis, skˈʔulə ˈi ˈʔuðsˌɛnəlsʔʌnə kˈɛmpə fˈʌ ˈa fˈɒ nˈoən nˈʔʌjlʔʌ ɡˈɛnəm fɒɒskˈɛllʔiə pʁˈœʋəlsʔʌ ˈʌ ˈʔuðfˌɒɒdʁʔeŋˌʔʌ, hˈʔeɐ̯ ˈʔiblant ˈet slˈʔɑŋəhɒl, ˈʔen ˈʔeðʔʌkˌʔʌpəkɛlˌʔʌ sˈʔɑmt klˈatɐ̯ʔʌʋˌɛɡə ˈʌ sˈɒ ʋˈiðʔʌʔʌ, sˈʔʌm dˈʔi sˈɒ tˈʔel sˈʔist skˈʔulə bɐ̯ˈuə pˈɒ ˈa lˈɒsə ˈʔʌp fˈʌ nˈoən pˈɒɐ̯də tˈʔel fˈʔʌtəðs tˈiʌɡˌɒɒ, ʋˈɒfʁɑ dˈʔi skˈʔulə skˈʔœnə sˈɑj ˈa fˈɒ fˈat ˈi sˈɒ mˈʔɑŋə ɡˈʔulmʔœntˌʔʌ (ˈi sˈʔeɐ̯jən kˈaləð bˈʌjɑdˌʔʌ) sˈʔʌm mˈulʔit."
+      },
+      {
+        "text": "I slutningen af november forsøgte Meade at stjæle en march gennem the Wilderness i Spotsylvania og ramme højre flanke af den konfødererede hær syd for Rapidanfloden, Meade havde fået efterretningsrapporter om at Lees hær, som var halvt så stor som Meades Army of the Potomac, var delt i to, som var adskilt af Clark's Mountain, med de to flanker forankret ved Mine Run og Liberty Mills, over 50 km fra hinanden.",
+        "error": "length",
+        "ps": "ˈi slˈʔutnʔeŋən ˈa nʔoʋˈɛmbʔʌ fʔʌsˈʔœɡdə mˈʔeaðə ˈa stjˈɛlə ˈʔen mˈɑʃ ɡˈɛnəm ðˈə wˈɑɪldˌʔʌn̩əs ˈi spˈʔʌtsʔylʋˌanʔiˌa ˈʌ ʁˈʔɑmə hˈʔʌjʁʔʌ flˈʔɑnkə ˈa dˈɛn kˈʔʌnfœðəʁˌɛɐ̯ʔʌðə hˈɛɐ̯ sˈʔyð fˈʌ ʁʔɑpˈʔiðanflˌʔoðən, mˈʔeaðə hˈaðə fˈɒəð ˌɛftʔʌʁˌʔatnʔeŋsʁʔɑpˈɒtʔʌ ˈʔʌm ˈa lˈiːs hˈɛɐ̯, sˈʔʌm ʋˈɑ hˈalt sˈɒ stˈʔoɐ̯ sˈʔʌm mˈʔeaðəs ˈɑmʔy ˈʔof ðˈə pˈʔotʔomˌʔɑk, ʋˈɑ dˈʔelt ˈi tˈʔo, sˈʔʌm ʋˈɑ ˈaðskʔelt ˈa klˈɑɑk ˈes mˈɑwntʔen, mˈɛð dˈʔi tˈʔo flˈʔɑnkʔʌ fʔʌˈɑnkɐ̯ʔʌð ʋˈʔeð mˈinə ɹˈʌn ˈʌ lˈibʔʌtˌʔy mˈʔils, ˈɒwʔʌ hˈaltʁɛðs kˌɒɒˈɛm fʁˈɑ hʔinˈanən."
+      },
+      {
+        "text": "I 1664 udgav englænderen John Forster bogen England's Happiness Increased: A Sure and Easie Remedy against the Succeeding Dear Years, hvor han berømmede kartoflen som en hjælp mod madmangel; men i Burgund (del af det nuværende Frankrig) fik bønderne forbud mod at dyrke den, fordi kartoflen skulle føre til spedalskhed, dette med tanke på knoldenes lighed med spedalskes deformerede hænder og fødder.",
+        "error": "length",
+        "ps": "ˈi ˈet tˈʔusən sˈʔeks hˈʔunɐ̯ʌðə ˈʌ fˈiːʌtɐ̯ˌʔʌs ˈʔuðɡaw ˈɛŋlɛnˌʌːʌn dʒˈʌn fʔʌstˈʔʌ bˈɒwən ˈɛŋlan ˈes hˈapinˌʔes ˈʔenkʁɛˌasʔeð: ˈa sˈuʔʌ ˈan ˈʔeasjə ʁˈɛmʔeðˌi ˈaɡaˌʔenst ðˈə sˈʔyksʔeˌʔeðʔeŋ dˈʔeɑ ˈʔyʔeˌɑs, ʋˈɒ hˈan bʔeʁˈʔœməðə kɑtˈʔʌflən sˈʔʌm ˈʔen jˈɛlp mˈʔoð mˈaðmʔɑŋəl; mˈɛn ˈi bˈʔuɐ̯ɡɒn (dˈʔel ˈa dˈe nˈʔuʋɛˌʌnə fʁˈʔɑnkʁʔi) fˈʔek bˈʔœnʔʌnə fˈɒɒbʔuð mˈʔoð ˈa dˈʔyɐ̯kə dˈɛn, fʔʌdˈʔi kɑtˈʔʌflən skˈʔulə fˈœʔʌ tˈʔel spʔeðˈalskhʔeð, dˈʔetə mˈɛð tˈʔɑnkə pˈɒ knˈʔʌlənəs lˈʔihʔeð mˈɛð spʔeðˈalskəs dˌʔefʌːmˈʔeɐ̯ʔʌðə hˈɛnʔʌ ˈʌ fˈʔœðʔʌ."
+      },
+      {
+        "text": "medvirker i den ottende Pretty Cure All Stars-film, Pretty Cure All Stars: Singing with Everyone♪ Miraculous Magic!, der havde premiere 19. marts 2016.",
+        "error": "runtime G2P unknown symbols: '♪'/U+266A for 'medvirker i den ottende Pretty Cure All Stars-film, Pretty Cure All Stars: Singing with Everyone♪ Miraculous Magic!, der havde premiere 19. marts 2016.' -> 'mˈɛðʋʔiɐ̯kˌʔʌ ˈi dˈɛn ˈʔʌdənə pʁˈʔatʔy kˈuʔʌ ˈal stˈɑsfˈʔilm, pʁˈʔatʔy kˈuʔʌ ˈal stˈɑs: sˈʔeŋʔeŋ wˈʔith ˈeʋʔeʁˌʔyonə♪ mˈʔiʁɑkˌʔulus mˈaɡʔik!, dˈɛɐ̯ hˈaðə pʁˌɛmʔiˈʔeʔʌ nˈʔedənə mˈɑts tˈʔo tˈʔusən sˈaɪsdən.'"
+      },
+      {
+        "text": "Oppe i det 15. århundrede begyndte man at bruge Nikolaus som en skikkelse der delte gaver og godter ud, man har fx Christkindchen, eller som hun hedder på dansk Jesusbarnet, som vi brugte her i Danmark og Tyskland.Christkinchen blev ofte symboliseret med hvid kjole,og en krans i håret,Hun fulgtes med en trold eller djævel, djævlens job var at straffe de uartige børn, mens christkinchens var at rose de artige.",
+        "error": "length",
+        "ps": "ˈʔʌpə ˈi dˈe fˈɛmdən. ɒɒhˈunɐ̯ʌðə bʔeɡˈʔœndə mˈan ˈa bɐ̯ˈuə nˈʔikʔolˌɑws sˈʔʌm ˈʔen skˈʔikəlsə dˈɛɐ̯ dˈʔeldə ɡˈaʋʌ ˈʌ ɡˈʔʌtʔʌ ˈʔuð, mˈan hˈɑ fˈʌ ɛksˈɛmpəl kʁˈʔestkʔenʃən, ˈɛlʔʌ sˈʔʌm hˈʔun hˈʔeðʔʌ pˈɒ dˈansk jˈʔesʔusbˌɑnəð, sˈʔʌm ʋˈi bɐ̯ˈɒɡdə hˈʔeɐ̯ ˈi dˈanmɑɑk ˈʌ tˈʔysklan.kʁˈʔestkʔenʃən blˈʔe ˈʔʌfdə sʔymbˌʔolisˈʔeʌð mˈɛð ʋˈʔið kjˈolə,ˈʌ ˈʔen kʁˈʔɑns ˈi hˈɒɒð,hˈʔun fˈʔuldəs mˈɛð ˈʔen tɐ̯ˈʔʌl ˈɛlʔʌ djˈɛʋəl, djˈɛuləns dʒˈʔʌb ʋˈɑ ˈa stʁˈʔɑfə dˈʔi uˈɑtˌʔiə bˈʔœɐ̯n, mˈɛns kʁˈʔestkʔenʃəns ʋˈɑ ˈa ʁˈosə dˈʔi ˈɑtˌʔiə."
+      },
+      {
+        "text": "Salim Ahmed Ghoush (22. april 1951 – 2. februar 2010), bedre kendt under sit kunstnernavn Cochin Haneefa (malaysisk: കൊച്ചിന് ഹനീഫ), var en indisk filmskuespiller, instruktør og manuskriptforfatter.",
+        "error": "runtime G2P unknown symbols: 'ി'/U+0D3F 'ീ'/U+0D40 'ൊ'/U+0D4A '്'/U+0D4D for 'Salim Ahmed Ghoush (22. april 1951 – 2. februar 2010), bedre kendt under sit kunstnernavn Cochin Haneefa (malaysisk: കൊച്ചിന് ഹനീഫ), var en indisk filmskuespiller, instruktør og manuskriptforfatter.' -> 'sˈalʔim ˈamʔeð ɡhˈʔush (tˈoʌtˌyːwnə apʁˈil ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ ˈʔenɒwhˌaltʁɛðs — ˈanən fˈʔebɐ̯ʔuˌɑ tˈʔo tˈʔusən tˈʔi), bˈɛðʁʔʌ kˈɛnt ˈɒnʔʌ sˈit kˈɒnstnʔʌnˌʔɑwn kˈʔoʃʔin hˈanʔeˌʔefa (malˈʔɑjsʔisɡ: maleɪˈɑːləm kˈaൊmaleɪˈɑːləm cˈa്maleɪˈɑːləm cˈaിmaleɪˈɑːləm nˈa് hˈɐnɐീmaleɪˈɑːləm aɪˈa), ʋˈɑ ˈʔen ˈʔendʔisk fˈʔilmskʔuəspˌʔelʔʌ, ˌʔenstʁuktˈʔœɐ̯ ˈʌ mˌanʔusɡʁˈɛptfʌːfˌatʔʌ.'"
+      },
+      {
+        "text": "Macron betalte €50.000 for at købe sig selv ud af hans regeringskontrakt i 2008, og forlod sit arbejde som embedsmand, for at arbejde som investeringsbankmand hos Rothschild & Cie Banque, hvor han opbyggede en \"lille formue\".",
+        "error": "runtime G2P unknown symbols: '€'/U+20AC for 'Macron betalte €50.000 for at købe sig selv ud af hans regeringskontrakt i 2008, og forlod sit arbejde som embedsmand, for at arbejde som investeringsbankmand hos Rothschild & Cie Banque, hvor han opbyggede en \"lille formue\".' -> 'mˈʔɑkʁʔon bʔetˈaldə €hˈaltʁɛðs tˈʔusən fˈʌ ˈa kˈœbə sˈɑj sˈɛl ˈʔuð ˈa hˈans ʁɛɡˈʔeɐ̯ʔeŋskˌʔʌntʁʔɑkt ˈi tˈʔo tˈʔusən ˈʔotə, ˈʌ fʔʌlˈʔoð sˈit ˈɑbʔɑjdə sˈʔʌm ˈɛmbʔeðsmˌan, fˈʌ ˈa ˈɑbʔɑjdə sˈʔʌm ˌʔenʋɛstˈʔeɐ̯ʔeŋsbˌʔɑnkman hˈʔos ʁˈʔothʃʔil ˈʌ sjˈʔe bˈank, ʋˈɒ hˈan ˈʔʌpbʔyɡəðə ˈʔen \"lˈʔilə fˈɒɒmuː\".'"
+      },
+      {
+        "text": "Erhvervsstyrelsen Telefon: 70 80 91 81 Telefontider: E-mail: energi@erst.dk Du kan læse mere om lovgrundlaget og reglerne på Erhvervsstyrelsens hjemmeside.",
+        "error": "runtime G2P unknown symbols: '@'/U+0040 for 'Erhvervsstyrelsen Telefon: 70 80 91 81 Telefontider: E-mail: energi@erst.dk Du kan læse mere om lovgrundlaget og reglerne på Erhvervsstyrelsens hjemmeside.' -> 'ɛɐ̯ʋˈɛɐ̯ʋstyˌʔʌlsən tʔeləfˈʔon: hˈalfjʔeɐ̯ds fˈʔiɐ̯s ˈʔenɒwhˌalfɛms ˈʔenɒwfˌʔiɐ̯s tʔeləfˈʔontʔiðˌʌ: ˈʔimɛjl: ˌʔenɛɐ̯ɡˈʔi@ˈɛɐ̯st.dˌekˈɒɒ dˈu kˈan lˈɛsə mˈeɐ̯ ˈʔʌm lˈɔwɡʁɒnlˌajət ˈʌ ʁˈɛjlʔʌnə pˈɒ ɛɐ̯ʋˈɛɐ̯ʋstyˌʔʌlsəns jˈɛməsiðə.'"
+      },
+      {
+        "text": "Hypotetisk konjunktiv: Findes bl.a. på tysk, engelsk og svensk og udtrykker, at noget ikke forholder sig, som det ellers bliver sagt: Das hättest du nicht sagen sollen (\"Det skulle du ikke have sagt\" – underforstået: \"men det gjorde du\") eller I wouldn't have said that, if I were you, Det skulle jag inte ha sagt om jag vore i dina kläder (\"Det ville jeg ikke have sagt, hvis jeg var dig\" – underforstået: \"men det er jeg ikke\").",
+        "error": "length",
+        "ps": "hˌʔypotˈʔetʔisɡ kˈʔʌnjʔʌŋtˌʔiw: fˈʔenəs blˈant ˈanəð pˈɒ tˈʔysk, ˈɛŋəlsk ˈʌ sʋˈɛnsk ˈʌ ˈʔuðtʁˌʔœkʔʌ, ˈa nˈɒwð ˈʔekə fˈɒhʔʌlˌʔʌ sˈɑj, sˈʔʌm dˈe ˈɛlʔʌs blˈʔiɐ̯ sˈʔɑɡt: dˈas hˈɛtəst dˈu nˈʔeʃt sˈajən sˈʔolən (\"dˈe skˈʔulə dˈu ˈʔekə hˈaʋə sˈʔɑɡt\" — ˈɒnʔʌfˌʌːstɒəð: \"mˈɛn dˈe ɡjˈoʌ dˈu\") ˈɛlʔʌ ˈi wˈʔuln tˈeː hˈaʋə sˈaʔið thˈat, ˈʔif ˈi wˈʔeʔʌ ˈʔyʔu, dˈe skˈʔulə jˈaj ˈʔendə hˈa sˈʔɑɡt ˈʔʌm jˈaj ʋˈɒɒʔʌ ˈi dˈʔina klˈɛðʔʌ (\"dˈe ʋˈʔilə jˈɑj ˈʔekə hˈaʋə sˈʔɑɡt, ʋˈes jˈɑj ʋˈɑ dˈʔɑj\" — ˈɒnʔʌfˌʌːstɒəð: \"mˈɛn dˈe ˈɛɐ̯ jˈɑj ˈʔekə\")."
+      }
+    ]
+  },
+  "validation": {
+    "split": "validation",
+    "kept": 478,
+    "skipped": 0,
+    "skip_examples": []
+  },
+  "test": {
+    "split": "test",
+    "kept": 475,
+    "skipped": 2,
+    "skip_examples": [
+      {
+        "text": "Han arbejdede som dommer i Uvalde County i perioden 1893–1896 og sad i underhuset i delstatens lovgivende forsamling, Texas House of Representatives fra 1898 til 1902 Da Garner i 1893 blev valgt til dommer i distriktet, var Mariette \"Ettie\" Rheiner hans modstander i primærvalget.",
+        "error": "length",
+        "ps": "hˈan ˈɑbʔɑjdəðə sˈʔʌm dˈʔʌmʔʌ ˈi uʋˈalə kˈɑwnti ˈi pˌɛʁʔiˈoðən ˈet tˈʔusən ˈʔotə hˈʔunɐ̯ʌðə ˈʌ tʁˈɛʔoɡhˌalfɛms—ˈet tˈʔusən ˈʔotə hˈʔunɐ̯ʌðə ˈʌ sˈɛksɒwhˌalfɛms ˈʌ sˈað ˈi ˈɒnʔʌhˌʔusəð ˈi dˈʔelstatəns lˈɔwɡiʋənə fʔʌsˈʔɑmlʔeŋ, tˈɛɡsas hˈɑws ˈʔof ʁˈɛpʁʔasˌɛntatˌiʋəs fʁˈɑ ˈet tˈʔusən ˈʔotə hˈʔunɐ̯ʌðə ˈʌ ˈʔotəʔoɡhˌalfɛms tˈʔel ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ tˈʔo dˈa ɡˈɑnʔʌ ˈi ˈet tˈʔusən ˈʔotə hˈʔunɐ̯ʌðə ˈʌ tʁˈɛʔoɡhˌalfɛms blˈʔe ʋˈalt tˈʔel dˈʔʌmʔʌ ˈi dʔistʁˈʔektəð, ʋˈɑ mɑʁˈʔiətə \"ˈʔetjə\" ɐ̯ˈʔeʔinˌʔʌ hˈans mˈʔoðstanˌʔʌ ˈi pʁˈʔimɛɐ̯ʋˌaljəð."
+      },
+      {
+        "text": "I tilfælde, hvor du ikke kan fremvise et gyldigt eller udløbet pas ved ansøgning, eller fremviser passet i ødelagt stand i forbindelse med ansøgning om fornyelse af pas eller udstedelse af nyt pas i gyldighedsperioden, fordobles prisen (2023) for udstedelse af pas til: Du skal være opmærksom på, at det kun er det senest udløbne pas, der kan bruges, hvis du fremviser et udløbet pas, når du ansøger om nyt pas.",
+        "error": "length",
+        "ps": "ˈi tˈʔelfɛlə, ʋˈɒ dˈu ˈʔekə kˈan fʁˈʔamʋisə ˈet ɡˈʔyldʔit ˈɛlʔʌ ˈʔuðlˌœbəð pˈas ʋˈʔeð ˈansʔœjnˌʔeŋ, ˈɛlʔʌ fʁˈʔamʋisˌʔʌ pˈasəð ˈi ˈœðəlʔɑɡt stˈan ˈi fʔʌbˈʔenəlsə mˈɛð ˈansʔœjnˌʔeŋ ˈʔʌm fʔʌnˈyəlsə ˈa pˈas ˈɛlʔʌ ˈʔuðstˌɛðʔelsə ˈa nˈyt pˈas ˈi ɡˈʔyldʔihˌʔeðspɛʁˌʔioðən, fʔʌdˈʔʌbləs pʁˈʔisən (tˈʔo tˈʔusən tʁˈɛʔʌtˌyːw) fˈʌ ˈʔuðstˌɛðʔelsə ˈa pˈas tˈʔel: dˈu skˈal ʋˈɛʔʌ ʔʌpmˈɛɐ̯ksʔʌm pˈɒ, ˈa dˈe kˈɔn ˈɛɐ̯ dˈe sˈʔenəst ˈʔuðlˌʔœbnə pˈas, dˈɛɐ̯ kˈan bɐ̯ˈuəs, ʋˈes dˈu fʁˈʔamʋisˌʔʌ ˈet ˈʔuðlˌœbəð pˈas, nˈʌ dˈu ˈansœjˌʔʌ ˈʔʌm nˈyt pˈas."
+      }
+    ]
+  }
+}
