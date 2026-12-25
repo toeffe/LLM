@@ -1,0 +1,869 @@
+{
+  "speaker_id": "mic",
+  "revision": "3dd07186e806fdc3931a3d17b4a16373b2a81e8a",
+  "kept": 9556,
+  "excluded": 141,
+  "hours": {
+    "train": 14.4342,
+    "validation": 0.7728,
+    "test": 0.7713
+  },
+  "counts": {
+    "train": 8601,
+    "validation": 478,
+    "test": 477
+  },
+  "exclusion_reasons": {
+    "long_silence": 43,
+    "too_long": 90,
+    "too_short": 8
+  },
+  "exclusions": [
+    {
+      "row": 8,
+      "transcription_id": 8,
+      "reason": "long_silence",
+      "text": "20:18"
+    },
+    {
+      "row": 9,
+      "transcription_id": 9,
+      "reason": "too_long",
+      "text": "Mange dramaer har en tendens til at have et romantisk fokus, som Princess Hours, You're Beautiful, Playful Kiss, My Name is Kim Sam Soon, Boys Over Flowers, Winter Sonata, Autumn in My Heart, Full House, City Hunter, All About Eve, Secret Garden, I Can Hear Your Voice, Master's Sun, My Love from the Star, Healer, Descendants of the Sun and Guardian: The Lonely and Great God."
+    },
+    {
+      "row": 17,
+      "transcription_id": 17,
+      "reason": "too_long",
+      "text": "En række større film er optaget i Gold Coast: Scooby Doo (2002), House of Wax (2005), Superman Returns (2006), Unbroken (2014), The Inbetweeners 2 (2014), San Andreas (2015) Pirates of the Caribbean: Salazar's Hævn (2017), Kong: Skull Island (2017), Thor: Ragnarok (2018), Pacific Rim: Uprising (2018) og Aquaman (2018)."
+    },
+    {
+      "row": 29,
+      "transcription_id": 29,
+      "reason": "long_silence",
+      "text": "Glumsø"
+    },
+    {
+      "row": 96,
+      "transcription_id": 96,
+      "reason": "too_long",
+      "text": "Iblandt byens mange foreninger havde Horsens FS Fodbold (stiftet den 4. november 1915) været den mest succesfulde på det sportslige område med en kortvarig storhedstid i slutningen af 1960'erne, hvor man hentede sine eneste medaljer i historien i form af en tredjeplads (bronze) i 1967-sæsonen i 1. division – den daværende bedste danske fodboldrække; Men førsteholdet rykkede i 1970-sæsonen ned i 2. division (den daværende næstbedste række) og efterfølgende 3. division (den daværende tredjebedste række) og endelig Danmarksserien i 1980-sæsonen."
+    },
+    {
+      "row": 97,
+      "transcription_id": 97,
+      "reason": "too_long",
+      "text": "SLAYER, CARCASS, DIMMU BORGIR, MORBID ANGEL, KILLSWITCH ENGAGE, SONATA ARCTICA, FIELDS OF THE NEPHILIM, AMON AMARTH, MOKOMA, KREATOR, STAM1NA, ENTOMBED, DIABLO, JOB FOR A COWBOY, BEHEMOTH, NILE, KALMAH, DREAM EVIL, TYR, PRIMORDIAL, KORPIKLAANI, THE SORROW, THE SCOURGER, NOXA, SOTAJUMALA, KYPCK, KIUAS, GHOST BRIGADE, DISCARD, TRACEDAWN, SHADE EMPIRE, DYING FETUS."
+    },
+    {
+      "row": 130,
+      "transcription_id": 130,
+      "reason": "long_silence",
+      "text": "The rationale for this is that all job roles are equally necessary to the good performance of the business, and should therefore be equally remunerated – Calverts have never found that their pay system makes it difficult to recruit or retain workers."
+    },
+    {
+      "row": 136,
+      "transcription_id": 136,
+      "reason": "too_long",
+      "text": "Af andre Dylanplader bør især fremhæves The Times They Are A-Changin' (1964), Another Side of Bob Dylan (1964), John Wesley Harding (1967), Blood on the Tracks (1975), Desire (1976), Infidels (1983), Biograph (1985) (dog ikke et studiealbum, men et album som opsamlede en masse gamle tidligere kasserede numre og alternative indspilninger af kendte numre), Oh Mercy (1989), Time Out of Mind (1997), \"Love and Theft\" (2001) og Modern Times' (2006)."
+    },
+    {
+      "row": 154,
+      "transcription_id": 154,
+      "reason": "too_long",
+      "text": "Den massefylde man kan måle for iridium er kun en anelse lavere end for tilsvarende målinger på osmium, men beregninger på disse metallers krystalgitter, som muligvis giver anledning til mere præcise tal, sætter iridiums massefylde til 22,650 gram per kubikcentimeter; en kende tungere end de 22,610 g/cm³ for osmium, som ellers normalt tilskrives rekorden i massefylde blandt grundstofferne."
+    },
+    {
+      "row": 156,
+      "transcription_id": 156,
+      "reason": "too_long",
+      "text": "His Majesty's government view with favour the establishment in Palestine of a national home for the Jewish people, and will use their best endeavours to facilitate the achievement of this object, it being clearly understood that nothing shall be done which may prejudice the civil and religious rights of existing non-Jewish communities in Palestine, or the rights and political status enjoyed by Jews in any other country."
+    },
+    {
+      "row": 183,
+      "transcription_id": 183,
+      "reason": "too_long",
+      "text": "Man lærte her for første gang i dansk skønlitteratur den diplomatiske verden at kende med dens slebne former, dens blik på livet de haut en bas, dens intriger og sarkasmer, og det forhøjede ikke lidt den pikante nydelse, at man bag de optrædende personligheder mente at kunne skimte virkelig eksisterende mennesker fra det københavnske selskabslivs øverste lag; over for denne verden stilles så en begavet ung borgerlig, der ved egen dygtighed og ved lykkens medbør når frem til det fast uopnåelig høje mål, hans kærlighed har sat sig: besiddelsen af en lige så skøn som elskelig kvinde af den allerfornemste udenlandske herkomst, hvorpå lykken endnu en sidste gang skænker ham sin gunst ved at lade ham og hans elskede dø i hinandens arme i deres livs saligste øjeblik, inden Besiddelsens vane har svækket deres følelse."
+    },
+    {
+      "row": 333,
+      "transcription_id": 333,
+      "reason": "too_long",
+      "text": "En ekspedition der mislykkedes ved Slaget ved Salamis år 480 f.Kr.. Videre siger Herodot, at Xerxes trøstede sig i sit harem, hvad der igen også passer med indsamlingen af jomfruer til haremmet i Xerxes' syvende regeringsår (Est 2, 3.16.19) , dvs. omkring år 479 f.Kr.. Så nære overensstemmelser kunne tyde på en tidligere affatning, og at historien måske er mere pålidelig, end den oftest betragtes som i dag."
+    },
+    {
+      "row": 339,
+      "transcription_id": 339,
+      "reason": "too_long",
+      "text": "Blandt de mest almindelige druesorter i staten er de europæiske Cabernet Franc, Cabernet Sauvignon, Merlot, Chardonnay, Viognier, Petit Verdot, Pinot Gris, Pinot Noir og Sauvignon Blanc foruden italienske druer som Nebbiolo, Sangiovese og Montepulciano Blandt de lokale druesorter er stadig Scuppernong, men også Catawba, Delaware, Concorde og Muscadine."
+    },
+    {
+      "row": 453,
+      "transcription_id": 453,
+      "reason": "too_long",
+      "text": "1798 gik han som chef for briggen Nidelven til Middelhavet, underlagde sig kommandørkaptajn Steen Bille og benyttedes af denne til at konvojere og beskytte dansk-norske handelsskibe, et hverv, der fordrede både mod og snildhed over for de mange engelske og franske orlogsmænd, men som han løste særdeles godt; han forblev der indtil 1800 og fik ved sødefensionsforanstaltningerne den påfølgende vinter kommandoen over den lille fregat Elven, som i slaget på Reden 2. april 1801 gjorde tjeneste som repetitør."
+    },
+    {
+      "row": 472,
+      "transcription_id": 472,
+      "reason": "too_long",
+      "text": "De ni lokale bryggerier var: Flowers & Co på Cowley Road, Hall's St Giles Brewery, Hall's Swan Brewery (se nedenfor), Hanley's City Brewery på Queen Street, Le Mills's Brewery i St. Ebbes, Morrell's Lion Brewery på St Thomas Street (se nedenfor), Simonds's Brewery på Queens Street, Weaving's Eagle Brewery (til 1869 kendt som Eagle Steam Brewery) på Park End Street og Wotten and Cole's St. Clement's Brewery."
+    },
+    {
+      "row": 478,
+      "transcription_id": 478,
+      "reason": "too_long",
+      "text": "efter sin debut i A Certain Smile, medvirkede han i mange forskellige film Compulsion (1959) som han vandt en pris for på Cannes Film Festival, A Circle of Deception (1960), Crack in the Mirror (1960), titelrollen i Francis of Assisi (1961), A Rage to Live (1965), The Bridge at Remagen,(1969), Escape from the Planet of the Apes (1971), The Way We Were (1973), Gold (1974), Bug (1975), Dirty Harry renser ud (1976), The Swarm (1978), Piranha (1978), Dirty Harry vender tilbage (1983) og Lords of the Deep (1989)."
+    },
+    {
+      "row": 488,
+      "transcription_id": 488,
+      "reason": "too_long",
+      "text": "Team, Grande-Marlaska, Health, Holly Golightly & The Brokeoffs, Holy Fuck, It's Not Not, Kavinsky, Kinski, Les Savy Fav, Lightspeed Champion, Madee, Man Man, The Mary Onettes, Mary Weiss, The Marzipan Man, Menomena, Messer Chups, Midnight Juggernauts, Mission Of Burma, Mixmaster Mike, Model 500, MV & EE with The Golden Road, Nick Lowe, No Age, The Notwist, Okkervil River, Om, Para One, Pissed Jeans, Polvo, Port O'Brien, Portishead, Prinzhorn Dance School, Public Enemy performing It Takes A Nation Of Millions To Hold Us Back, Robert Hood, Rufus Wainwright, The Rumble Strips, Scout Niblett, Sebadoh, Shipping News, Silver Jews, Simian Mobile Disco, Six Organs Of Admittance, Stephen Malkmus & The Jicks, The Strange Death Of Liberal England, Subterranean Kids, Supermayer, Surkin, The Swell Season, Tachenko, Tarántula, Thomas Brinkmann, Throbbing Gristle, Tiefschwarz, Tindersticks, Träd Gräs och Stenar, Vampire Weekend, Vórtice, Voxtrot, White Williams, Why?, Young Marble Giants, Yuri Landman (masterclass), McEnroe, Lidia Damunt, Tachenko + Abraham Boba, Russian Red + Havalina, The Right Ons, Holy Fuck, Aaron Thomas, Kinski, Lightspeed Champion, Stephen Malkmus, La Bien Querida, Manos De Topo, Cultural Solynieve"
+    },
+    {
+      "row": 489,
+      "transcription_id": 489,
+      "reason": "too_long",
+      "text": "Selvom der på verdensplan er blevet skåret ned i journalistbestanden, har lanceringen af de mange pressemeddelelser samt entiteter såsom Europe by Satellite og EuroparlTV ført mange nyhedsorganisationer til at mene at de kan dække EU ud fra en kombination af disse officielle kilder og nyhedsbureauer."
+    },
+    {
+      "row": 590,
+      "transcription_id": 590,
+      "reason": "too_long",
+      "text": "- 14. juni og havde følgende kunstnere på programmet: Alt-J, Antony and the Johnsons, Ben Howard, Broken Twin, Calexico, Carl Barât and the Jackals, De Eneste To, Death Cab for Cutie, Earl Sweatshirt, Emilie Nicolas, FKA Twigs, George Ezra, Go Go Berlin, Grace Jones, GusGus, Incubus, Interpol, Jack Garratt, John Grant, José González, Little Dragon, Matthew E. White, MØ, Placebo, Rangleklods, Savages, Seasick Steve, S!vas, Spids Nøgenhat, St. Paul and the Broken Bones, The Black Keys, The Minds of 99, The Jesus and Mary Chain, The Parov Stelar Band, Scarlet Pleasure, Ulige Numre, Underworld, Wolf Alice, Wu-Tang Clan, Years & Years"
+    },
+    {
+      "row": 782,
+      "transcription_id": 782,
+      "reason": "too_short",
+      "text": "Safari var en blanding af fredagsunderholdning med Jan Glæsels orkester, optræden af livemusikere i den lettere genre og absurde sketches, der lånte fra de engelske komikere Stephen Fry og Hugh Lauries arbejde – især programmet A Bit of Fry & Laurie."
+    },
+    {
+      "row": 803,
+      "transcription_id": 803,
+      "reason": "too_long",
+      "text": "Kibsgaard har bl.a. spillet og indspillet med følgende bands og solister: Kaya, Peaches & Bobo, Bamboo Brothers, Morten Remar, Sissel Kyrkjebø, Trine Rein, Eva Madsen, Rockers by Choice, Sound of Seduction, Majbritte Ulrikkeholm, You Know Who, Lars Muhl, Aqua, Brødrene Olsen, Michael Learns to Rock, Daniel, Bobo Moreno, Al Agami, Stig Kreutzfeldt, Infernal, Det Brune Punktum, Søren Sko, DR UnderholdningsOrkestret og DR SymfoniOrkestret, Sønderjyllands Symfoniorkester, Søs Fenger, Chris Minh Doky, Malene Mortensen, Katrine Madsen, Alberte, Lis Sørensen, Martin Brygmann, Nabiha, mm."
+    },
+    {
+      "row": 887,
+      "transcription_id": 887,
+      "reason": "too_long",
+      "text": "Henry II var den tredje søn af kaptajn Henry Lee I (1691-1747) fra “Lee Hall”, Westmoreland County og hans kone, Mary Bland (1704-1764), hvis mor var en grandtante til præsident Thomas Jefferson afstammede fra kongerne John af England, Edward I af England, Jean de Brienne af Jerusalem, Edward III af England og Pedro I of Castile ."
+    },
+    {
+      "row": 897,
+      "transcription_id": 897,
+      "reason": "too_short",
+      "text": "Mårslet"
+    },
+    {
+      "row": 929,
+      "transcription_id": 929,
+      "reason": "long_silence",
+      "text": "Ustaz Muhammed Yusuf, (født 1970 i Girgir, Yobe, død 30. juli 2009 i Maiduguri, Borno), var en nigeriansk prædikant og islamistisk leder for gruppen Boko Haram fra 2002 og til sin død."
+    },
+    {
+      "row": 1001,
+      "transcription_id": 1001,
+      "reason": "too_long",
+      "text": "Denne fastslog, at den britiske regering \"så med velvilje på oprettelsen af et nationalt hjem for det jødiske folk i Palæstina […] idet det er klart forstået at ingenting skal gøres som kan fordømme den civile og religiøse ret for eksisterende ikke-jødiske samfund i Palæstina\" (\"view[ed] with favour the establishment in Palestine of a national home for the Jewish people […] it being clearly understood that nothing shall be done which may prejudice the civil and religious rights of existing non-Jewish communities in Palestine\")."
+    },
+    {
+      "row": 1265,
+      "transcription_id": 1265,
+      "reason": "too_long",
+      "text": "Court huskes især for sine roller i en række betydningsfulde engelske og amerikanske horror- og science fiction-film, deriblandt Devil Girl from Mars (1954), The Curse of Frankenstein (1957), The Man Who Could Cheat Death (1959), Doctor Blood's Coffin (1961), Premature Burial (1962), The Raven (1963), The Masque of the Red Death (1964) og The Final Conflict (1981)."
+    },
+    {
+      "row": 1272,
+      "transcription_id": 1272,
+      "reason": "too_long",
+      "text": "Det kan ikke nægtes, at da Rostgaard døde var det ikke store resultater, hans varme kærlighed til forskningen havde bragt; men når man trods hans vitterlige mangler ikke kan andet end anerkende denne kærlighed, så må der endnu som et nyt vidnesbyrd derom anføres, at han ved testamentariske bestemmelser lod henlægge en sum penge, der ved tilskud efterhånden skulle vokse således at der deraf med tiden kunne oprettes visse legater til brug for forskningen, blandt andet til at lønne en professor i den nordiske historie og de nordiske oldsager (professor Rostgardianus)."
+    },
+    {
+      "row": 1377,
+      "transcription_id": 1377,
+      "reason": "too_long",
+      "text": "Mange af stemme læggerne er fra det tidligere Crash of the Titans har fået de gentagende roller, inklusiv Jess Harnell, Greg Eagles, Lex Lang, Debi Derryberry, Nolan North, John DiMaggio, Chris Williams og Amy Gross som stemmerne af Crash Bandicoot, Aku Aku, Doctor Neo Cortex, Coco Bandicoot, Doctor N. Gin, Uka Uka, Crunch Bandicoot og Nina Cortex henholdsvis."
+    },
+    {
+      "row": 1455,
+      "transcription_id": 1455,
+      "reason": "too_long",
+      "text": "Når nabostjernen er nået til den periode af sit livsløb, hvor den er blevet en diffus, rød kæmpe, og hvis afstanden mellem den og den hvide dværg er mindre end 1,22 gange kæmpens diameter, er de to komponenter så tæt på hinanden, at de mister rotations- og baneenergi ved tide\"vands\"bølger forårsaget af gensidig tiltrækning – gravitation – og systemet ender med synkron rotation og en cirkulær bane, i en tilstand af minimumsenergi for deres vinkelmoment."
+    },
+    {
+      "row": 1472,
+      "transcription_id": 1472,
+      "reason": "too_long",
+      "text": "Times anmelder James Poniewozik kaldet \"You Win or You Die\" den \"mest spændende og tematisk rige time til dato,\" AOL TV's Maureen Ryan fandt det en fremragende udflugt, at \" Opleve Stakes oprejst i tilfredsstillende og spændingsfyldt måder\" , og HitFix's Alan Sepinwall kaldte det en fantastisk episode og roste hvordan \"det sat fokus på de karakter, der er skurke i Ned Starks version af historien\"."
+    },
+    {
+      "row": 1484,
+      "transcription_id": 1484,
+      "reason": "too_long",
+      "text": "Mister (\"Broken Wings\", \"Kyrie\"), Jan Hammer (\"Miami Vice Theme\", \"Crockett's Theme\"), Johnny Logan (\"What's Another Year\", \"Hold Me Now\"), Vanessa Paradis (\"Joe Le Taxi\", \"Be My Baby\"), Curtis Stigers (\"I Wonder Why\", \"You're All That Matters To Me\"), Ugly Kid Joe (\"Everything About You\", \"Cats In The Cradle\"), Wheatus (\"Teenage Dirtbag\", \"A Little Respect\"), Tone Loc (\"Wild Thing\", \"Funky Cold Medina\"), Natural Born Hippies (\"Lola (If You Ever...)\", \"In Your Dreams\"), Maria Lucia (\"Taking Back My Heart\", \"Something Worth Leaving Behind\"), Fu:el (\"Please Please\", \"Next Summer\"), Innocent Blood (\"Den Første Gang\", \"Gennem Ild\") og In-Grid (Tu Es Foutu (Tu M'as Promis...)\", \"In-Tango\"), som hver især er særlig kendt for sine to store mainstream hits."
+    },
+    {
+      "row": 1525,
+      "transcription_id": 1525,
+      "reason": "too_long",
+      "text": "Til de her lejlighedsvis omtalte portrætter må føjes som vigtige led i en historiske oversigt over Holbeins portrætkunst billeder som: Portræt af en ubekendt mand (1511, Darmstadt), det tidligste, man har af Holbeins hånd, Thomas More (privat eje, London), Sir Guildeford (1527, Windsor), den gamle mand i Pradomuseet i Madrid, Sir Tuke (München), hovedværket De to Gesandter (1533, kom 1892 fra Longford Castle til National Gallery), falkoneren Chesemann (Haag), Prins Edvard som barn (Hannover), Sir Southwell (1536, Uffizi), guldsmeden Moretto (Dresdens Galleri), der har udført mange pragtarbejder efter Holbeins tegning, og kongens gamle livlæge, J. Chamber, i Wiens Hofmuseum, som også ejer et udmærket billede af en ubekendt dame — denne portrætkunst, der i sit slags hører til verdens ypperste: så ærlig, uopstillet og objektiv, måske ikke loddende de største dybder, men træfsikker og jævn; dens pensel dvæler nænsomt og kærlig ved enkeltheder og giver ofte bitingene selvstændig malerisk værd (f.eks. i billedet af Gyze), men den glemmer ikke de store linjer, tegningens fine silhuetvirkning og sætter ofte lokalfarven op i brede, dekorative flader af stor harmonisk virkning (ofte blå baggrund)."
+    },
+    {
+      "row": 1526,
+      "transcription_id": 1526,
+      "reason": "too_long",
+      "text": "Hugh Laurie, Chris Martin, J. K. Rowling, 50 cent, Tom Petty, Spinal Tap, Joe Namath, George Harrison, James Earl Jones, Jay Leno, U2, Steve Martin, The Who, Tito Puente, Buzz Aldrin, Mark Hamill, Paul McCartney, Cypress Hill, The Smashing Pumpkins, Peter Frampton, Sonic Youth, Mickey Rooney Brian Setzer, Mick Jagger, Keith Richards, Lenny Kravitz, 'N Sync, Justin Bieber og mange flere har optrådt i The Simpsons."
+    },
+    {
+      "row": 1562,
+      "transcription_id": 1562,
+      "reason": "too_long",
+      "text": "Mange vil nok hævde at Mustangen først med den nye 2005 model lever op til sit oprindelige navn, men endnu flere vil hævde at med 30 års jubilæumsmodellen 1994 blev den for alvor genfødt – det vidner nutidens store Mustang træf i USA klart om – her er det ofte således at halvdelen af de udstillede Mustang nu er fra 1994 og op – selv her i 2007 udstiller man sågar de tidligste 2008 modeller, mange er ofte customized – dvs ejeren har bygget videre på bilen, og det er netop en af forklaringerne på den udødelige popularitet Mustangen har haft – man kan få et hav af tuningsdele, stylingsdele – de fleste billige i forhold til hvad sådan noget ellers koster."
+    },
+    {
+      "row": 1603,
+      "transcription_id": 1603,
+      "reason": "too_long",
+      "text": "Blandt andre af Quaids tvoptrædener kan nævnes en sæson på holdet bag Saturday Night Live (1985–1986), rollen som revolvermanden John Wesley Hardin i miniserien Streets of Laredo og en ledende rolle i den kortlivede serie The Brotherhood of Poland, New Hampshire (2003) og Davis Rules (1991-1992), såvel som i den todelte filmatisering af John Steinbecks roman Mus og mænd, hvor han spillede rollen som Lenny."
+    },
+    {
+      "row": 1609,
+      "transcription_id": 1609,
+      "reason": "too_long",
+      "text": "Temaer som højteknologiske \"Klondyke\"-agtige byer, optagede eller transmitterede stimuli (der senere blev til \"sim-stim\", der optræder så hyppigt i Neuromantiker) og den dystopiske sammensmeltning af teknologi og menneske, er allerede tydelige elementer i hans første udgivne novelle Stumper af et rosenhologram (originaltitel Fragments of a Hologram Rose – findes i novellesamlingen Johnny Mnemonic og andre historier)."
+    },
+    {
+      "row": 1718,
+      "transcription_id": 1718,
+      "reason": "too_long",
+      "text": "Et særkende for operetterne er, at mange af dem indeholder en indlagt \"patter song\"; en tungebrækkende, ofte rimende, tekst, som synges under meget stor hastighed; særligt \"I am the very model of a modern Major-General\" (Generalmajoren, \"The Pirates of Penzance\"), \"Nightmare Song\" (Lord Chancellor, \"Iolanthe\"), \"My Name is John Wellington Wells\" (Troldmanden, \"The Sorcerer\") og \"My eyes are fully open to my awful situation\" (trio, \"Ruddigore\")."
+    },
+    {
+      "row": 1789,
+      "transcription_id": 1789,
+      "reason": "long_silence",
+      "text": "Man kan især kende ham på hans bredskyggede hat med et stort stykke stof, hans lange, sorte kappe, hans korshalskæde og hans sværd."
+    },
+    {
+      "row": 1857,
+      "transcription_id": 1857,
+      "reason": "too_long",
+      "text": "Den første linje af tredje vers henviser til et afgørende øjeblik med en kryptisk reference til Gud: \"Now when you work it out, I'm worse than you/Yeah, when you work it out I wanted to/Now, when you work out where to draw the line/Your guess is as good as mine\" (\"Nu hvor man tænker over det, er jeg slemmere end dig/Ja, når man tænker over det, ville jeg gerne/Nu, hvor du finder ud af hvor du skal trække grænsen/Er dit gæt lige så godt som mit\")."
+    },
+    {
+      "row": 1905,
+      "transcription_id": 1905,
+      "reason": "too_long",
+      "text": "Jordin var den fjerde vinder, der aldrig blev stemt blandt de tre dårligste (efter Kelly Clarkson, Carrie Underwood og Taylor Hicks) ; Cowell sagde “Jordin var den, der forbedrede sig mest gennem hele sæsonen – startede ikke som den bedste, men halvvejs igennem var dette den pige der pludselig fik momentum,” han supplerede ”Ung pige, sympatisk, og sangeren der vandt entertaineren over [Lewis].” (\"Jordin was the most improved over the whole season -- didn't start the best, but midway through this was the girl who suddenly got momentum,\" \"Young girl, likeable, and the singer won over the entertainer [Lewis].\")"
+    },
+    {
+      "row": 1914,
+      "transcription_id": 1914,
+      "reason": "too_long",
+      "text": "I foråret 1957 havde Ellen og Kristian Friis et indlæg i Bagsværd Folkeblad som indledtes således: ”Vi er nogle unge forældre, som gennem længere tid har lagt planer om en ny børneskole.- Grunden er den, at vi synes, der må være mange forældre, der som vi selv, kunne ønske, at der fandtes en lille skole, hvor lærerne havde tid til at drage omsorg for de enkelte elever og skabe om dem en atmosfære af tryghed, venlighed og respekt for medmennesket; en skole, hvor man ikke blot hældte så mange kundskaber på børnenes hjerner, som muligt, men hvor man tillige lærte dem at omgås mennesker og at kende glæden i at søge det bedste hos medmennesket i stedet for dets fejl.\""
+    },
+    {
+      "row": 1942,
+      "transcription_id": 1942,
+      "reason": "long_silence",
+      "text": "I 2002 turnerede medlemmer af Soft Machine – Hugh Hopper, Elton Dean, John Marshall og Allan Holdsworth – sammen og indspillede under navnet Soft Works."
+    },
+    {
+      "row": 1983,
+      "transcription_id": 1983,
+      "reason": "too_long",
+      "text": "Bandet selv fik beskeden blot 10- 12 timer forinden koncertstart, og de var tynget af beskeden, som de på deres egen netside www.composmentis.dk selv regerede følgende på: \"Not much to do about it, but we are of course quite disappointed to put it gently...\" Bandet som fik pladsen som opvarmingsorkester i stedet var den svenske gruppe, Blofly, og reaktionen på deres præstation var ikke velmodtaget af publikum, heller ikke i København."
+    },
+    {
+      "row": 2022,
+      "transcription_id": 2022,
+      "reason": "too_long",
+      "text": "Britiske premierministre som har studeret på Oxford tæller William Pitt den ældre, George Canning, Robert Gascoyne-Cecil, H. H. Asquith, Clement Attlee, Anthony Eden, Harold Macmillan, Edward Heath, Sir Harold Wilson, Lady Margaret Thatcher og David Cameron, og politikere som Boris Johnson (tidligere borgmester i London, nuværende udenrigsminister), og Rhodri Morgan (førsteminister for Wales fra 2000–09)."
+    },
+    {
+      "row": 2027,
+      "transcription_id": 2027,
+      "reason": "too_long",
+      "text": "\"We enjoin, that every priest zealously promote Christianity, and totally extinguish every heathenism; and forbid well worshipings, and necromancies, and divinations, and enchantments, and man worshipings, and the vain practices which are carried on with various spells, and with \"frithsplots\", and with elders, and also with various other trees, and with stones, and with many various delusions, with which men do much of what they should not."
+    },
+    {
+      "row": 2064,
+      "transcription_id": 2064,
+      "reason": "too_long",
+      "text": "Særligt succesfulde værker er for eksempel Rerendered (2005) for pianist og to assistenter, On And Off And To And Fro (2008) for vibrafon, sopransaxofon, kontrabas og tre musikere med megafoner, videoinstallation/perfromance Run Time Error (2009), Ouvertures (2010) for kinesisk gu zheng, sampler og orkester, Double Up (2010) for symfoniorkester, Black Box Music (2012) for performer, forstærket kasse, sinfonietta og video og Piano Concerto (2014) for klaversolo, sampler, video og symfoniorkester."
+    },
+    {
+      "row": 2193,
+      "transcription_id": 2193,
+      "reason": "too_long",
+      "text": "Dette førte til større roller, inklusiv i film som XX/XY (2002), Isabel Coixets My Life Without Me overfor Sarah Polley (2003), Jane Campions In the Cut overfor Meg Ryan (2003), Michel Gondrys Eternal Sunshine of the Spotless Mind (2004) og We Don't Live Here Anymore (2004), som er baseret på to noveller af Andre Dubus."
+    },
+    {
+      "row": 2228,
+      "transcription_id": 2228,
+      "reason": "long_silence",
+      "text": "I afsnit 15 synger Sumire Uesaka som Cure Cosmo \"Cosmic☆Mystery☆Girl\" (コズミック☆ミステリー☆ガール Cozumikku☆Misuterii☆Gaaru)."
+    },
+    {
+      "row": 2266,
+      "transcription_id": 2266,
+      "reason": "too_long",
+      "text": "Jørgensen, D/Troit, Deerhunter, Diplo, Dizzy Mizz Lizzy, Father John Misty, Findlay, Francobollo, Future Islands, Gang Of Youths, Gilli/Kesi, Greta Van Fleet, Jimmy Eat World, Kellermensch, Liam Gallagher, Lydmor, Marvelous Mosell, Mashrou’ Leila, MC50, Mike D, N.E.R.D., Nik & Jay, Queens of the Stone Age, Rex Orange County, Rhye, Richie Hawtin, Rival Sons, Rostam, Sleaford Mods, Soleima, The Internet, The National, The War on Drugs, Thundercat, Tom Grennan, Tyler The Creator, Warpaint, Yungblud."
+    },
+    {
+      "row": 2317,
+      "transcription_id": 2317,
+      "reason": "too_long",
+      "text": "\"The United States may settle friendly Indians in any part of the Cherokee country west of 96°, to be taken in a compact form in quantity not exceeding one hundred and sixty acres for each member of each of said tribes thus to be settled; the boundaries of each of said districts to be distinctly marked, and the land conveyed in fee-simple to each of said tribes to be held in common or by their members in severalty as the United States may decide.\""
+    },
+    {
+      "row": 2383,
+      "transcription_id": 2383,
+      "reason": "too_long",
+      "text": "\"Shop Around\" blev fulgt op af en række yderligere hits, bl.a. \"You Really Got a Hold on Me\" (Top 10) (1962), \"What's So Good About Goodbye\" (1962), \"I'll Try Something New (1962)\" \"Mickey's Monkey\" (Top 10) (1963), \"I Gotta Dance to Keep From Crying\" (1963), \"I Like It like That\" (1964), \"That's What Love Is Made Of\" (1964), \"Come On Do the Jerk\" (1964), \"Going to a Go-Go\" (1965), \"My Girl Has Gone\" (1965), \"The Tracks of My Tears\" (1965), og gruppens signatursang, \"Ooh Baby Baby\" (alle Top 20, 1965)."
+    },
+    {
+      "row": 2424,
+      "transcription_id": 2424,
+      "reason": "too_long",
+      "text": "3, Tzigane, Union Jack, Vienna Waltzes, Western Symphony, og Who Cares?, Jerome Robbins en Fauns Eftermiddag, Andantino, The Cage, The Four Seasons, Gershwin Concerto, I’m Old Fashioned, In the Night, Moves, Opus 19/The Dreamer, Other Dances og Suite of Dances, samt Peter Martins Tornerose og Svanesøen, Robert La Fosse og Robert Garlands Tributary, Sean Lavery’s Romeo og Julie og Richard Tanners A Schubert Sonata."
+    },
+    {
+      "row": 2487,
+      "transcription_id": 2487,
+      "reason": "too_long",
+      "text": "Coachellas 2015 lineup består blandt andet af AC/DC, Jack White, Drake, Flying Lotus, Lykke Li, Florence and the Machine, Mac DeMarco, Tyler the Creator, Run the Jewels, Perfume Genius, SBTRKT, FKA Twigs, Ratatat, the Weeknd, Todd Terje, Action Bronson, Jamie xx, St. Vincent, Panda Bear, Cloud Nothings, Azealia Banks, Caribou, Swans, The War on Drugs, genforeningen af Ride, Jenny lewis, Father John Misty, Ghostface Killah & Raekwon, Tame Impala, Steely Dan, Kaskade, David Guetta, John Talabot, Stromae, DJ Snake, Vic Mensa, Kimbra, Kiesza, Glass Animals, Pete Tong, Alison Wonderland, Bad Suns, Duke Dumont, Lil B, Flosstradamus, Yellow Claw, Gesaffelstein, Yelle, What So Not og Mø"
+    },
+    {
+      "row": 2549,
+      "transcription_id": 2549,
+      "reason": "too_long",
+      "text": "Ligesom de tidligere Monkey Island-spil blev CMI modtaget med næsten udelukkende positive anmeldelser i pressen.GameSpot's Michael E. Ryan roste den grafiske fremstilling for at have gjort spillet \"lige så sjovt at se på som at spille\", Peter Rollo fra JustAdventure fremhævede at \"musikken var den bedste jeg nogensinde har hørt i et spil; [...] den stopper aldrig og bliver aldrig irriterende; det er altid en glæde at høre den\", anmelderen fra RPGFan var glad for at \"tilføjelsen af detaljeret grafik samt talt dialog tog den allerede hylende morsomme historie op på et helt nyt niveau\", mens Jordan Thomas fra Adrenaline Vault sammenlignede CMI med adventuregenren som helhed og sagde: \"De to vigtigste dele af et adventurespil er et godt plot forbundet med en stærk dialog."
+    },
+    {
+      "row": 2589,
+      "transcription_id": 2589,
+      "reason": "too_long",
+      "text": "Han tilføjede også, at ”vi har også arbejdet på at bruge metaforer… for på en måde at maskere bogstavelige ting der er sket for os…..” Kevin Jonas tilføjede også, at ”den overordnede besked er, at det er de samme gamle Jonas Brothers, på en måde” og, at de vil tilføje ”forskellige musikalske instrumenter, som vil tilføje og bygge til den lyd vi allerede har.”(” all things we've gone through, personal experiences we get inspiration from” ” we've also been working on trying to use metaphors...to kind of mask a literal thing that happens to us......” ” the overall message is its the same old Jonas Brothers, in a sense” ” different musical instruments that are going to add and build to the sound we already have.”) Musikalsk indflydelse på dette album inkluderer Elvis Castello, The Zutons, Coldplay og Niel Diamond ."
+    },
+    {
+      "row": 2611,
+      "transcription_id": 2611,
+      "reason": "too_short",
+      "text": "Men det sku ellers pænt af dig."
+    },
+    {
+      "row": 2616,
+      "transcription_id": 2616,
+      "reason": "long_silence",
+      "text": "Buddinge"
+    },
+    {
+      "row": 2649,
+      "transcription_id": 2649,
+      "reason": "too_long",
+      "text": "Candlelight Storbritannien: 1349, Abigail Williams, Age of Silence,* Averse Sefira,* Blut aus Nord, Carnal Forge,* Crionics, Crowbar, Dam, Daylight Dies, Emperor, Epoch of Unlight,* Forest Stream, Furze,* Grimfist, Ihsahn, Illdisposed,* Insomnium, Kaamos, Lost Eden,* Manes,* Mithras, Myrkskog, Nebelhexe,* Novembers Doom,* Octavia Sperati, October File,* Omnium Gatherum,* Onslaught,* Paganize,* Pantheon I,* Sear Bliss,* The Seventh Cross, Sigh,* Starkweather, Stonegard, Subterranean Masquerade,* Thine Eyes Bleed,* Throne of Katarsis,* To-Mera, Wolverine, Zyklon"
+    },
+    {
+      "row": 2663,
+      "transcription_id": 2663,
+      "reason": "too_long",
+      "text": "Blandt de mest berømte biskopper i Lincoln var Robert Bloet, der var kong Henrik I's justiciar (en titel sammenlignelig med en nutidig premierminister); Hugh af Avalon, katedralbyggeren, der blev gjort til helgen som Sankt Hugh af Lincoln; Robert Grosseteste, intellektuel fra det 13. århundede; Henrik Beaufort, politiker dybt involveret i rosekrigene; Philip Repyngdon, kong Henrik IV's kapellan og Wycliffes forsvarer; Thomas Wolsey, senere kardinal i Rom."
+    },
+    {
+      "row": 2733,
+      "transcription_id": 2733,
+      "reason": "too_long",
+      "text": "John, Ry Cooder, Davy Graham, Maria Muldaur, Rory Block, Grateful Dead, Gene Autry, Odetta, Billy Childish (som navngav sin søn Huddie), Mungo Jerry, Paul King, Led Zeppelin (\"Gallows Pole\"), Van Morrison, Michelle Shocked, Tom Waits (\"Goodnight, Irene\"), Scott H. Biram, Ron Sexsmith, British Sea Power, Rod Stewart, Ernest Tubb, Nick Cave and the Bad Seeds (\"Black Betty\"), Blind Willies(\"In the Pines\"), The White Stripes (\"Boll Weevil\"), The Fall, Hole, Smog, Old Crow Medicine Show, Spiderbait, Meat Loaf, Ministry, Raffi, Rasputina, Rory Gallagher, the Sensational Alex Harvey Band, Deer Tick, Hugh Laurie, X, Bill Frisell, Koerner, Ray & Glover, Red Hot Chili Peppers, Nirvana (\"Where Did You Sleep Last Night\", \"They Hung Him On A Cross\", \"Ain't It A Shame\", \"Gray Goose\"), Meat Puppets, Mark Lanegan, WZRD (\"Where Did You Sleep Last Night\") Nirvana (\"Where Did You Sleep Last Night\") og Gasolin'."
+    },
+    {
+      "row": 2740,
+      "transcription_id": 2740,
+      "reason": "too_long",
+      "text": "Af kongelige høvedsmænd i middelalderen kunne i øvrigt nævnes Høvedsmænd på Stegehus var Henning Moltke 1323, Fikke Moltke 1362, rigsråd Jens Rud 1396-1401, Valdemar Bydelsbak 1419, grev Vitslav af Eberstein, Erik Aagesen Thott 1457-64, Laurens Axelsen Thott 1465, Axel Valkendorf 1480, Vincens Iversen Dyre 1485, Mogens Gøye 1500 og Jørgen Rud 1503 og Anders Bille (fra 1505), der er bekendt af sit tapre forsvar af Stege, da lübeckerne, efter at være landede på øen 1510 og efter at have ødelagt købstaden Borre, angreb Stege selv og borgen; han tilføjede dem et så stort nederlag, at de måtte rømme øen."
+    },
+    {
+      "row": 2765,
+      "transcription_id": 2765,
+      "reason": "too_long",
+      "text": "Han forsvarede titlen ved WrestleMania X-Seven mod William Regal, men tabte den fire dage senere til Triple H. Sammen med Chris Benoit lykkedes det Jericho at vinde WWF Tag Team Championship under en episode af RAW over de regerende mestre Steve Austin og Triple H. Jericho og Benoit forsvarede VM-bælterne i den første Fatal Four Way Tables, Ladders, and Chairs match, hvor Benoit blev skadet og måtte være ude i et år, fordi han slog hovedet, da han røg igennem et bord."
+    },
+    {
+      "row": 2965,
+      "transcription_id": 2965,
+      "reason": "too_long",
+      "text": "Generelt stod han på god – dog til tider kølig – fod med samtidige som Hector Berlioz, Franz Liszt og Giacomo Meyerbeer, men i sine breve kritiserede han deres værker; om Liszts værker skrev han, at de var ”ringere end hans spil og […] kun beregnede til virtuoser”; om Berlioz’ ouverture Les francs-juges ”orkestreringen er så mudret […] at man er nødt til at vaske sine hænder efter at have rørt ved et af hans nodeark”; og om Meyerbeers opera Robert le diable ”jeg regner den for ligegyldig”, samt at skurken i operaen, Bertram, var ”en arm djævel”."
+    },
+    {
+      "row": 2988,
+      "transcription_id": 2988,
+      "reason": "too_long",
+      "text": "Stephen Thomas Erlewine fra Allmusic gav albummet fem ud af fem mulige stjerne og skrev at \"Paint the Sky with Stars: The Best of Enya var et fantastisk 16-sangs overblik over Enyas karrier, indeholdende 14 udvalgte numre fra The Celts, Watermark, Shepherd Moons og The Memory of Trees -- inklusive \"Caribbean Blue\", \"Anywhere Is\", \"Marble Halls\", \"Book of Days\" og selvfølgelig \"Orinoco Flow\" -- samt to tidligere uudgivede sange (\"Only If...\", \"Paint the Sky with Stars\") der passer godt ind sammen med hendes tidligere arbejde.\""
+    },
+    {
+      "row": 3013,
+      "transcription_id": 3013,
+      "reason": "too_long",
+      "text": "Rather than set up small engines of motivic materials and let them run free in a kind of random play of counterpoint, I used the fabric of continually repeating cells to forge large architectonic shapes, creating a web of activity that, even within the course of a single movement, was more detailed, more varied, and knew both light and dark, serenity and turbulence\" (\"i stedet for at starte små motorer med motivisk materiale og lade dem løbe frit i en slags tilfældigt kontrapunktisk spil, brugte jeg et stof af celler der til stadighed skaber store arkitektoniske former, der skaber et net af aktivitet, som selv inden for rammerne af en enkelt sats, blev mere detaljeret, mere varieret og kendte både lys og mørke, sindsro og turbulens\")."
+    },
+    {
+      "row": 3018,
+      "transcription_id": 3018,
+      "reason": "too_long",
+      "text": "The American Liberty League var en amerikansk organisation, som blev stiftet i 1934 af konservative Demokrater såsom Al Smith (Demokraternes præsidentkandidat i 1928), Jouett Shouse (tidligere højt placeret i partiet og medlem af Repræsentanternes Hus), John W. Davis (Demokraternes præsidentkandidat i 1924) og John Jacob Raskob (tidligere national formand for Demokraterne og fremtrædende modstander af Alkoholforbudet), Dean Acheson (senere udenrigsminister under Harry Truman) foruden mange industrifolk heriblandt Prescott Bush og medlemmer af Du Pont familien."
+    },
+    {
+      "row": 3020,
+      "transcription_id": 3020,
+      "reason": "too_long",
+      "text": "Berlioz skrev derpå: ”Når Den Store Ånd har sendt os til de evige jagtmarker, måtte vores krigere da hænge vores tomahawker side om side ved døren til rådskammeret.” I Leipzig nåede Gewandhausorchester Leipzig nye højder med Mendelssohn som dirigent; skønt han fokuserede på fortidens store komponister (der allerede dengang blev kaldt ”klassikerne”) dirigerede han også værker af Schumann, Berlioz, Gade og mange andre (deriblandt naturligvis sine egne værker)."
+    },
+    {
+      "row": 3044,
+      "transcription_id": 3044,
+      "reason": "too_long",
+      "text": "En lang række kunstnere har optrådt på Lollapalooza, fx Beastie Boys, Coldplay, Black Sabbath, Stone Temple Pilots, Depeche Mode, Deadmau5, Foo Fighters, Red Hot Chili Peppers, Pearl Jam, The Cure, Primus, The Killers, Rage Against the Machine, Arcade Fire, Nine Inch Nails, Jane's Addiction, X Japan, Audioslave, Siouxsie & the Banshees, The Smashing Pumpkins, Muse, Alice in Chains, Björk, MGMT, Foster the People, Tool, Hole, Body Count, Ice-T, Queens of the Stone Age, The Drums, The Strokes, Arctic Monkeys, Calvin Harris, Thenewno2, Fishbone, Kanye West, Daft Punk, Butthole Surfers og Lady Gaga."
+    },
+    {
+      "row": 3058,
+      "transcription_id": 3058,
+      "reason": "long_silence",
+      "text": "Macron er gift med Brigitte Trogneux, som er 24 år ældre end han selv, og som var hans lærer i La Providence-gymnasiet i Amiens."
+    },
+    {
+      "row": 3061,
+      "transcription_id": 3061,
+      "reason": "too_long",
+      "text": "The airport now offers nonstop flights from a variety of carriers to and from a number of destinations including London, England (LHR), Toronto, Canada (YYZ), Phoenix (PHX), Washington DC (IAD og DCA), Chicago (MDW og ORD), Minneapolis (MSP), Atlanta (ATL), New York (JFK og EWR), Philadelphia (PHL), Denver (DEN), Detroit (DTW), Miami (MIA), Los Angeles (LAX), San Francisco (SFO), Seattle (SEA) og andre større byer."
+    },
+    {
+      "row": 3108,
+      "transcription_id": 3108,
+      "reason": "too_long",
+      "text": "Over en periode på 35 år optrådte John Wayne i mere end 20 af Fords film, bl.a. Dilgencen (1939), Kavaleriets gule bånd (1949, originaltitel She Wore a Yellow Ribbon), Den tavse mand (1952, originaltitel The Quiet Man), Forfølgeren (1956), Ørnevinger (1957, originaltitel The Wings of Eagles) og Manden der skød Liberty Valance (1962, originaltitel The Man Who Shot Liberty Valance)."
+    },
+    {
+      "row": 3162,
+      "transcription_id": 3162,
+      "reason": "too_long",
+      "text": "The Patriot vandt en American Society of Cinematographers for Caleb Deschanel, en BMI Film og TV Awards for John Williams, to Blockbuster Entertainment Awards for Heath Ledger og Mel Gibson, en tysk Bogey Awards, en Harry Awards og til sidst to Hollywood Makeup Awards for Thomas Nellen, Wendy Bell, Patty York og Anita Brabec på den ene og for Kay Georgiou, Kelvin Trahan og Geraldine Jones på den anden."
+    },
+    {
+      "row": 3220,
+      "transcription_id": 3220,
+      "reason": "too_long",
+      "text": "I et interview i 2006 med bladet Best Life, sagde Quaid, at han i midten af 1990'erne led af anoreksi og sagde, \"I'd look in the mirror and still see a 180 lb (82 kg) guy, even though I was 138 pounds (62 kg),\" and \"for many years, I was obsessed about what I was eating, how many calories it had, and how much exercise I'd have to do\"."
+    },
+    {
+      "row": 3286,
+      "transcription_id": 3286,
+      "reason": "too_long",
+      "text": "Til gengæld ville USA endnu engang garantere, at det nye område skulle forblive deres for evigt (”… a permanent home, which shall, under the most solemn guarantee of the United States, be, and remain, theirs forever – a home that shall never, in all future time, be embarrassed by having extended around it lines, or placed over it, jurisdiction of a Territory or State…”)."
+    },
+    {
+      "row": 3288,
+      "transcription_id": 3288,
+      "reason": "too_long",
+      "text": "A Certain Ratio, A-Track, Alela Diane, Andrew Bird, Angelo Spencer, Aphex Twin, Ariel Pink, Art Brut, Bat For Lashes, Black Lips, Bloc Party, Bowerbirds, Carsick Cars, Chad VanGaalen, Crystal Antlers, Crystal Stilts, Cuzo, Damien Jurado, Dan Deacon Ensemble, Deerhunter, DJ Mehdi, Ebony Bones, El-P, Extra Life, Extraperlo, Fucked Up, Gang Gang Dance, Ghostface Killah, Girl Talk, Girls, Jarvis Cocker, Jason Lytle, Joe Crepúsculo, Joe Henry, John Maus, Karl Blau, Kimya Dawson, Kitty, Daisy and Lewis, Lemonade, Lightning Bolt, Magik Markers, Magnolia Electric Co., Mahjongg, Marnie Stern, Michael Mayer, Michael Nyman, My Bloody Valentine,Neil Young, Oneida, Phoenix, Plants & Animals, Ponytail, Rosvita, Shearwater, Shellac, Simian Mobile Disco, Skatebård, Sleepy Sun, Sonic Youth, Spectrum, Spiritualized, Squarepusher, Sunn O))), The Bad Plus, The Bug, The Drones, The Extraordinaires, The Jayhawks, The Jesus Lizard, The Lions Constellation, The Mae Shi, The New Year, The Pains Of Being Pure At Heart, The Secret Society, The Soft Pack, The Tallest Man On Earth, The Vaselines, Throwing Muses, Uffie, Veracruz, Vivian Girls, Wavves, Women, Wooden Shjips, Yo La Tengo, Zombie Zombie."
+    },
+    {
+      "row": 3302,
+      "transcription_id": 3302,
+      "reason": "too_long",
+      "text": "In this context, we are prepared to take collective action, in a timely and decisive manner, through the Security Council, in accordance with the Charter, including Chapter VII, on a case-by-case basis and in cooperation with relevant regional organizations as appropriate, should peaceful means be inadequate and national authorities manifestly fail to protect their populations from genocide, war crimes, ethnic cleansing and crimes against humanity."
+    },
+    {
+      "row": 3328,
+      "transcription_id": 3328,
+      "reason": "too_long",
+      "text": "I tillæg til adskillige Sandler-producerede film, har selskabet også udgivet film produceret af andre som Steven Brill (Little Nicky, Mr. Deeds), Dennis Dugan (The Benchwarmers, I Now Pronounce You Chuck and Larry, You Don't Mess with the Zohan, Grown Ups, Grown Ups 2), Frank Coraci (Click, Zookeeper, Blended), Fred Wolf (Strange Wilderness, The House Bunny), Tom Brady (The Animal, The Hot Chick, Bucky Larson: Born to Be a Star), Peter Segal (Anger Management, 50 First Dates, The Longest Yard) og Nicholaus Goossen (A Day with the Meatball, Grandma's Boy, The Shortcut)."
+    },
+    {
+      "row": 3379,
+      "transcription_id": 3379,
+      "reason": "too_long",
+      "text": "I 2017 fandt NorthSide sted i dagene 9.-11. juni, og på plakaten finder man 2manydjs, Agnes Obel, Bastille, Bisse, Chinah, Folkeklubben, Frank Ocean, Helgi Jonsson, IAMJJ, James Blake, Lightwave Empire, Liss, Mando Diao, MØ, Off Bloom, Peter Sommer & Tiggerne, Phlake, Primus, Radiohead, Rasmus Walter, Richard Ashcroft, Ride, Run the Jewels, Saveus, Sort Sol, Suspekt, The 1975, The Afghan Whigs, The Kills, The Prodigy, Thomas Dybdahl, Thomas Helmig, Tina Dickow, Tom Odell, Veronica Maggio, When Saints Go Machine, WhoMadeWho og Zirkus."
+    },
+    {
+      "row": 3394,
+      "transcription_id": 3394,
+      "reason": "too_short",
+      "text": "Farup"
+    },
+    {
+      "row": 3408,
+      "transcription_id": 3408,
+      "reason": "too_long",
+      "text": "Man kan mene hvad man vil om Anja Althaus kontante spillestil, men man kommer ikke udenom at hun også er en damn dygtig håndboldspiller, at hun kan gribe og score siger næsten sig selv for en stregspiller på det niveau, men hun gør det bedre end de fleste og så har Althaus en fantastisk god placeringsevne, ikke mindst hendes sammenspil med Grit Jurack er ekseptionelt flot og noget som fortjener sit eget kapitel i historien om Viborg HK i de her år.Link til original side med notits (nederst)"
+    },
+    {
+      "row": 3447,
+      "transcription_id": 3447,
+      "reason": "too_long",
+      "text": "Ifølge Mitchells mand, der foretog gennemlæsning, havde hans kone sløjfet et 30 siders kapitel, hvor Rhett låner Hetty Tarleton penge til at købe heste til sin mor for; adskillige sider om den uddannelse, man anså passende for en ung pige; et langt kapitel om, hvad der skete, efter at general Sherman indtog Atlanta, når læseren var optaget af det, der skete på Tara; mens 6-7 sider i sidste del, hvor Mammy forlader Scarlett for at rejse tilbage til Tara, blev forkortet til tre sætninger."
+    },
+    {
+      "row": 3518,
+      "transcription_id": 3518,
+      "reason": "too_long",
+      "text": "I 1990 blev en del af ritualerne, hvor medlemmerne symbolsk ville vise, at de ville skære deres hals over og mave op, hvis de fortalte, hvad der skete under ceremonien fjernet efter en spørgeskemaundersøgelse, som blev sat i værks for at finde ud af, hvorfor det kneb med at få folk til at tage til templet, i samme omgang blev en del af det skuespil eller den film der vises i templet, som viser en protestantisk præst som djævlens tjener fjernet, da mange af de nyomvendte mormoner blev forargede over at se en præst fra deres tidligere religion vist på denne måde."
+    },
+    {
+      "row": 3588,
+      "transcription_id": 3588,
+      "reason": "too_long",
+      "text": "Det gav internationale tophits som Another Step (Closer To You) (en duet med Junior), You Came, Never Trust A Stranger, Four Letter Word, If I Can't Have You (en coverversion af Yvonne Ellimans Bee Gees-komponerede sang fra filmen Saturday Night Fever) samt en cover af Supremes' You Keep Me Hangin' On — sidstnævnte nåede førstepladsen på US Hot 100 i 1987 – en plads hun overtog fra U2's With Or Without You."
+    },
+    {
+      "row": 3660,
+      "transcription_id": 3660,
+      "reason": "too_long",
+      "text": "Novellesamlingerne \"Troll och människor\", I—II (1915—1921) og \"Mårbacka\" (1921) viser igen, hvor stor hun er i den novellistiske legende- og eventyrform, og i sin roman \"Bannlyst\" (1918) har hun ladet sig inspirere af krigens, blodsudgydelsens vederstyggelighed, og tro mod sit forfatterskab og sit sind sætter hun det enkelte menneskes kamp og sejr over sig selv op imod massernes blindhed, men stiller man denne bog sammen med de bedste af hendes tidligere, kan den som i en sum vise, hvori dette forfatterskab har sin styrke og sin svaghed: hvad hun som barn og ung har hørt og set, er så at sige vokset i hendes sind, og med en sjælden frodig fantasi griber hun det, former det til på en ejendommelig måde."
+    },
+    {
+      "row": 3734,
+      "transcription_id": 3734,
+      "reason": "too_short",
+      "text": "Odinsgård"
+    },
+    {
+      "row": 3824,
+      "transcription_id": 3824,
+      "reason": "too_long",
+      "text": "I fordumstider var mosen mere fugtig og sumpet, end den er i dag, så i lune og fugtige sommeraftener og nætter kunne opstå Mor - ild (morild), der ses som en natlig lysen som skyldes mikroskopiske organismer, der vel er en slags selvlysende bakterie eller mider som opstår og muligvis kommer drivende udover kær og sumpede moser\".Gamle mennesker har fortalt hvordan de en sommeraften var kørt i mosen for at hente et læs tørv, da det pludselig trak op til uvejr, og de ville da skynde sig hjem, da blev både de og hestene overbegjort af Mor-ild (morild)."
+    },
+    {
+      "row": 3833,
+      "transcription_id": 3833,
+      "reason": "too_long",
+      "text": "His Majesty's Government view with favour the establishment in Palestine of a national home for the Jewish people, and will use their best endeavours to facilitate the achievement of this object, it being clearly understood that nothing shall be done which may prejudice the civil and religious rights of existing non-Jewish communities in Palestine, or the rights and political status enjoyed by Jews in any other country."
+    },
+    {
+      "row": 3883,
+      "transcription_id": 3883,
+      "reason": "too_long",
+      "text": "Stephen Thomas Erlewine fra Allmusic kommenterede at albummet ikke er lige så sjovt som Demis forrige album Don’t Forget, men han roste \"Here We Go Again,\" \"Solo,\" \"Remember December\" og \"So Far So Great\" som højdepunkter, som at være ”ideelt matchede til Demis teenager energi og ånd, som forbliver hendes mest tiltalende kvaliteter” Kerri Mason fra Billboard roser albummet for ikke at sætte sin lid til voldsomt til produktionen i forhold til mange andre Disney Stjerner og kalder Demi ”et naturtalent, som virkelig kan komme langt når hun er groet fra Disney.” (”praised the album for not relying heavily on production compared to other Disney Channel artists and called Lovato \"a natural talent who could really take flight after outgrowing Disney.\""
+    },
+    {
+      "row": 3942,
+      "transcription_id": 3942,
+      "reason": "too_long",
+      "text": "Carranza's attempt to impose his civilian candidate for the 1920 election and the opposition of the generals who had ousted him meant that Carranza was not honored as a revolutionary hero in the 1920s and 30s, and Carrancismo was seen as a \"deviation\", \"the tragic interim of the Carrancista period during which the values of la Revolución were transmuted and for a time defeated.\""
+    },
+    {
+      "row": 3973,
+      "transcription_id": 3973,
+      "reason": "too_long",
+      "text": "Tre-dobbelt Live LP med optagelser fra koncerten, udsendt den 14. november 1980 af pladeselskabet Irmgardz, med mange af de tidligste danske punkbands, Sods, No Knox, Support (Franz De Zaster og Eddie Haircut fra Brats + Peter Peter), Bollocks, Bubs, Prügelknaben, Gate Crashers, Mad Gustaf Band, D-Day, City Roots, Identity (Ballet Mécanique), You-X (City-X), Mc Värk (Art in Disorder), Black Badges og Radar, samt svenske Insect, Cellskräck og Usch."
+    },
+    {
+      "row": 3998,
+      "transcription_id": 3998,
+      "reason": "too_long",
+      "text": "Den blev accepteret af både RAF og Fleet Air Arm og blev et almindeligt tillæg til de forskellige eksportpakker: for eksempel fik Belgien 43 stk. i 1948–57, et lignende antal gik til Holland samtidigt, to kom til Syrien i 1952, seks til Israel i 1953 etc. På trods af flyets begrænsninger - ingen trykkabine eller bevæbning, begrænset instrumentering til instruktøren osv. - blev mere end 650 stk. T.7 fremstillet."
+    },
+    {
+      "row": 4090,
+      "transcription_id": 4090,
+      "reason": "too_long",
+      "text": "I 2009 blev 37 bands udvalgt: * Annasaid * Artificial Brothers * Asle Bjørn * Bodebrixen * Cherry Overdrive * Clash of you and ME * Copyfokking * Croisztans * Ditte Mellson * Emily & The Orgasm Addicts * Fantom * Farven Fornem * Hymns From Nineveh * Kings of Dark Disco * Kittyscope * Leonora * Let Me Play Your Guitar * Little Yells A Lot * M-Cnatet * Mego * Must Go Radio * My Evil Twin * Natten * Naughty Nites * Non+ * Opgang F * Riffelsyndikatet * Roxy Joules * Rubberhead Bandits * Scamp * Shotgun Revolution * Silver Gleaming Sound Machine * Tako Lako * The Olympics * The Spy In The Mes * Vampire Blow * We Go Ego"
+    },
+    {
+      "row": 4115,
+      "transcription_id": 4115,
+      "reason": "too_short",
+      "text": "Sønder Omme"
+    },
+    {
+      "row": 4146,
+      "transcription_id": 4146,
+      "reason": "too_long",
+      "text": "Det omfatter Adelaide Symphony Orchestra, Adelaide Youth Orchestra, rockgrupperne The Angels, Cold Chisel, The Superjesus, Wolf & Cub, roots/blues gruppen The Audreys, de internationalt anerkendte metalgrupper I Killed The Prom Queen og Double Dragon, den populære hip-hop-gruppe Hilltop Hoods, popsangerne Sia, Orianthi, Guy Sebastian og Wes Carr samt det internationalt successfulde hyldestband Australian Pink Floyd Show."
+    },
+    {
+      "row": 4207,
+      "transcription_id": 4207,
+      "reason": "too_long",
+      "text": "Robinson bistod og rådgav i starten af 1960'erne bl.a. \"The Supremes\" og \"The Temptations\", og medlemmer af The Miracles skrev i de år en lang række sange for Motown artister, eksempelvis sange for Temptations (\"The Way You Do The Things You Do\", \"My Girl\", \"Don't Look Back\", \"I'll Be in Trouble\", \"You've Got to Earn It\", \"Since I Lost My Baby\", \"It's Growing\" \"My Baby\", \"Get Ready\"), for Mary Wells (\"My Guy\", \"The One who Really Loves You\", \"What Love Has Joined Together\", \"You Beat Me to the Punch\", \"Two Lovers\"), Marvin Gaye (\"I'll Be Doggone\", \"One More Heartache\", \"Ain't that Peculiar\", \"Take this Heart of Mine\"), The Marvelettes (\"Don't Mess with Bill\", \"The Hunter Gets Captured by the Game\"), The Contours (\"First I Look at the Purse\", \"That Day When She Needed Me\"), og Brenda Holloway (\"When I'm Gone\" og \"Operator\")."
+    },
+    {
+      "row": 4279,
+      "transcription_id": 4279,
+      "reason": "long_silence",
+      "text": "Jegerup"
+    },
+    {
+      "row": 4290,
+      "transcription_id": 4290,
+      "reason": "too_long",
+      "text": "Han har skrevet og instrueret filmene The Angry Red Planet (1959) og The Time Travelers (1964) og er medforfatter til to dansk-amerikanske produktioner, Reptilicus (dansk version 1961, amerikansk version 1962) og Journey to the Seventh Planet (1962) samt til Robinson Crusoe on Mars (1964) og Mario Bavas Terrore nello spazio / Planet of the Vampires (1965)."
+    },
+    {
+      "row": 4317,
+      "transcription_id": 4317,
+      "reason": "too_long",
+      "text": "I midten af 1960'erne blev Strong ansat som tekstforfatter hos Motown, hvor han sammen med Norman Whitfield skrev nogle af de mest succesrige og kritikerroste soulsange udgivet af Motown, blandt andre \"I Heard It Through the Grapevine\" (indspillet af Marvin Gaye og Gladys Knight & the Pips), \"War\" (Edwin Starr), \"Smiling Faces Sometimes\" (The Undisputed Truth) og en lang række \"psykedelisk soul\"-plader af The Temptations, blandt andre Cloud Nine, I Can't Get Next to You, Psychedelic Shack og Ball of Confusion (That's What the World Is Today)."
+    },
+    {
+      "row": 4406,
+      "transcription_id": 4406,
+      "reason": "too_long",
+      "text": "Teksten til sangen Metal Machine er fuld af referencer til ældre hård rock som for eksempel: Fear of the Dark, Afraid to shoot strangers - Iron Maiden, Love Gun - KISS St. Anger - Metallica, Crazy Train, Bark at the Moon - Ozzy Osbourne, Paranoid - Black Sabbath, Breaking the Law, The Sentinel - Judas Priest, Wild Child - W.A.S.P., Rainbow in the dark - Dio, Kings of metal - Manowar, Ride the sky - Helloween/Avantasia og Shout at the devil - Mötley Crüe, Rambo, Masters of the World - Sabaton."
+    },
+    {
+      "row": 4502,
+      "transcription_id": 4502,
+      "reason": "too_long",
+      "text": "The Guardia immediately behind Lieutenant Puller in the point was killed by the first burst of fire, Lieutenant Puller, with great courage, coolness and display of military judgment, so directed the fire and movement of his men that the enemy were driven first from the high ground on the right of his position, and then by a flanking movement forced from the high ground to the left and finally were scattered in confusion with a loss of ten killed and many wounded by the persistent and well-directed attack of the patrol."
+    },
+    {
+      "row": 4506,
+      "transcription_id": 4506,
+      "reason": "too_long",
+      "text": "Den hollandske læge Wouter Schouten beskriver stemningen i byen og ombord på de hollandske skibe i perioden hvor man forventede et nyt engelsk angreb således: \"desse Folk, som fyrst hadde fagnat iss med slik Godvilje og Glede, sagde og klagade no, at me vaaro Skuld i all denne Ulukka\" og \"Me totto no, at dat saag heldr illa ut fyre oss; for skulde Engelsmannen vinna, luto me berga oss i Land, og daa vilde Ibuarane møta oss med Ovilje og Fjendskap, og me koma at standa millom tvo Eldar: Bymennerne framanfyre og Engelsmennerne bak oss.\""
+    },
+    {
+      "row": 4594,
+      "transcription_id": 4594,
+      "reason": "too_long",
+      "text": "Climate Feedbacks forskere konkluderer, at Lomborg i ét tilfælde \"practices cherry-picking\", i et andet tilfælde, at han \"had reached his conclusions through cherry-picking from a small subset of the evidence, misrepresenting the results of existing studies, and relying on flawed reasoning\", i et tredje tilfælde, at \"[his] article [is in] blatant disagreement with available scientific evidence, while the author does not offer adequate evidence to support his statements\", og i et fjerde tilfælde, at \"The author, Bjorn Lomborg, cherry-picks this specific piece of research and uses it in support of a broad argument against the value of climate policy."
+    },
+    {
+      "row": 4744,
+      "transcription_id": 4744,
+      "reason": "too_long",
+      "text": "Levesques demo-cd Joanna Levesque, 2001, inkludere mange ældre R&B-klassikere som for eksempel Wilson Picketts 1966 Mustang Sally, Etta James’ 1989 It Ain't Always What You Do (It's Who You Let See You Do It), Aretha Franklins 1968 Chain of Fools and 1969 The House That Jack Built, The Moonglows 1956 See Saw, Stevie Wonders 1972 Superstition, og The Temptations 1975 Shakey Ground."
+    },
+    {
+      "row": 4773,
+      "transcription_id": 4773,
+      "reason": "too_long",
+      "text": "Gorgias What is there greater than the word which persuades the judges in the courts, or the senators in the council, or the citizens in the assembly, or at any other political meeting?-if you have the power of uttering this word, you will have the physician your slave, and the trainer your slave, and the money-maker of whom you talk will be found to gather treasures, not for himself, but for you who are able to speak and to persuade the multitude."
+    },
+    {
+      "row": 4851,
+      "transcription_id": 4851,
+      "reason": "too_long",
+      "text": "Hun spillede Heather Hunkee i Soul Plane (2004), Elyse Houston i American Pie - Band Camp (2005), Cookie i Reeker, og i 2006 var hun med i både John Tucker Must Die og den japanske skrækfilm The Grudge 2; hun har beskrevet sin rolle i The Grudge 2, der involveres med \"Grudge\" forbandelsen som en del af et optagelsesrite, som \"the girl you see in the background of all the pictures that wants to be a part of everything but never really is\"."
+    },
+    {
+      "row": 5349,
+      "transcription_id": 5596,
+      "reason": "long_silence",
+      "text": "Du kan også miste din ret til seniorjob, hvis du bliver afskediget som følge af, at du har misligholdt din ansættelsesaftale.."
+    },
+    {
+      "row": 5366,
+      "transcription_id": 5622,
+      "reason": "long_silence",
+      "text": "Her kan du se et samlet overblik over både aktuelle og historiske rentesatser på SU-lån."
+    },
+    {
+      "row": 5369,
+      "transcription_id": 5625,
+      "reason": "long_silence",
+      "text": "Har du været ude for overbelastning eller vrid i ryggen?"
+    },
+    {
+      "row": 5410,
+      "transcription_id": 5688,
+      "reason": "long_silence",
+      "text": "Et eksempel på en sanktion kan være, at kommunen nedsætter din kontanthjælp med 3 gange sanktionssatsen."
+    },
+    {
+      "row": 5461,
+      "transcription_id": 5762,
+      "reason": "long_silence",
+      "text": "Uddannelsesplanen er samtidig en aftale mellem dig og den kommune, du bor i."
+    },
+    {
+      "row": 5523,
+      "transcription_id": 5854,
+      "reason": "long_silence",
+      "text": "Der er ofte et fremmedlegeme, fx en stump metal, et stykke glas eller en lille sten i øjet efter skaden."
+    },
+    {
+      "row": 5542,
+      "transcription_id": 5884,
+      "reason": "long_silence",
+      "text": "Orf optræder som en solitær læsion eller som få læsioner på fingrene, hænderne eller underarmene."
+    },
+    {
+      "row": 5589,
+      "transcription_id": 5957,
+      "reason": "long_silence",
+      "text": "Giver ofte ingen symptomer, men kan give nedsat funktion af hypofysen og deraf følgende mangel på blandt andet:."
+    },
+    {
+      "row": 5604,
+      "transcription_id": 5987,
+      "reason": "long_silence",
+      "text": "TSS, som ikke skyldes brug af tampon, eller som skyldes gruppe A streptokokker (f.eks. ved infektioner i huden), er en endnu farligere tilstand."
+    },
+    {
+      "row": 5741,
+      "transcription_id": 6190,
+      "reason": "long_silence",
+      "text": "Flytter du fra Danmark eller Grønland til et af de andre nordiske lande, skal du inden udrejsen anmelde din udrejse til din danske eller grønlandske fraflytningskommune."
+    },
+    {
+      "row": 5763,
+      "transcription_id": 6218,
+      "reason": "long_silence",
+      "text": "Ved at behandle urinvejsinfektionen med antibiotika kan man forhindre komplikationer til infektionen."
+    },
+    {
+      "row": 5897,
+      "transcription_id": 6447,
+      "reason": "long_silence",
+      "text": "Du opretter dig ved at udfylde en kort ansøgning og vedhæfte."
+    },
+    {
+      "row": 5931,
+      "transcription_id": 6514,
+      "reason": "long_silence",
+      "text": "Dette kan indebære, at man lækker, eller at man må gå øjeblikkeligt på toilettet, så snart trangen melder sig, for at undgå luftafgang (prutter) eller akut afføring."
+    },
+    {
+      "row": 5976,
+      "transcription_id": 6572,
+      "reason": "long_silence",
+      "text": "I 2014 udbrød imidlertid den til dato største Ebolaepidemi i Vestafrika (Guinea, Sierra Leone og Liberia) med over 28.000 tilfælde og en samlet dødsrate på 40 %."
+    },
+    {
+      "row": 5988,
+      "transcription_id": 6586,
+      "reason": "long_silence",
+      "text": "Halvdelen får bakterier i blodet, ca. 10 % får lavt blodtryk, og ca. en tredjedel bliver konfuse."
+    },
+    {
+      "row": 6073,
+      "transcription_id": 6717,
+      "reason": "long_silence",
+      "text": "Jobcenteret hjælper med at vurdere din arbejdsevne i det konkrete fleksjob, dvs. hvor mange timer du kan arbejde i fleksjobbet, og hvor mange af de timer, du arbejder effektivt."
+    },
+    {
+      "row": 6260,
+      "transcription_id": 7010,
+      "reason": "long_silence",
+      "text": "Hvis du er over 18 år og har et større behov for assistance i hverdagen, skal du søge kommunen om borgerstyret personlig assistance (BPA)."
+    },
+    {
+      "row": 6409,
+      "transcription_id": 7221,
+      "reason": "long_silence",
+      "text": "I Se Sag kan du udsætte svarfristen i en stor del af de breve, Arbejdsmarkedets Erhvervssikring sender til dig."
+    },
+    {
+      "row": 6901,
+      "transcription_id": 7955,
+      "reason": "long_silence",
+      "text": "For at være til rådighed skal du bl.a.: Du står ikke til rådighed for arbejdsmarkedet, hvis du fx er syg, ikke er aktivt jobsøgende, ikke ønsker et fuldtidsarbejde eller kun vil arbejde på bestemte tidspunkter eller for en bestemt arbejdsgiver eller arbejdsplads."
+    },
+    {
+      "row": 6907,
+      "transcription_id": 7963,
+      "reason": "long_silence",
+      "text": "Brug balsamico til din sovs eller salat, vælg mørk chokolade fremfor mælkechokolade eller lav enkel mad sammensat af flere grundsmage fremfor take-away mad, der primært smager fedt og salt."
+    },
+    {
+      "row": 7102,
+      "transcription_id": 8276,
+      "reason": "long_silence",
+      "text": "Disse nyfødte børn har desuden øget risiko for at udvikle type 2-diabetes senere i livet."
+    },
+    {
+      "row": 7155,
+      "transcription_id": 8362,
+      "reason": "long_silence",
+      "text": "CPAP er et apparat, som fungerer som en luftblæser."
+    },
+    {
+      "row": 7521,
+      "transcription_id": 8915,
+      "reason": "too_long",
+      "text": "For modtagere af sygedagpenge, arbejdsløshedsdagpenge, kursusgodtgørelse, aktiveringsydelse (fra en a-kasse), VEU-godtgørelse eller jobrotationsydelse: For modtagere af uddannelsesgodtgørelse eller praktikydelse (kun i 2000): For modtagere af kontanthjælp, revalideringsydelse, aktiveringsydelse (fra en kommune), oplæringsydelse, introduktionsydelse (medstart før 01.07.2002) eller ledighedsydelse: For modtagere af førtidspension tilkendt eller pensionssag påbegyndt 01.01.2003 eller senere: Fuldt bidrag pr. måned ved tabt arbejdsfortjeneste og supplerende ydelse ved ledighed i forbindelse med pasning af handicappet barn:."
+    },
+    {
+      "row": 7664,
+      "transcription_id": 9127,
+      "reason": "long_silence",
+      "text": "Når du registrerer dig i ROFUS, tilmeldes du samtidig ordningen ”Nej tak til spilreklamer” og fritages for at modtage direkte markedsføring fra spiludbyderne Du kan vælge udelukkelse i forskellige perioder."
+    },
+    {
+      "row": 7793,
+      "transcription_id": 9317,
+      "reason": "long_silence",
+      "text": "Et såkaldt artroskop med lysfibre kan via små stikkanaler i knæet få et skærmbillede af leddet set indefra."
+    },
+    {
+      "row": 8118,
+      "transcription_id": 9813,
+      "reason": "long_silence",
+      "text": "Hvorfor får man bakterier i urinen?"
+    },
+    {
+      "row": 8126,
+      "transcription_id": 9826,
+      "reason": "long_silence",
+      "text": "Læs mere om arbejdsskadesager i Ankestyrelsen på AST."
+    },
+    {
+      "row": 8203,
+      "transcription_id": 9947,
+      "reason": "long_silence",
+      "text": "Småcellet lungekræft bliver også kaldt \"oat cell lung cancer\" (\"havregryns\"-kræft), fordi cellerne, set under et mikroskop, er meget små og kan ligne havregryn af udseende."
+    },
+    {
+      "row": 8485,
+      "transcription_id": 10389,
+      "reason": "long_silence",
+      "text": "Medfødte hjertefejl opstår, når hjertet formes, dvs. i første del af graviditeten."
+    },
+    {
+      "row": 8902,
+      "transcription_id": 11036,
+      "reason": "long_silence",
+      "text": "Der er således ikke tale om et regulært knoglebrud, men om en slags blodansamling i knoglen, der normalt kan behandles med aflastning eller kortvarig immobilisering."
+    },
+    {
+      "row": 8940,
+      "transcription_id": 11096,
+      "reason": "too_short",
+      "text": "En fjerdedel af skaderne i ishockey skyldes stød eller slag med påfølgende indre blødning, mest i muskulaturen."
+    },
+    {
+      "row": 9261,
+      "transcription_id": 11583,
+      "reason": "long_silence",
+      "text": "Under og umiddelbart efter blodtransfusionen er det vigtigt, at du er opmærksom på symptomer som:."
+    },
+    {
+      "row": 9272,
+      "transcription_id": 11600,
+      "reason": "too_short",
+      "text": "Du kan få udbetalt din opsparing i."
+    },
+    {
+      "row": 9488,
+      "transcription_id": 11912,
+      "reason": "long_silence",
+      "text": "Løntilskud til nyuddannede med handicap isbryderordningen Hjælpemidler til job, hvis du har handicap."
+    },
+    {
+      "row": 9490,
+      "transcription_id": 11916,
+      "reason": "long_silence",
+      "text": "Bekendtgørelse af lov om klage- og erstatningsadgang inden for sundhedsvæsenet, kap."
+    },
+    {
+      "row": 9696,
+      "transcription_id": 12222,
+      "reason": "long_silence",
+      "text": "Du skal sende de nødvendige lægelige oplysninger til brug for Helbredsnævnets vurdering af din erhvervsevne."
+    }
+  ]
+}

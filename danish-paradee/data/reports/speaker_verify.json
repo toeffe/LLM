@@ -1,0 +1,199 @@
+{
+  "revision": "3dd07186e806fdc3931a3d17b4a16373b2a81e8a",
+  "speakers": {
+    "mic": {
+      "count": 9697,
+      "first_row": 0,
+      "last_row": 9696,
+      "samples": [
+        {
+          "row": 0,
+          "transcription_id": 0,
+          "text": "26 rigtige.",
+          "wav": "data/listen/mic/01_row0.wav",
+          "sample_rate": 44100,
+          "duration": 2.876,
+          "source_path": "mic_00001.wav"
+        },
+        {
+          "row": 4848,
+          "transcription_id": 4848,
+          "text": "Der findes også en mærkedag for bobleplastikken der hedder Bubble Wrap Appreciation Day som fejres den sidste mandag i hver januar.",
+          "wav": "data/listen/mic/02_row4848.wav",
+          "sample_rate": 44100,
+          "duration": 8.813,
+          "source_path": "mic_04849.wav"
+        },
+        {
+          "row": 9696,
+          "transcription_id": 12222,
+          "text": "Du skal sende de nødvendige lægelige oplysninger til brug for Helbredsnævnets vurdering af din erhvervsevne.",
+          "wav": "data/listen/mic/03_row9696.wav",
+          "sample_rate": 44100,
+          "duration": 8.173,
+          "source_path": "mic_12323.wav"
+        },
+        {
+          "row": 183,
+          "transcription_id": 183,
+          "text": "Man lærte her for første gang i dansk skønlitteratur den diplomatiske verden at kende med dens slebne former, dens blik på livet de haut en bas, dens intriger og sarkasmer, og det forhøjede ikke lidt den pikante nydelse, at man bag de optrædende personligheder mente at kunne skimte virkelig eksisterende mennesker fra det københavnske selskabslivs øverste lag; over for denne verden stilles så en begavet ung borgerlig, der ved egen dygtighed og ved lykkens medbør når frem til det fast uopnåelig høje mål, hans kærlighed har sat sig: besiddelsen af en lige så skøn som elskelig kvinde af den allerfornemste udenlandske herkomst, hvorpå lykken endnu en sidste gang skænker ham sin gunst ved at lade ham og hans elskede dø i hinandens arme i deres livs saligste øjeblik, inden Besiddelsens vane har svækket deres følelse.",
+          "wav": "data/listen/mic/04_row183.wav",
+          "sample_rate": 44100,
+          "duration": 55.771,
+          "source_path": "mic_00184.wav"
+        },
+        {
+          "row": 191,
+          "transcription_id": 191,
+          "text": "Jeg har ikke boet i København længe nok til at have meget andet at bidrage med.",
+          "wav": "data/listen/mic/05_row191.wav",
+          "sample_rate": 44100,
+          "duration": 5.338,
+          "source_path": "mic_00192.wav"
+        },
+        {
+          "row": 529,
+          "transcription_id": 529,
+          "text": "Hvis jeg skulle blive stødt og sur, hver gang jeg hører en joke om computernørder, ville jeg være bitter.",
+          "wav": "data/listen/mic/06_row529.wav",
+          "sample_rate": 44100,
+          "duration": 6.425,
+          "source_path": "mic_00530.wav"
+        },
+        {
+          "row": 607,
+          "transcription_id": 607,
+          "text": "En stor del af børsverdenen så stadig op til ham som til sin første mand, og hans popularitet var betydelig, om end hans stærke følelse af sit eget værd i forbindelse med hans heftige natur af og til kunne føre til ret alvorlige sammenstød.",
+          "wav": "data/listen/mic/07_row607.wav",
+          "sample_rate": 44100,
+          "duration": 14.474,
+          "source_path": "mic_00608.wav"
+        },
+        {
+          "row": 673,
+          "transcription_id": 673,
+          "text": "Well, min familie er jysk, men jeg er født og opvokset i storkøbenhavn.",
+          "wav": "data/listen/mic/08_row673.wav",
+          "sample_rate": 44100,
+          "duration": 4.687,
+          "source_path": "mic_00674.wav"
+        },
+        {
+          "row": 786,
+          "transcription_id": 786,
+          "text": "Bergensgade er en gade på Østerbro i København, der går i en kurve fra Østbanegade til Kristianiagade og et kort stykke videre som en blind vej.",
+          "wav": "data/listen/mic/09_row786.wav",
+          "sample_rate": 44100,
+          "duration": 7.924,
+          "source_path": "mic_00787.wav"
+        },
+        {
+          "row": 787,
+          "transcription_id": 787,
+          "text": "Nordre Fasanvej er en gade mellem Smallegade på Frederiksberg og Frederikssundsvej ved Nørrebro Station på grænsen mellem Nørrebro og Nordvestkvarteret i Københavns Kommune.",
+          "wav": "data/listen/mic/10_row787.wav",
+          "sample_rate": 44100,
+          "duration": 10.642,
+          "source_path": "mic_00788.wav"
+        }
+      ]
+    },
+    "nic": {
+      "count": 9166,
+      "first_row": 9697,
+      "last_row": 18862,
+      "samples": [
+        {
+          "row": 9697,
+          "transcription_id": 0,
+          "text": "26 rigtige.",
+          "wav": "data/listen/nic/01_row9697.wav",
+          "sample_rate": 44100,
+          "duration": 2.851,
+          "source_path": "nic_00001.wav"
+        },
+        {
+          "row": 14280,
+          "transcription_id": 4583,
+          "text": "Sønderlev",
+          "wav": "data/listen/nic/02_row14280.wav",
+          "sample_rate": 44100,
+          "duration": 1.352,
+          "source_path": "nic_04584.wav"
+        },
+        {
+          "row": 18862,
+          "transcription_id": 11431,
+          "text": "Vælger du at få lavet et vidnetestamente, skal du underskrive det sammen med mindst to vidner.",
+          "wav": "data/listen/nic/03_row18862.wav",
+          "sample_rate": 44100,
+          "duration": 6.925,
+          "source_path": "nic_11432.wav"
+        },
+        {
+          "row": 9880,
+          "transcription_id": 183,
+          "text": "Man lærte her for første gang i dansk skønlitteratur den diplomatiske verden at kende med dens slebne former, dens blik på livet de haut en bas, dens intriger og sarkasmer, og det forhøjede ikke lidt den pikante nydelse, at man bag de optrædende personligheder mente at kunne skimte virkelig eksisterende mennesker fra det københavnske selskabslivs øverste lag; over for denne verden stilles så en begavet ung borgerlig, der ved egen dygtighed og ved lykkens medbør når frem til det fast uopnåelig høje mål, hans kærlighed har sat sig: besiddelsen af en lige så skøn som elskelig kvinde af den allerfornemste udenlandske herkomst, hvorpå lykken endnu en sidste gang skænker ham sin gunst ved at lade ham og hans elskede dø i hinandens arme i deres livs saligste øjeblik, inden Besiddelsens vane har svækket deres følelse.",
+          "wav": "data/listen/nic/04_row9880.wav",
+          "sample_rate": 44100,
+          "duration": 59.171,
+          "source_path": "nic_00184.wav"
+        },
+        {
+          "row": 9888,
+          "transcription_id": 191,
+          "text": "Jeg har ikke boet i København længe nok til at have meget andet at bidrage med.",
+          "wav": "data/listen/nic/05_row9888.wav",
+          "sample_rate": 44100,
+          "duration": 4.827,
+          "source_path": "nic_00192.wav"
+        },
+        {
+          "row": 10226,
+          "transcription_id": 529,
+          "text": "Hvis jeg skulle blive stødt og sur, hver gang jeg hører en joke om computernørder, ville jeg være bitter.",
+          "wav": "data/listen/nic/06_row10226.wav",
+          "sample_rate": 44100,
+          "duration": 6.524,
+          "source_path": "nic_00530.wav"
+        },
+        {
+          "row": 10304,
+          "transcription_id": 607,
+          "text": "En stor del af børsverdenen så stadig op til ham som til sin første mand, og hans popularitet var betydelig, om end hans stærke følelse af sit eget værd i forbindelse med hans heftige natur af og til kunne føre til ret alvorlige sammenstød.",
+          "wav": "data/listen/nic/07_row10304.wav",
+          "sample_rate": 44100,
+          "duration": 15.457,
+          "source_path": "nic_00608.wav"
+        },
+        {
+          "row": 10370,
+          "transcription_id": 673,
+          "text": "Well, min familie er jysk, men jeg er født og opvokset i storkøbenhavn.",
+          "wav": "data/listen/nic/08_row10370.wav",
+          "sample_rate": 44100,
+          "duration": 5.724,
+          "source_path": "nic_00674.wav"
+        },
+        {
+          "row": 10483,
+          "transcription_id": 786,
+          "text": "Bergensgade er en gade på Østerbro i København, der går i en kurve fra Østbanegade til Kristianiagade og et kort stykke videre som en blind vej.",
+          "wav": "data/listen/nic/09_row10483.wav",
+          "sample_rate": 44100,
+          "duration": 9.845,
+          "source_path": "nic_00787.wav"
+        },
+        {
+          "row": 10484,
+          "transcription_id": 787,
+          "text": "Nordre Fasanvej er en gade mellem Smallegade på Frederiksberg og Frederikssundsvej ved Nørrebro Station på grænsen mellem Nørrebro og Nordvestkvarteret i Københavns Kommune.",
+          "wav": "data/listen/nic/10_row10484.wav",
+          "sample_rate": 44100,
+          "duration": 11.375,
+          "source_path": "nic_00788.wav"
+        }
+      ]
+    }
+  }
+}

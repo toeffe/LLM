@@ -1,0 +1,28 @@
+{
+  "mic": {
+    "count": 9697,
+    "hours": 17.1615,
+    "unique_transcripts": 9111,
+    "rms_mean": 0.063119,
+    "rms_std": 0.021514,
+    "peak_mean": 0.51751,
+    "snr_proxy_mean_db": 44.879,
+    "duration_mean": 6.371,
+    "chars_per_sec_mean": 19.387,
+    "clipped": 0,
+    "silent": 0
+  },
+  "nic": {
+    "count": 9166,
+    "hours": 17.3152,
+    "unique_transcripts": 8609,
+    "rms_mean": 0.048085,
+    "rms_std": 0.011162,
+    "peak_mean": 0.480331,
+    "snr_proxy_mean_db": 46.876,
+    "duration_mean": 6.801,
+    "chars_per_sec_mean": 10.476,
+    "clipped": 12,
+    "silent": 0
+  }
+}

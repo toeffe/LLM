@@ -1,0 +1,1117 @@
+{
+  "repo": "CoRal-project/coral-tts",
+  "revision": "3dd07186e806fdc3931a3d17b4a16373b2a81e8a",
+  "rows_inspected": 18863,
+  "rows_total": 18863,
+  "columns": [
+    "speaker_id",
+    "transcription_id",
+    "text",
+    "audio"
+  ],
+  "speakers": {
+    "mic": 9697,
+    "nic": 9166
+  },
+  "hours_per_speaker": {
+    "mic": 17.1615,
+    "nic": 17.3152
+  },
+  "sample_rates": {
+    "44100": 18863
+  },
+  "missing_transcripts": 0,
+  "empty_recordings": 0,
+  "silent_recordings": 0,
+  "clipped_recordings": 12,
+  "decode_errors": 0,
+  "duration_seconds": {
+    "min": 0.00399092970521542,
+    "max": 147.68,
+    "mean": 6.57987067268548,
+    "median": 5.148979591836735,
+    "p95": 17.272092970521523
+  },
+  "speaker_rms_mean": {
+    "mic": 0.063119,
+    "nic": 0.048085
+  },
+  "speaker_peak_mean": {
+    "mic": 0.51751,
+    "nic": 0.480331
+  },
+  "duplicate_transcript_examples": [
+    {
+      "text": "Du kan ændre dit valg på vores side om cookies.",
+      "count": 32
+    },
+    {
+      "text": "Du kan ikke se denne video, da du ikke har sagt ja til cookies.",
+      "count": 30
+    },
+    {
+      "text": "Hvordan udvikler sygdommen sig?",
+      "count": 17
+    },
+    {
+      "text": "Hovslund",
+      "count": 12
+    },
+    {
+      "text": "Hvis du er utilfreds, er du velkommen til at kontakte Udbetaling Danmark.",
+      "count": 11
+    },
+    {
+      "text": "Marrebæk",
+      "count": 10
+    },
+    {
+      "text": "Løgten",
+      "count": 10
+    },
+    {
+      "text": "Støttemuligheder til forældre med handicappet eller alvorligt sygt barn.",
+      "count": 10
+    },
+    {
+      "text": "Hjortshøj",
+      "count": 8
+    },
+    {
+      "text": "Pjedsted",
+      "count": 8
+    },
+    {
+      "text": "Sandby",
+      "count": 8
+    },
+    {
+      "text": "Skødstrup",
+      "count": 8
+    },
+    {
+      "text": "Jejsing",
+      "count": 8
+    },
+    {
+      "text": "Hedensted",
+      "count": 8
+    },
+    {
+      "text": "Hjordkær",
+      "count": 8
+    },
+    {
+      "text": "Nylars",
+      "count": 8
+    },
+    {
+      "text": "Saltrup",
+      "count": 8
+    },
+    {
+      "text": "Grubberholm",
+      "count": 8
+    },
+    {
+      "text": "Oldrup",
+      "count": 8
+    },
+    {
+      "text": "Hørning",
+      "count": 8
+    },
+    {
+      "text": "Aarup",
+      "count": 8
+    },
+    {
+      "text": "Jelling",
+      "count": 8
+    },
+    {
+      "text": "Hjerm",
+      "count": 8
+    },
+    {
+      "text": "Du kan være med til at sikre, at din ansøgning bliver behandlet hurtigst muligt.",
+      "count": 8
+    },
+    {
+      "text": "Ansøger du som partsrepræsentant på vegne af en anden, og kan du ikke bruge den digitale selvbetjening, skal du kontakte kommunen.",
+      "count": 8
+    },
+    {
+      "text": "Hvis der går længere tid, skriver Udbetaling Danmark til dig.",
+      "count": 8
+    },
+    {
+      "text": "Hvis du skal hjælpe en anden i kontakten med Udbetaling Danmark, skal du først have fuldmagt.",
+      "count": 8
+    },
+    {
+      "text": "Udbetaling Danmark skal have din klage, senest 4 uger efter du har modtaget afgørelsen.",
+      "count": 8
+    },
+    {
+      "text": "Hvis en anden skal hjælpe dig i kontakten med Udbetaling Danmark, skal du først give personen fuldmagt.",
+      "count": 7
+    },
+    {
+      "text": "Afgørelsen skal så genvurderes inden fire uger, fra klagen er modtaget.",
+      "count": 7
+    },
+    {
+      "text": "Langeskov",
+      "count": 6
+    },
+    {
+      "text": "Terkelsbøl",
+      "count": 6
+    },
+    {
+      "text": "Vesterby",
+      "count": 6
+    },
+    {
+      "text": "Sunds",
+      "count": 6
+    },
+    {
+      "text": "Mørke",
+      "count": 6
+    },
+    {
+      "text": "Vangede",
+      "count": 6
+    },
+    {
+      "text": "Bur",
+      "count": 6
+    },
+    {
+      "text": "Rimmen",
+      "count": 6
+    },
+    {
+      "text": "Neder Randlev",
+      "count": 6
+    },
+    {
+      "text": "Katterød",
+      "count": 6
+    },
+    {
+      "text": "Ilskov",
+      "count": 6
+    },
+    {
+      "text": "Meelse",
+      "count": 6
+    },
+    {
+      "text": "Spang",
+      "count": 6
+    },
+    {
+      "text": "Viby Jylland",
+      "count": 6
+    },
+    {
+      "text": "Alken",
+      "count": 6
+    },
+    {
+      "text": "Hjallese",
+      "count": 6
+    },
+    {
+      "text": "Rønne Nord",
+      "count": 6
+    },
+    {
+      "text": "Støvring",
+      "count": 6
+    },
+    {
+      "text": "Stevnstrup",
+      "count": 6
+    },
+    {
+      "text": "Næsby",
+      "count": 6
+    }
+  ],
+  "duplicate_transcript_types": 8609,
+  "possible_mismatches": [
+    {
+      "row": 8,
+      "speaker_id": "mic",
+      "duration": 3.991,
+      "chars": 5,
+      "chars_per_sec": 1.25,
+      "text": "20:18"
+    },
+    {
+      "row": 21,
+      "speaker_id": "mic",
+      "duration": 2.687,
+      "chars": 5,
+      "chars_per_sec": 1.86,
+      "text": "05:39"
+    },
+    {
+      "row": 75,
+      "speaker_id": "mic",
+      "duration": 2.092,
+      "chars": 3,
+      "chars_per_sec": 1.43,
+      "text": "Tim"
+    },
+    {
+      "row": 152,
+      "speaker_id": "mic",
+      "duration": 2.712,
+      "chars": 5,
+      "chars_per_sec": 1.84,
+      "text": "16:51"
+    },
+    {
+      "row": 252,
+      "speaker_id": "mic",
+      "duration": 3.089,
+      "chars": 5,
+      "chars_per_sec": 1.62,
+      "text": "08:21"
+    },
+    {
+      "row": 273,
+      "speaker_id": "mic",
+      "duration": 1.649,
+      "chars": 3,
+      "chars_per_sec": 1.82,
+      "text": "Vrå"
+    },
+    {
+      "row": 378,
+      "speaker_id": "mic",
+      "duration": 0.287,
+      "chars": 15,
+      "chars_per_sec": 52.27,
+      "text": "Kregme Kirkesti"
+    },
+    {
+      "row": 397,
+      "speaker_id": "mic",
+      "duration": 2.681,
+      "chars": 5,
+      "chars_per_sec": 1.86,
+      "text": "11:46"
+    },
+    {
+      "row": 430,
+      "speaker_id": "mic",
+      "duration": 2.84,
+      "chars": 5,
+      "chars_per_sec": 1.76,
+      "text": "06:26"
+    },
+    {
+      "row": 448,
+      "speaker_id": "mic",
+      "duration": 0.564,
+      "chars": 53,
+      "chars_per_sec": 93.97,
+      "text": "De partier som forsøger at få udført liberal politik."
+    },
+    {
+      "row": 573,
+      "speaker_id": "mic",
+      "duration": 3.138,
+      "chars": 5,
+      "chars_per_sec": 1.59,
+      "text": "22:37"
+    },
+    {
+      "row": 745,
+      "speaker_id": "mic",
+      "duration": 3.117,
+      "chars": 5,
+      "chars_per_sec": 1.6,
+      "text": "04:32"
+    },
+    {
+      "row": 782,
+      "speaker_id": "mic",
+      "duration": 0.004,
+      "chars": 250,
+      "chars_per_sec": 62642.05,
+      "text": "Safari var en blanding af fredagsunderholdning med Jan Glæsels orkester, optræden af livemusikere i den lettere genre og absurde sketches, der lånte fra de enge"
+    },
+    {
+      "row": 792,
+      "speaker_id": "mic",
+      "duration": 2.823,
+      "chars": 5,
+      "chars_per_sec": 1.77,
+      "text": "13:28"
+    },
+    {
+      "row": 859,
+      "speaker_id": "mic",
+      "duration": 1.752,
+      "chars": 3,
+      "chars_per_sec": 1.71,
+      "text": "Rye"
+    },
+    {
+      "row": 880,
+      "speaker_id": "mic",
+      "duration": 2.744,
+      "chars": 5,
+      "chars_per_sec": 1.82,
+      "text": "00:03"
+    },
+    {
+      "row": 897,
+      "speaker_id": "mic",
+      "duration": 0.03,
+      "chars": 7,
+      "chars_per_sec": 233.33,
+      "text": "Mårslet"
+    },
+    {
+      "row": 964,
+      "speaker_id": "mic",
+      "duration": 2.526,
+      "chars": 5,
+      "chars_per_sec": 1.98,
+      "text": "21:48"
+    },
+    {
+      "row": 983,
+      "speaker_id": "mic",
+      "duration": 1.795,
+      "chars": 3,
+      "chars_per_sec": 1.67,
+      "text": "Sig"
+    },
+    {
+      "row": 1199,
+      "speaker_id": "mic",
+      "duration": 2.751,
+      "chars": 5,
+      "chars_per_sec": 1.82,
+      "text": "03:07"
+    },
+    {
+      "row": 1413,
+      "speaker_id": "mic",
+      "duration": 3.189,
+      "chars": 5,
+      "chars_per_sec": 1.57,
+      "text": "07:02"
+    },
+    {
+      "row": 1435,
+      "speaker_id": "mic",
+      "duration": 2.622,
+      "chars": 5,
+      "chars_per_sec": 1.91,
+      "text": "22:41"
+    },
+    {
+      "row": 1461,
+      "speaker_id": "mic",
+      "duration": 3.395,
+      "chars": 6,
+      "chars_per_sec": 1.77,
+      "text": "Romalt"
+    },
+    {
+      "row": 1602,
+      "speaker_id": "mic",
+      "duration": 2.026,
+      "chars": 4,
+      "chars_per_sec": 1.97,
+      "text": "Hald"
+    },
+    {
+      "row": 1763,
+      "speaker_id": "mic",
+      "duration": 19.38,
+      "chars": 10,
+      "chars_per_sec": 0.52,
+      "text": "Hallundbæk"
+    },
+    {
+      "row": 1838,
+      "speaker_id": "mic",
+      "duration": 2.086,
+      "chars": 3,
+      "chars_per_sec": 1.44,
+      "text": "SDU"
+    },
+    {
+      "row": 1986,
+      "speaker_id": "mic",
+      "duration": 1.533,
+      "chars": 3,
+      "chars_per_sec": 1.96,
+      "text": "Lem"
+    },
+    {
+      "row": 2611,
+      "speaker_id": "mic",
+      "duration": 0.05,
+      "chars": 31,
+      "chars_per_sec": 620.0,
+      "text": "Men det sku ellers pænt af dig."
+    },
+    {
+      "row": 2780,
+      "speaker_id": "mic",
+      "duration": 1.44,
+      "chars": 2,
+      "chars_per_sec": 1.39,
+      "text": "Rø"
+    },
+    {
+      "row": 3283,
+      "speaker_id": "mic",
+      "duration": 2.936,
+      "chars": 5,
+      "chars_per_sec": 1.7,
+      "text": "16:21"
+    },
+    {
+      "row": 3394,
+      "speaker_id": "mic",
+      "duration": 0.016,
+      "chars": 5,
+      "chars_per_sec": 312.77,
+      "text": "Farup"
+    },
+    {
+      "row": 3552,
+      "speaker_id": "mic",
+      "duration": 2.591,
+      "chars": 5,
+      "chars_per_sec": 1.93,
+      "text": "23:58"
+    },
+    {
+      "row": 3678,
+      "speaker_id": "mic",
+      "duration": 1.686,
+      "chars": 3,
+      "chars_per_sec": 1.78,
+      "text": "Hee"
+    },
+    {
+      "row": 3734,
+      "speaker_id": "mic",
+      "duration": 0.004,
+      "chars": 9,
+      "chars_per_sec": 2255.11,
+      "text": "Odinsgård"
+    },
+    {
+      "row": 3915,
+      "speaker_id": "mic",
+      "duration": 17.817,
+      "chars": 9,
+      "chars_per_sec": 0.51,
+      "text": "Studsgård"
+    },
+    {
+      "row": 4115,
+      "speaker_id": "mic",
+      "duration": 0.053,
+      "chars": 11,
+      "chars_per_sec": 207.57,
+      "text": "Sønder Omme"
+    },
+    {
+      "row": 4116,
+      "speaker_id": "mic",
+      "duration": 2.532,
+      "chars": 5,
+      "chars_per_sec": 1.97,
+      "text": "Rudme"
+    },
+    {
+      "row": 4176,
+      "speaker_id": "mic",
+      "duration": 3.259,
+      "chars": 5,
+      "chars_per_sec": 1.53,
+      "text": "05:03"
+    },
+    {
+      "row": 4208,
+      "speaker_id": "mic",
+      "duration": 22.356,
+      "chars": 5,
+      "chars_per_sec": 0.22,
+      "text": "12:25"
+    },
+    {
+      "row": 4598,
+      "speaker_id": "mic",
+      "duration": 2.748,
+      "chars": 5,
+      "chars_per_sec": 1.82,
+      "text": "09:06"
+    },
+    {
+      "row": 4701,
+      "speaker_id": "mic",
+      "duration": 2.585,
+      "chars": 5,
+      "chars_per_sec": 1.93,
+      "text": "01:47"
+    },
+    {
+      "row": 5268,
+      "speaker_id": "mic",
+      "duration": 0.343,
+      "chars": 82,
+      "chars_per_sec": 239.07,
+      "text": "Når du er på barsel med barselsdagpenge, skal du have daglig kontakt med dit barn."
+    },
+    {
+      "row": 6021,
+      "speaker_id": "mic",
+      "duration": 0.718,
+      "chars": 125,
+      "chars_per_sec": 174.1,
+      "text": "Hvis du betaler ægtefællebidrag via Udbetaling Danmark, kan du tilmelde dine betalinger til Betalingsservice gennem din bank."
+    },
+    {
+      "row": 6161,
+      "speaker_id": "mic",
+      "duration": 0.628,
+      "chars": 77,
+      "chars_per_sec": 122.62,
+      "text": "Mavesækken (ventriklen) ligger i bughulens øvre del, lige under mellemgulvet."
+    },
+    {
+      "row": 6168,
+      "speaker_id": "mic",
+      "duration": 0.434,
+      "chars": 274,
+      "chars_per_sec": 631.35,
+      "text": "Hvis den, der modtager ægtefællebidrag, flytter sammen med en anden, eller har et lignende personligt og/eller økonomisk fællesskab med en anden person, som gør"
+    },
+    {
+      "row": 6930,
+      "speaker_id": "mic",
+      "duration": 28.199,
+      "chars": 45,
+      "chars_per_sec": 1.6,
+      "text": "Sygdommen er lige hyppig hos mænd og kvinder."
+    },
+    {
+      "row": 8867,
+      "speaker_id": "mic",
+      "duration": 0.588,
+      "chars": 116,
+      "chars_per_sec": 197.28,
+      "text": "Hvornår du kan gå på fleksydelse, hvor længe og hvor meget du kan få i fleksydelse afhænger af, hvornår du er født:."
+    },
+    {
+      "row": 8940,
+      "speaker_id": "mic",
+      "duration": 0.075,
+      "chars": 111,
+      "chars_per_sec": 1480.22,
+      "text": "En fjerdedel af skaderne i ishockey skyldes stød eller slag med påfølgende indre blødning, mest i muskulaturen."
+    },
+    {
+      "row": 9272,
+      "speaker_id": "mic",
+      "duration": 0.004,
+      "chars": 35,
+      "chars_per_sec": 8769.89,
+      "text": "Du kan få udbetalt din opsparing i."
+    },
+    {
+      "row": 9705,
+      "speaker_id": "nic",
+      "duration": 2.774,
+      "chars": 5,
+      "chars_per_sec": 1.8,
+      "text": "20:18"
+    },
+    {
+      "row": 9718,
+      "speaker_id": "nic",
+      "duration": 2.851,
+      "chars": 5,
+      "chars_per_sec": 1.75,
+      "text": "05:39"
+    },
+    {
+      "row": 9723,
+      "speaker_id": "nic",
+      "duration": 2.624,
+      "chars": 5,
+      "chars_per_sec": 1.91,
+      "text": "09:10"
+    },
+    {
+      "row": 9772,
+      "speaker_id": "nic",
+      "duration": 1.599,
+      "chars": 3,
+      "chars_per_sec": 1.88,
+      "text": "Tim"
+    },
+    {
+      "row": 9808,
+      "speaker_id": "nic",
+      "duration": 3.277,
+      "chars": 5,
+      "chars_per_sec": 1.53,
+      "text": "15:38"
+    },
+    {
+      "row": 9849,
+      "speaker_id": "nic",
+      "duration": 3.251,
+      "chars": 5,
+      "chars_per_sec": 1.54,
+      "text": "16:51"
+    },
+    {
+      "row": 9949,
+      "speaker_id": "nic",
+      "duration": 3.022,
+      "chars": 5,
+      "chars_per_sec": 1.65,
+      "text": "08:21"
+    },
+    {
+      "row": 9988,
+      "speaker_id": "nic",
+      "duration": 2.926,
+      "chars": 5,
+      "chars_per_sec": 1.71,
+      "text": "19:26"
+    },
+    {
+      "row": 10055,
+      "speaker_id": "nic",
+      "duration": 2.682,
+      "chars": 5,
+      "chars_per_sec": 1.86,
+      "text": "17:25"
+    },
+    {
+      "row": 10094,
+      "speaker_id": "nic",
+      "duration": 2.975,
+      "chars": 5,
+      "chars_per_sec": 1.68,
+      "text": "11:46"
+    },
+    {
+      "row": 10111,
+      "speaker_id": "nic",
+      "duration": 2.624,
+      "chars": 5,
+      "chars_per_sec": 1.91,
+      "text": "Tårup"
+    },
+    {
+      "row": 10127,
+      "speaker_id": "nic",
+      "duration": 3.274,
+      "chars": 5,
+      "chars_per_sec": 1.53,
+      "text": "06:26"
+    },
+    {
+      "row": 10195,
+      "speaker_id": "nic",
+      "duration": 2.699,
+      "chars": 5,
+      "chars_per_sec": 1.85,
+      "text": "21:16"
+    },
+    {
+      "row": 10196,
+      "speaker_id": "nic",
+      "duration": 2.726,
+      "chars": 5,
+      "chars_per_sec": 1.83,
+      "text": "04:22"
+    },
+    {
+      "row": 10211,
+      "speaker_id": "nic",
+      "duration": 2.591,
+      "chars": 5,
+      "chars_per_sec": 1.93,
+      "text": "17:52"
+    },
+    {
+      "row": 10218,
+      "speaker_id": "nic",
+      "duration": 1.875,
+      "chars": 3,
+      "chars_per_sec": 1.6,
+      "text": "Bro"
+    },
+    {
+      "row": 10245,
+      "speaker_id": "nic",
+      "duration": 2.873,
+      "chars": 5,
+      "chars_per_sec": 1.74,
+      "text": "19:09"
+    },
+    {
+      "row": 10246,
+      "speaker_id": "nic",
+      "duration": 2.677,
+      "chars": 5,
+      "chars_per_sec": 1.87,
+      "text": "15:34"
+    },
+    {
+      "row": 10253,
+      "speaker_id": "nic",
+      "duration": 1.8,
+      "chars": 3,
+      "chars_per_sec": 1.67,
+      "text": "Sig"
+    },
+    {
+      "row": 10270,
+      "speaker_id": "nic",
+      "duration": 2.952,
+      "chars": 5,
+      "chars_per_sec": 1.69,
+      "text": "22:37"
+    },
+    {
+      "row": 10324,
+      "speaker_id": "nic",
+      "duration": 2.88,
+      "chars": 5,
+      "chars_per_sec": 1.74,
+      "text": "01:20"
+    },
+    {
+      "row": 10442,
+      "speaker_id": "nic",
+      "duration": 3.498,
+      "chars": 5,
+      "chars_per_sec": 1.43,
+      "text": "04:32"
+    },
+    {
+      "row": 10470,
+      "speaker_id": "nic",
+      "duration": 2.673,
+      "chars": 5,
+      "chars_per_sec": 1.87,
+      "text": "12:49"
+    },
+    {
+      "row": 10489,
+      "speaker_id": "nic",
+      "duration": 3.15,
+      "chars": 5,
+      "chars_per_sec": 1.59,
+      "text": "13:28"
+    },
+    {
+      "row": 10533,
+      "speaker_id": "nic",
+      "duration": 2.705,
+      "chars": 5,
+      "chars_per_sec": 1.85,
+      "text": "16:25"
+    },
+    {
+      "row": 10556,
+      "speaker_id": "nic",
+      "duration": 1.852,
+      "chars": 3,
+      "chars_per_sec": 1.62,
+      "text": "Rye"
+    },
+    {
+      "row": 10577,
+      "speaker_id": "nic",
+      "duration": 3.321,
+      "chars": 5,
+      "chars_per_sec": 1.51,
+      "text": "00:03"
+    },
+    {
+      "row": 10661,
+      "speaker_id": "nic",
+      "duration": 3.376,
+      "chars": 5,
+      "chars_per_sec": 1.48,
+      "text": "21:48"
+    },
+    {
+      "row": 10680,
+      "speaker_id": "nic",
+      "duration": 1.951,
+      "chars": 3,
+      "chars_per_sec": 1.54,
+      "text": "Sig"
+    },
+    {
+      "row": 10709,
+      "speaker_id": "nic",
+      "duration": 2.848,
+      "chars": 5,
+      "chars_per_sec": 1.76,
+      "text": "03:30"
+    },
+    {
+      "row": 10816,
+      "speaker_id": "nic",
+      "duration": 2.577,
+      "chars": 5,
+      "chars_per_sec": 1.94,
+      "text": "15:13"
+    },
+    {
+      "row": 10896,
+      "speaker_id": "nic",
+      "duration": 2.975,
+      "chars": 5,
+      "chars_per_sec": 1.68,
+      "text": "03:07"
+    },
+    {
+      "row": 11047,
+      "speaker_id": "nic",
+      "duration": 1.451,
+      "chars": 2,
+      "chars_per_sec": 1.38,
+      "text": "No"
+    },
+    {
+      "row": 11132,
+      "speaker_id": "nic",
+      "duration": 3.027,
+      "chars": 5,
+      "chars_per_sec": 1.65,
+      "text": "22:41"
+    },
+    {
+      "row": 11312,
+      "speaker_id": "nic",
+      "duration": 2.699,
+      "chars": 5,
+      "chars_per_sec": 1.85,
+      "text": "00:34"
+    },
+    {
+      "row": 11366,
+      "speaker_id": "nic",
+      "duration": 2.076,
+      "chars": 4,
+      "chars_per_sec": 1.93,
+      "text": "Tarm"
+    },
+    {
+      "row": 11394,
+      "speaker_id": "nic",
+      "duration": 1.55,
+      "chars": 3,
+      "chars_per_sec": 1.94,
+      "text": "Hou"
+    },
+    {
+      "row": 11535,
+      "speaker_id": "nic",
+      "duration": 1.823,
+      "chars": 3,
+      "chars_per_sec": 1.65,
+      "text": "SDU"
+    },
+    {
+      "row": 11595,
+      "speaker_id": "nic",
+      "duration": 2.702,
+      "chars": 5,
+      "chars_per_sec": 1.85,
+      "text": "11:29"
+    },
+    {
+      "row": 12078,
+      "speaker_id": "nic",
+      "duration": 2.751,
+      "chars": 5,
+      "chars_per_sec": 1.82,
+      "text": "09:58"
+    },
+    {
+      "row": 12302,
+      "speaker_id": "nic",
+      "duration": 1.35,
+      "chars": 2,
+      "chars_per_sec": 1.48,
+      "text": "Eg"
+    },
+    {
+      "row": 12477,
+      "speaker_id": "nic",
+      "duration": 1.327,
+      "chars": 2,
+      "chars_per_sec": 1.51,
+      "text": "Rø"
+    },
+    {
+      "row": 12767,
+      "speaker_id": "nic",
+      "duration": 2.726,
+      "chars": 5,
+      "chars_per_sec": 1.83,
+      "text": "15:36"
+    },
+    {
+      "row": 12980,
+      "speaker_id": "nic",
+      "duration": 2.502,
+      "chars": 5,
+      "chars_per_sec": 2.0,
+      "text": "16:21"
+    },
+    {
+      "row": 13249,
+      "speaker_id": "nic",
+      "duration": 2.525,
+      "chars": 5,
+      "chars_per_sec": 1.98,
+      "text": "23:58"
+    },
+    {
+      "row": 13400,
+      "speaker_id": "nic",
+      "duration": 2.801,
+      "chars": 5,
+      "chars_per_sec": 1.79,
+      "text": "06:31"
+    },
+    {
+      "row": 13412,
+      "speaker_id": "nic",
+      "duration": 2.752,
+      "chars": 5,
+      "chars_per_sec": 1.82,
+      "text": "18:54"
+    },
+    {
+      "row": 13576,
+      "speaker_id": "nic",
+      "duration": 2.096,
+      "chars": 4,
+      "chars_per_sec": 1.91,
+      "text": "Viuf"
+    }
+  ],
+  "possible_mismatch_count": 97,
+  "transcript_examples": [
+    {
+      "row": 0,
+      "speaker_id": "mic",
+      "transcription_id": 0,
+      "text": "26 rigtige.",
+      "duration": 2.876,
+      "sample_rate": 44100,
+      "rms": 0.049825,
+      "source_path": "mic_00001.wav"
+    },
+    {
+      "row": 1,
+      "speaker_id": "mic",
+      "transcription_id": 1,
+      "text": "Skørrebro",
+      "duration": 2.584,
+      "sample_rate": 44100,
+      "rms": 0.037746,
+      "source_path": "mic_00002.wav"
+    },
+    {
+      "row": 2,
+      "speaker_id": "mic",
+      "transcription_id": 2,
+      "text": "Selv om Afrikanske elefanter er væsentligt større end asiatiske elefanter, gjorde afrikanske magthavere ikke så meget brug af dyrene i krigsførelse eller ceremonielle anliggender, idet den afrikanske elefant ikke tæmmes nær så let som dens ",
+      "duration": 17.97,
+      "sample_rate": 44100,
+      "rms": 0.080713,
+      "source_path": "mic_00003.wav"
+    },
+    {
+      "row": 3,
+      "speaker_id": "mic",
+      "transcription_id": 3,
+      "text": "Så mister man sin stemmeret i otte år.",
+      "duration": 5.052,
+      "sample_rate": 44100,
+      "rms": 0.048732,
+      "source_path": "mic_00004.wav"
+    },
+    {
+      "row": 4,
+      "speaker_id": "mic",
+      "transcription_id": 4,
+      "text": "Lem Station",
+      "duration": 2.344,
+      "sample_rate": 44100,
+      "rms": 0.043035,
+      "source_path": "mic_00005.wav"
+    },
+    {
+      "row": 5,
+      "speaker_id": "mic",
+      "transcription_id": 5,
+      "text": "Lunde Fyn",
+      "duration": 2.305,
+      "sample_rate": 44100,
+      "rms": 0.049693,
+      "source_path": "mic_00006.wav"
+    },
+    {
+      "row": 6,
+      "speaker_id": "mic",
+      "transcription_id": 6,
+      "text": "Nymark",
+      "duration": 1.716,
+      "sample_rate": 44100,
+      "rms": 0.063596,
+      "source_path": "mic_00007.wav"
+    },
+    {
+      "row": 7,
+      "speaker_id": "mic",
+      "transcription_id": 7,
+      "text": "Jeg stemmer Enhedslisten.",
+      "duration": 2.621,
+      "sample_rate": 44100,
+      "rms": 0.066331,
+      "source_path": "mic_00008.wav"
+    },
+    {
+      "row": 9697,
+      "speaker_id": "nic",
+      "transcription_id": 0,
+      "text": "26 rigtige.",
+      "duration": 2.851,
+      "sample_rate": 44100,
+      "rms": 0.040682,
+      "source_path": "nic_00001.wav"
+    }
+  ]
+}

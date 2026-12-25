@@ -6,7 +6,7 @@ This folder holds the training project. The live page stays at the repo root.
 
 ## Status
 
-M1 audit is complete. Later milestones are in progress. Distillation cannot start until a Kokoro-compatible Danish teacher exists.
+M1 audit is complete. M2 prepared CoRal speaker `mic` at 24 kHz. Distillation cannot start until a Kokoro-compatible Danish teacher exists.
 
 ## Pins
 
