@@ -20,6 +20,7 @@ See `configs/pins.json`.
 - `docs/speaker-selection.md`
 - `docs/teacher-gate.md`
 - `docs/student-gate.md`
+- `docs/export-gate.md`
 
 ## Layout
 

@@ -1,5 +1,11 @@
 import { Wllama } from "./vendor/wllama/index.js";
 import { loadEngine, synthesize } from "./vendor/speech/tts.js";
+import {
+  initialize as initializeDanish,
+  speak as speakDanish,
+  stop as stopDanish,
+  isDanishVoice,
+} from "./vendor/speech/danish/tts.js";
 
 const SPEECH_KEY = "minimind.speech";
 const VOICES = [
@@ -11,6 +17,7 @@ const VOICES = [
   ["em_alex", "Alex · Spanish"],
   ["hf_alpha", "Alpha · Hindi"],
   ["hm_omega", "Omega · Hindi"],
+  ["da_mic", "Mic · Danish"],
 ];
 
 const DEFAULT_SYSTEM =
@@ -347,6 +354,7 @@ function stopSpeech() {
     speechAudio.removeAttribute("src");
     speechAudio.load();
   }
+  stopDanish();
   if (speechUrl) {
     URL.revokeObjectURL(speechUrl);
     speechUrl = null;
@@ -516,16 +524,22 @@ function playBlob(blob, run) {
 
 async function speakLoop(run) {
   try {
-    if (!speechEngine) {
+    const danish = isDanishVoice(ttsVoiceEl.value);
+    if (danish || !speechEngine) {
       run.busy = true;
       syncInterrupt();
-      speechLoad = speechLoad || loadEngine(({ text: label, progress }) => {
+      const onSpeechStatus = ({ text: label, progress }) => {
         if (run.cancelled || run.myRun !== runId) return;
         setStatus(progress == null ? label : `Speech… ${progress}%`);
-      });
-      speechEngine = await speechLoad;
+      };
+      if (danish) {
+        await initializeDanish(onSpeechStatus);
+      } else {
+        speechLoad = speechLoad || loadEngine(onSpeechStatus);
+        speechEngine = await speechLoad;
+      }
       run.busy = false;
-      if (!run.cancelled && generating && /Loading|Speech|Starting|Downloading/.test(statusEl.textContent)) {
+      if (!run.cancelled && generating && /Loading|Speech|Starting|Downloading|Danish/.test(statusEl.textContent)) {
         setStatus("Generating…");
       }
     }
@@ -537,12 +551,26 @@ async function speakLoop(run) {
       if (!text || run.cancelled || !ttsEl.checked) break;
       run.busy = true;
       syncInterrupt();
-      const { blob } = await synthesize(
-        speechEngine,
-        [{ text, voice: ttsVoiceEl.value, speed: Number(ttsSpeedEl.value) || 1 }],
-        null,
-        run
-      );
+      const speed = Number(ttsSpeedEl.value) || 1;
+      let blob;
+      if (isDanishVoice(ttsVoiceEl.value)) {
+        await initializeDanish();
+        ({ blob } = await speakDanish(text, { speed, signal: run }));
+      } else {
+        if (!speechEngine) {
+          speechLoad = speechLoad || loadEngine(({ text: label, progress }) => {
+            if (run.cancelled || run.myRun !== runId) return;
+            setStatus(progress == null ? label : `Speech… ${progress}%`);
+          });
+          speechEngine = await speechLoad;
+        }
+        ({ blob } = await synthesize(
+          speechEngine,
+          [{ text, voice: ttsVoiceEl.value, speed }],
+          null,
+          run
+        ));
+      }
       run.busy = false;
       if (run.cancelled || !ttsEl.checked) return;
       chain = chain.then(() => playBlob(blob, run));

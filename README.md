@@ -57,7 +57,7 @@ The model list is ordered by reserved memory: file size, plus the f16 key/value 
 - Tokens stream into the reply. Send becomes Stop while a reply is running.
 - Stop keeps a partial reply and silences the voice. A failed reply does not leave a dangling user turn.
 - Settings cover max tokens, temperature, repeat penalty, a system prompt, Thinking, and TTS.
-- TTS speaks each finished sentence while the rest of the reply is still generating. Interrupt stops the voice and leaves the reply running. TTS is off until switched on. The first time it runs, the speech model (about 8.5 MB) downloads once and stays in the browser. Voice, speed, and audio output are in Settings.
+- TTS speaks each finished sentence while the rest of the reply is still generating. Interrupt stops the voice and leaves the reply running. TTS is off until switched on. The first time it runs, the speech model (about 8.5 MB, or about 12.5 MB for Danish) downloads once and stays in the browser. Voice, speed, and audio output are in Settings. Mic is the Danish voice.
 - TTS off: nothing extra. TTS on: 8.5 MB once, then about 25 MB. CPU only while speaking. Model memory is the reserved figure in the model list.
 - The default system prompt is: "You are a helpful assistant. Answer clearly, stay accurate, and say when you are unsure."
 - Thinking opens the think channel on MiniMind-3 (`open_thinking`), Qwen3, and DeepSeek V4 Pro (`enable_thinking`). Other models ignore that checkbox. It is off by default. The system prompt does not open that channel.

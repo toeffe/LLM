@@ -13,6 +13,11 @@ function argmax(row) {
   return best;
 }
 
+function ownTensor(ort, tensor) {
+  const data = tensor.data.slice();
+  return new ort.Tensor(tensor.type, data, Array.from(tensor.dims));
+}
+
 export function createDanishG2P({ lexicon, meta, encoder, decoder, vocab, ort }) {
   const inVocab = meta.in_vocab;
   const invOut = Object.fromEntries(Object.entries(meta.out_vocab).map(([ch, id]) => [Number(id), ch]));
@@ -26,28 +31,29 @@ export function createDanishG2P({ lexicon, meta, encoder, decoder, vocab, ort })
     if (!encoder || !decoder) throw new Error(`No Danish G2P entry for ${word}`);
     const chars = [...key].slice(0, 40);
     const src = BigInt64Array.from(chars.map(ch => BigInt(inVocab[ch] ?? unk)));
-    const srcLen = BigInt64Array.of(BigInt(chars.length));
+    const srcLenValue = BigInt(chars.length);
+    const srcLenTensor = () => new ort.Tensor('int64', BigInt64Array.of(srcLenValue), [1]);
     const encOut = await encoder.run({
       src: new ort.Tensor('int64', src, [1, chars.length]),
-      src_len: new ort.Tensor('int64', srcLen, [1]),
+      src_len: srcLenTensor(),
     });
-    let hidden = encOut.hidden || encOut[encoder.outputNames[1]];
-    const enc = encOut.enc || encOut[encoder.outputNames[0]];
-    let prev = BigInt64Array.of(BigInt(bos));
+    let hidden = ownTensor(ort, encOut.hidden || encOut[encoder.outputNames[1]]);
+    const enc = ownTensor(ort, encOut.enc || encOut[encoder.outputNames[0]]);
+    let prev = BigInt(bos);
     const charsOut = [];
     for (let step = 0; step < 60; step++) {
       const decOut = await decoder.run({
-        prev: new ort.Tensor('int64', prev, [1]),
-        hidden,
-        enc,
-        src_len: new ort.Tensor('int64', srcLen, [1]),
+        prev: new ort.Tensor('int64', BigInt64Array.of(prev), [1]),
+        hidden: ownTensor(ort, hidden),
+        enc: ownTensor(ort, enc),
+        src_len: srcLenTensor(),
       });
-      const logits = decOut.logits || decOut[decoder.outputNames[0]];
-      hidden = decOut.hidden_out || decOut[decoder.outputNames[1]];
-      const idx = argmax(logits.data);
+      const logits = (decOut.logits || decOut[decoder.outputNames[0]]).data.slice();
+      hidden = ownTensor(ort, decOut.hidden_out || decOut[decoder.outputNames[1]]);
+      const idx = argmax(logits);
       if (idx === eos) break;
       if (idx !== 0 && idx !== bos) charsOut.push(invOut[idx] || '');
-      prev = BigInt64Array.of(BigInt(idx));
+      prev = BigInt(idx);
     }
     return charsOut.join('');
   }
