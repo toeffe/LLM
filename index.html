@@ -12,8 +12,7 @@
     <h1>LLM</h1>
     <div class="header-tools">
       <select id="model" disabled></select>
-      <span id="deviceMemory" class="size" hidden></span>
-      <span class="status" id="status">Initializing…</span>
+      <span class="status" id="status">Loading…</span>
       <div id="chatsAnchor" class="settings-anchor">
         <button id="chatsToggle" class="text" type="button" aria-expanded="false" aria-controls="chatsPanel">Chats</button>
         <div id="chatsPanel" class="settings" role="region" aria-label="Chats">
@@ -46,9 +45,12 @@
             <input id="chippy" type="checkbox" />
             Toggle Chippy Mode
           </label>
-          <label class="field" id="systemPromptField">System prompt
-            <textarea id="systemPrompt" rows="4" readonly></textarea>
-          </label>
+          <div id="systemPromptField">
+            <label class="field">System prompt
+              <textarea id="systemPrompt" rows="4"></textarea>
+            </label>
+            <button id="resetPrompt" class="text" type="button">Reset prompt</button>
+          </div>
           <label class="check">
             <input id="tts" type="checkbox" />
             TTS
@@ -61,10 +63,13 @@
               <input id="ttsSpeed" type="number" min="0.5" max="2" step="0.1" />
             </label>
           </div>
+          <label class="field">Microphone
+            <select id="micDevice"><option value="">Default</option></select>
+          </label>
           <label class="field">Output
             <select id="ttsOutput"></select>
           </label>
-          <p class="hint">Speaks each finished sentence while the reply is still generating. 8.5 MB once, then about 25 MB. CPU only while speaking.</p>
+          <p class="hint">Speaks each finished sentence while the reply is still generating. 8.5 MB once, then about 25 MB. CPU only while speaking. The mic understands English only. Say shush to stop the reply.</p>
         </div>
       </div>
     </div>
@@ -72,7 +77,6 @@
       <div class="progress-bar" id="progressBar"></div>
     </div>
   </header>
-  <p class="model-note" id="modelNote">The list is ordered by reserved memory.</p>
 
   <main>
     <div class="column">
@@ -83,6 +87,8 @@
           <textarea id="input" placeholder="Message" rows="1" disabled></textarea>
           <button id="clear" class="text" disabled>Clear</button>
           <button id="interrupt" class="text danger" type="button" hidden>Interrupt</button>
+          <meter id="micLevel" min="0" max="0.1" value="0" aria-label="Mic level" hidden></meter>
+          <button id="mic" class="text" type="button" aria-pressed="false" disabled>Mic</button>
           <button id="send" disabled>Send</button>
         </div>
         <p class="site">

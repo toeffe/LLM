@@ -96,7 +96,7 @@ function stopError() {
 export async function initialize(onStatus) {
   if (state) return state;
   const report = (text, progress) => onStatus && onStatus({ text, progress });
-  report('Loading Danish voice…');
+  report('Loading speech…');
   const [configBuf, vocabBuf, lexiconBuf, metaBuf, encBuf, decBuf, acousticBuf] = await Promise.all([
     cached(FILES.config),
     cached(FILES.vocab),
@@ -106,7 +106,7 @@ export async function initialize(onStatus) {
     cached(FILES.decoder),
     cached(FILES.acoustic, (got, total) => {
       if (!total) return;
-      report('Downloading the Danish speech model. It is saved in this browser, not as a file.', Math.round(got / total * 100));
+      report('Loading speech…', Math.round(got / total * 100));
     }),
   ]);
   const decode = buf => JSON.parse(new TextDecoder().decode(buf.buffer));

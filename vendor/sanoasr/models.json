@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "sanoasr-5m",
+      "name": "sanoASR-5M",
+      "url": "models/sanoasr-5m.i8.rtw",
+      "bytes": 6720512,
+      "sha256": "5fa1245d216a7d227f354bad3c28cbd67b2bd2da15ec4560c15052957f14e971"
+    },
+    {
+      "id": "sanoasr-2m",
+      "name": "sanoASR-2M",
+      "url": "models/sanoasr-2m.i8.rtw",
+      "bytes": 2597440,
+      "sha256": "d31d1a9759cdafedaacb8a18dc90d7203f3b0cfc86e4f396cf02c36c6b2c9e7f"
+    }
+  ]
+}

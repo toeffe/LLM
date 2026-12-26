@@ -6,6 +6,7 @@ import {
   stop as stopDanish,
   isDanishVoice,
 } from "./vendor/speech/danish/tts.js";
+import { activeMicId, chooseActiveMic, micOn, startMic, stopMic } from "./mic.js";
 
 const SPEECH_KEY = "minimind.speech";
 const VOICES = [
@@ -145,7 +146,6 @@ const MODELS = [
 
 const wasmUrl = new URL("./vendor/wllama/wllama.wasm", import.meta.url).href;
 
-const deviceMemoryEl = document.getElementById("deviceMemory");
 const modelEl = document.getElementById("model");
 const statusEl = document.getElementById("status");
 const chatEl = document.getElementById("chat");
@@ -162,11 +162,15 @@ const thinkingEl = document.getElementById("thinking");
 const chippyEl = document.getElementById("chippy");
 const systemPromptField = document.getElementById("systemPromptField");
 const systemPromptEl = document.getElementById("systemPrompt");
+const resetPromptBtn = document.getElementById("resetPrompt");
 const ttsEl = document.getElementById("tts");
 const ttsVoiceEl = document.getElementById("ttsVoice");
 const ttsSpeedEl = document.getElementById("ttsSpeed");
 const ttsOutputEl = document.getElementById("ttsOutput");
 const interruptBtn = document.getElementById("interrupt");
+const micBtn = document.getElementById("mic");
+const micLevel = document.getElementById("micLevel");
+const micDevice = document.getElementById("micDevice");
 
 let wllama = null;
 const CHATS_KEY = "minimind.chats";
@@ -189,7 +193,18 @@ function gpuLayerCount(model) {
 }
 
 function readyStatus() {
+  if (micOn()) return "Listening";
   return usingGpu ? "Ready · GPU" : "Ready";
+}
+
+function isEnglishVoice(id) {
+  return VOICES.some(([voice, label]) => voice === id && /English/.test(label));
+}
+
+function speechVoice() {
+  const id = ttsVoiceEl.value;
+  if (micOn() && !isEnglishVoice(id)) return "af_heart";
+  return id;
 }
 
 function modelById(id) {
@@ -209,6 +224,7 @@ function defaultSettings(model) {
     maxTokens: model.maxTokens,
     temperature: model.temperature,
     repeatPenalty: model.repeatPenalty,
+    systemPrompt: DEFAULT_SYSTEM,
     chippy: false,
     thinking: false,
   };
@@ -228,7 +244,7 @@ function readSettings(model) {
         settings = { ...defaults, ...parsed };
       }
     }
-    delete settings.systemPrompt;
+    if (typeof settings.systemPrompt !== "string") settings.systemPrompt = DEFAULT_SYSTEM;
     const capKey = `minimind.maxTokensCap.${model.id}`;
     const cap = Number(localStorage.getItem(capKey) || 1024);
     if (model.maxTokens > cap && Number(settings.maxTokens) === cap) {
@@ -243,14 +259,12 @@ function readSettings(model) {
 }
 
 function syncSystemPrompt() {
-  const chippy = chippyEl.checked;
-  systemPromptField.hidden = chippy;
-  if (!chippy) systemPromptEl.value = DEFAULT_SYSTEM;
+  systemPromptField.hidden = chippyEl.checked;
 }
 
 function systemText() {
-  if (chippyEl.checked) return CHIPPY_SYSTEM;
-  return systemPromptEl.value.trim() || DEFAULT_SYSTEM;
+  const base = chippyEl.checked ? CHIPPY_SYSTEM : systemPromptEl.value.trim() || DEFAULT_SYSTEM;
+  return micOn() ? `${base} Always reply in English.` : base;
 }
 
 function writeSettings(id = activeId) {
@@ -260,6 +274,7 @@ function writeSettings(id = activeId) {
       maxTokens: Number(maxTokensEl.value),
       temperature: Number(temperatureEl.value),
       repeatPenalty: Number(repeatPenaltyEl.value),
+      systemPrompt: systemPromptEl.value,
       chippy: chippyEl.checked,
       thinking: thinkingEl.checked,
     })
@@ -275,6 +290,7 @@ function applySettings(model) {
   repeatPenaltyEl.value = String(settings.repeatPenalty);
   chippyEl.checked = Boolean(settings.chippy);
   thinkingEl.checked = Boolean(settings.thinking);
+  systemPromptEl.value = settings.systemPrompt;
   syncSystemPrompt();
 }
 
@@ -288,6 +304,11 @@ let speechLoad = null;
 let speechRun = null;
 let speechAudio = null;
 let speechUrl = null;
+let speechQuietUntil = 0;
+
+function holdMicAfterSpeech() {
+  speechQuietUntil = Date.now() + 400;
+}
 
 function readSpeech() {
   const defaults = { enabled: false, voice: "af_heart", speed: 1, output: "" };
@@ -359,6 +380,7 @@ function stopSpeech() {
     URL.revokeObjectURL(speechUrl);
     speechUrl = null;
   }
+  holdMicAfterSpeech();
   syncInterrupt();
 }
 
@@ -524,7 +546,8 @@ function playBlob(blob, run) {
 
 async function speakLoop(run) {
   try {
-    const danish = isDanishVoice(ttsVoiceEl.value);
+    const voiceId = speechVoice();
+    const danish = isDanishVoice(voiceId);
     if (danish || !speechEngine) {
       run.busy = true;
       syncInterrupt();
@@ -553,7 +576,7 @@ async function speakLoop(run) {
       syncInterrupt();
       const speed = Number(ttsSpeedEl.value) || 1;
       let blob;
-      if (isDanishVoice(ttsVoiceEl.value)) {
+      if (isDanishVoice(voiceId)) {
         await initializeDanish();
         ({ blob } = await speakDanish(text, { speed, signal: run }));
       } else {
@@ -566,7 +589,7 @@ async function speakLoop(run) {
         }
         ({ blob } = await synthesize(
           speechEngine,
-          [{ text, voice: ttsVoiceEl.value, speed }],
+          [{ text, voice: voiceId, speed }],
           null,
           run
         ));
@@ -586,6 +609,7 @@ async function speakLoop(run) {
     run.busy = false;
     run.finished = true;
     if (speechRun === run) speechRun = null;
+    holdMicAfterSpeech();
     syncInterrupt();
     if (!run.cancelled && !generating && statusEl.textContent === "Speaking…") {
       setStatus(readyStatus(), "ready");
@@ -598,6 +622,7 @@ function setReady(enabled) {
   inputEl.disabled = !enabled;
   sendBtn.disabled = !enabled && !generating;
   clearBtn.disabled = !enabled && !generating;
+  micBtn.disabled = !enabled || loading;
   if (enabled && !generating) sendBtn.textContent = "Send";
 }
 
@@ -667,7 +692,7 @@ function showIntro() {
   chatEl.innerHTML = "";
   addMessage(
     "system",
-    "Chat runs on this device. Other models download once.\n\nMiniMind-3: about 65 MB.\nQwen: 378 MB once, then about 850 MB.\nTTS off: nothing extra.\nTTS on: 8.5 MB once, then about 25 MB. CPU only while speaking."
+    "Chat runs on this device. Other models download once."
   );
 }
 
@@ -868,7 +893,7 @@ async function boot(model) {
       }
     }
     if (myLoad !== runId) return;
-    setStatus("Loading WASM…");
+    setStatus("Loading…");
     const layers = gpuLayerCount(model);
     let onGpu = layers > 0;
     let engine = new Wllama({ default: wasmUrl });
@@ -886,11 +911,11 @@ async function boot(model) {
         if (myLoad !== runId || total <= 0) return;
         const pct = Math.round((loaded / total) * 100);
         progressBar.style.width = pct + "%";
-        setStatus(`Loading ${model.name} (${formatRam(model.ramMb)})… ${pct}%`);
+        setStatus(`Loading… ${pct}%`);
       },
     });
     try {
-      setStatus(`Loading ${model.name} (${formatRam(model.ramMb)})…`);
+      setStatus("Loading…");
       await engine.loadModelFromUrl(model.url, loadOptions(layers));
     } catch (gpuErr) {
       if (layers === 0 || myLoad !== runId) throw gpuErr;
@@ -904,7 +929,7 @@ async function boot(model) {
       if (myLoad !== runId) return;
       engine = new Wllama({ default: wasmUrl });
       wllama = engine;
-      setStatus("GPU load failed, using CPU…");
+      setStatus("Using CPU…");
       await engine.loadModelFromUrl(model.url, loadOptions(0));
     }
     if (myLoad !== runId || wllama !== engine) {
@@ -1103,11 +1128,6 @@ function optionLabel(model) {
 
 function fillModels() {
   const saved = localStorage.getItem("minimind.modelId");
-  const gb = deviceMemoryGb();
-  if (gb) {
-    deviceMemoryEl.hidden = false;
-    deviceMemoryEl.textContent = `About ${gb} GB reported. Coarse bucket, capped at 8 GB, not free RAM.`;
-  }
   for (const model of MODELS) {
     const option = document.createElement("option");
     option.value = model.id;
@@ -1125,6 +1145,7 @@ modelEl.addEventListener("change", () => {
   const model = currentModel();
   localStorage.setItem("minimind.modelId", activeId);
   stopSpeech();
+  if (micOn()) void stopMic().then(syncMic);
   abort?.abort();
   abort = null;
   generating = false;
@@ -1136,12 +1157,100 @@ modelEl.addEventListener("change", () => {
   boot(model);
 });
 
-for (const el of [maxTokensEl, temperatureEl, repeatPenaltyEl, thinkingEl, chippyEl]) {
+for (const el of [maxTokensEl, temperatureEl, repeatPenaltyEl, thinkingEl, chippyEl, systemPromptEl]) {
   el.addEventListener("change", () => {
     if (el === chippyEl) syncSystemPrompt();
     writeSettings();
   });
 }
+
+systemPromptEl.addEventListener("input", () => writeSettings());
+
+resetPromptBtn.addEventListener("click", () => {
+  systemPromptEl.value = DEFAULT_SYSTEM;
+  writeSettings();
+});
+
+function syncMic() {
+  micBtn.textContent = micOn() ? "Mic off" : "Mic";
+  micBtn.setAttribute("aria-pressed", String(micOn()));
+  micLevel.hidden = !micOn();
+  if (!micOn()) micLevel.value = 0;
+}
+
+async function refreshMics() {
+  const chosen = micDevice.value;
+  let devices = [];
+  try {
+    if (navigator.mediaDevices?.enumerateDevices) {
+      devices = (await navigator.mediaDevices.enumerateDevices()).filter((device) => device.kind === "audioinput");
+    }
+  } catch { /* Default still works */ }
+  micDevice.replaceChildren();
+  const fallback = document.createElement("option");
+  fallback.value = "";
+  fallback.textContent = "Default";
+  micDevice.appendChild(fallback);
+  let blank = 0;
+  for (const device of devices) {
+    if (!device.deviceId) continue;
+    if (!device.label) blank += 1;
+    const option = document.createElement("option");
+    option.value = device.deviceId;
+    option.textContent = device.label || `Microphone ${blank}`;
+    micDevice.appendChild(option);
+  }
+  micDevice.value = [...micDevice.options].some((option) => option.value === chosen) ? chosen : "";
+}
+
+async function toggleMic() {
+  micBtn.disabled = true;
+  try {
+    if (micOn()) {
+      await stopMic();
+      setStatus(readyStatus(), "ready");
+    } else {
+      ttsEl.checked = true;
+      writeSpeech();
+      unlockAudio();
+      setStatus("Choosing microphone…");
+      const deviceId = await chooseActiveMic(micDevice.value);
+      const track = await startMic({
+        deviceId,
+        isBusy: () => loading || !wllama || Date.now() < speechQuietUntil,
+        isSpeaking: () => generating || Boolean(speechRun && !speechRun.cancelled),
+        onLevel: (level) => {
+          micLevel.value = level;
+        },
+        onState: (text) => setStatus(text),
+        onHush: () => {
+          stop();
+        },
+        onText: (text) => {
+          if (inputEl.value.trim()) return;
+          inputEl.value = text;
+          send();
+        },
+      });
+      await refreshMics();
+      const inputs = (await navigator.mediaDevices.enumerateDevices()).filter((device) => device.kind === "audioinput");
+      const active = activeMicId(track, inputs);
+      if (active && [...micDevice.options].some((option) => option.value === active)) micDevice.value = active;
+      setStatus("Listening");
+    }
+  } catch (error) {
+    setStatus(`Mic failed: ${error.message}`, "error");
+  }
+  syncMic();
+  micBtn.disabled = loading || !wllama;
+}
+
+micBtn.addEventListener("click", toggleMic);
+micDevice.addEventListener("change", async () => {
+  if (!micOn()) return;
+  await toggleMic();
+  await toggleMic();
+});
 
 sendBtn.addEventListener("click", () => {
   if (generating) stop();
@@ -1170,6 +1279,8 @@ for (const [id, label] of VOICES) {
 }
 applySpeech();
 refreshOutputs();
+refreshMics();
+syncMic();
 
 for (const el of [ttsEl, ttsVoiceEl, ttsSpeedEl]) {
   el.addEventListener("change", () => {
@@ -1205,7 +1316,10 @@ function setSettingsOpen(open) {
 settingsToggle.addEventListener("click", () => {
   const open = !settingsPanel.classList.contains("is-open");
   setSettingsOpen(open);
-  if (open) refreshOutputs();
+  if (open) {
+    refreshOutputs();
+    refreshMics();
+  }
 });
 
 chatsToggle.addEventListener("click", () => {
@@ -1239,7 +1353,10 @@ ttsOutputEl.addEventListener("change", async () => {
 });
 
 navigator.mediaDevices?.addEventListener?.("devicechange", () => {
-  if (settingsPanel.classList.contains("is-open")) refreshOutputs();
+  if (settingsPanel.classList.contains("is-open")) {
+    refreshOutputs();
+    refreshMics();
+  }
 });
 
 document.addEventListener("click", (event) => {

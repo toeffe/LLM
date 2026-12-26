@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-29T08:47:32.636070+00:00",
+  "creator": "Codex GPT-6 session /root",
+  "owner": "cdjk",
+  "status": "active",
+  "reason": "W1 browser inference runtime",
+  "source_host": "cdjks-MacBook-Pro-2",
+  "source_path": "/Users/cdjk/github/sanoasr/../sanoasr-work/ratna-sdk",
+  "sdk_commit": "cb2ffc984f1c8e340778581f208eb5879b41cb82",
+  "sdk_dirty": false,
+  "emsdk_commit": "a7c808831a666cc903fedb906c171a718cd97341",
+  "emscripten": "4.0.20",
+  "target": "wasm32 scalar fallback plus optional SIMD128; no threads, filesystem or external inference runtime",
+  "files": {
+    "ratna-simd.mjs": {
+      "bytes": 10961,
+      "sha256": "78a509a4f458428fce2e793e67adaee2f52fd77eed5983a209b28b0063a9624d"
+    },
+    "ratna-simd.wasm": {
+      "bytes": 109957,
+      "sha256": "335fa2a0f6cd3189de84a8ec2bef4f218453942edbfc83051070922faf424fba"
+    },
+    "ratna.mjs": {
+      "bytes": 10951,
+      "sha256": "e56e85923f998337baa159bb487f6d42182ceafcbd058f850076628572d3c736"
+    },
+    "ratna.wasm": {
+      "bytes": 104441,
+      "sha256": "c61630a724b51e8114c43452a8a44ba234b2981a6d34c354501754f8a1fe09fe"
+    }
+  }
+}

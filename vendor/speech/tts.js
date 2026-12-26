@@ -190,23 +190,18 @@ export function encodeWav(samples, sampleRate) {
 
 export async function loadEngine(onStatus) {
   const report = (text, progress) => onStatus({ text, progress });
-  report('Loading voices…');
+  report('Loading speech…');
   const espeakPromise = createEspeak({ cdn: 'jsdelivr', languages: ['en', 'hi', 'fr', 'es'] });
   const configPromise = cached(CONFIG_URL);
   const espeak = await espeakPromise;
   const hadModel = Boolean(await (await caches.open(CACHE)).match(MODEL_URL));
-  report(
-    hadModel
-      ? 'Loading the speech model already saved in this browser…'
-      : 'Downloading the speech model, about 8.5 MB. It is saved in this browser, not as a file.',
-    hadModel ? undefined : 0,
-  );
+  report('Loading speech…', hadModel ? undefined : 0);
   const model = await cached(MODEL_URL, (got, total) => {
     if (!total) return;
     const pct = Math.round(got / total * 100);
-    report('Downloading the speech model. It is saved in this browser, not as a file.', pct);
+    report('Loading speech…', pct);
   });
-  report('Starting the model…');
+  report('Loading speech…');
   const configBytes = await configPromise;
   const config = JSON.parse(new TextDecoder().decode(configBytes.buffer));
   const session = await ort.InferenceSession.create(model.buffer, { executionProviders: ['wasm'] });

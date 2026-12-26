@@ -37,7 +37,7 @@ Those headers let the WASM runtime use threads. `python -m http.server` does not
 
 Commit `vendor/` and `models/minimind-3.q8.gguf`. Leave every other GGUF out of git.
 
-The model list is ordered by reserved memory: file size, plus the f16 key/value cache at that model's context length, plus 80 MB of runtime. Gemma 3 keeps a 512-token sliding window on 22 layers and the full window on every 6th layer. DeepSeek V4 Pro keeps the full window on 8 attention layers and a fixed state on 24 linear-attention layers. The page cannot read free RAM. Where the browser reports `navigator.deviceMemory`, the header shows that coarse bucket (capped at 8 GB). A model that reserves more than half of the bucket is marked `tight fit` and can still be selected.
+The model list is ordered by reserved memory: file size, plus the f16 key/value cache at that model's context length, plus 80 MB of runtime. Gemma 3 keeps a 512-token sliding window on 22 layers and the full window on every 6th layer. DeepSeek V4 Pro keeps the full window on 8 attention layers and a fixed state on 24 linear-attention layers. The page cannot read free RAM. Where the browser reports `navigator.deviceMemory`, a model that reserves more than half of that coarse bucket (capped at 8 GB) is marked `tight fit` and can still be selected.
 
 - MiniMind-3 64M Q8, local, 2048 context, ~170 MB
 - SmolLM2 135M Instruct Q4, 2048 context, ~230 MB
@@ -57,8 +57,9 @@ The model list is ordered by reserved memory: file size, plus the f16 key/value 
 - Tokens stream into the reply. Send becomes Stop while a reply is running.
 - Stop keeps a partial reply and silences the voice. A failed reply does not leave a dangling user turn.
 - Settings cover max tokens, temperature, repeat penalty, a system prompt, Thinking, and TTS.
-- TTS speaks each finished sentence while the rest of the reply is still generating. Interrupt stops the voice and leaves the reply running. TTS is off until switched on. The first time it runs, the speech model (about 8.5 MB, or about 12.5 MB for Danish) downloads once and stays in the browser. Voice, speed, and audio output are in Settings. Mic is the Danish voice.
-- TTS off: nothing extra. TTS on: 8.5 MB once, then about 25 MB. CPU only while speaking. Model memory is the reserved figure in the model list.
+- TTS speaks each finished sentence while the rest of the reply is still generating. Interrupt stops the voice and leaves the reply running. TTS is off until switched on. The first time it runs, the speech model (about 8.5 MB, or about 12.5 MB for Danish) downloads once and stays in the browser. Voice, speed, and audio output are in Settings. Mic · Danish is the Danish TTS voice.
+- **Mic** starts a hands-free conversation with sanoASR (English only) and turns TTS on. If Microphone is Default, it picks the input that is actually live. While the mic is on, replies stay in English. A non-English TTS voice is spoken with Heart for that session. Say shush, hush, quiet, or stop talking to stop the reply and the voice.
+- TTS off: nothing extra. TTS on: 8.5 MB once, then about 25 MB. CPU only while speaking. Model memory is the reserved figure in the model list. Mic loads sanoASR-5M, about 6.7 MB, once.
 - The default system prompt is: "You are a helpful assistant. Answer clearly, stay accurate, and say when you are unsure."
 - Thinking opens the think channel on MiniMind-3 (`open_thinking`), Qwen3, and DeepSeek V4 Pro (`enable_thinking`). Other models ignore that checkbox. It is off by default. The system prompt does not open that channel.
 - Chats in the header lists conversations saved in this browser. Open one to continue it. Clear saves the current chat, then starts a new one. Clear all deletes every saved chat.
@@ -67,3 +68,7 @@ The model list is ordered by reserved memory: file size, plus the f16 key/value 
 ## Deploy
 
 GitHub Pages can serve this repo, including MiniMind-3. It does not send the two headers above, so the browser uses one WASM thread there. A host that sends those headers can use more threads. The other models are not part of the upload. The browser fetches them from Hugging Face.
+
+## Speech licences
+
+`vendor/sanoasr` is Apache-2.0, notices included.
