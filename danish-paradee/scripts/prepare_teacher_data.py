@@ -35,7 +35,7 @@ def convert(split: str, dest: Path, g2p: RuntimeG2P) -> dict:
             skipped.append({"text": rec["text"], "error": "length", "ps": ps})
             continue
         wav = rec["audio"].replace("\\", "/")
-        rows.append(f"{wav}|{ps}|mic")
+        rows.append(f"{wav}|{ps}|0")
     dest.write_text("\n".join(rows) + "\n", encoding="utf-8")
     return {"split": split, "kept": len(rows), "skipped": len(skipped), "skip_examples": skipped[:20]}
 

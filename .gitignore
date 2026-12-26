@@ -9,6 +9,10 @@ danish-paradee/data/frontend/python_ids.json
 danish-paradee/teacher/StyleTTS2/
 danish-paradee/teacher/monotonic_align/
 danish-paradee/data/listen/
+danish-paradee/data/distill/
+danish-paradee/student/data/
+danish-paradee/student/checkpoints/
+danish-paradee/student/models/
 danish-paradee/**/.venv/
 danish-paradee/.venv-train/
 danish-paradee/node_modules/

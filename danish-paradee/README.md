@@ -6,7 +6,7 @@ This folder holds the training project. The live page stays at the repo root.
 
 ## Status
 
-M1 audit is complete. M2 prepared CoRal speaker `mic` at 24 kHz. M3 Danish frontend maps eSpeak stød `?` to `ʔ`, keeps `̯`/`̩`/`-`, and matches Python/JS IDs on the 900-item test corpus. Distillation cannot start until a Kokoro-compatible Danish teacher exists.
+M1-M3 are complete. The Danish Kokoro teacher emits Paradee intermediates for 9026 sentences. Student distillation is running on CUDA.
 
 ## Pins
 
@@ -18,6 +18,7 @@ See `configs/pins.json`.
 - `docs/upstream-compatibility.md`
 - `docs/ttek-integration-audit.md`
 - `docs/speaker-selection.md`
+- `docs/teacher-gate.md`
 
 ## Layout
 

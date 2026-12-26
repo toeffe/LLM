@@ -1,7 +1,8 @@
-batch_size: 8
-epochs: 8
-epochs_1st: 8
-epochs_2nd: 6
+batch_size: 2
+epochs: 6
+epochs_1st: 6
+epochs_2nd: 4
+log_interval: 10
 save_freq: 1
 pretrained_model: "E:/Projects/minimind-browser/danish-paradee/data/teacher/weights/kokoro_base.pth"
 first_stage_path: "first_stage.pth"
@@ -16,7 +17,7 @@ data_params:
   root_path: "E:/Projects/minimind-browser/danish-paradee"
   OOD_data: "E:/Projects/minimind-browser/danish-paradee/data/teacher/OOD_texts.txt"
   min_length: 8
-  num_workers: 2
+  num_workers: 0
 
 preprocess_params:
   sr: 24000

@@ -1,0 +1,1156 @@
+{
+  "count": 229,
+  "skipped": [
+    {
+      "text": "Han har imidlertid en vane med, at hans lommeur, der spiller en lille melodi, skal spille den færdig, inden han skyder, men da den er ved at være færdig, dukker Manco op med Mortimers lommeur, der spiller samme melodi, og det viser sig i et flashback, at El Indio har sit ur fra en ung kvinde, som han engang har voldtaget, hvorpå hun begik selvmord.",
+      "error": "length"
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Hej, hvordan har du det i dag?",
+      "kind": "conversation",
+      "phonemes": "hˈʔɑj, ʋʔʌdˈan hˈɑ dˈu dˈe ˈi dˈajʔ"
+    },
+    {
+      "text": "Jeg har det godt, tak. Hvad med dig?",
+      "kind": "conversation",
+      "phonemes": "jˈɑj hˈɑ dˈe ɡˈʔʌt, tˈʔɑk. ʋˈa mˈɛð dˈʔɑjʔ"
+    },
+    {
+      "text": "Kan du hjælpe mig med at finde stationen?",
+      "kind": "conversation",
+      "phonemes": "kˈan dˈu jˈɛlpə mˈʔɑj mˈɛð ˈa fˈʔenə staʃˈʔonənʔ"
+    },
+    {
+      "text": "Ja, den ligger lige om hjørnet ved cafeen.",
+      "kind": "conversation",
+      "phonemes": "jˈa, dˈɛn lˈʔeɡʔʌ lˈiə ˈʔʌm jˈʔœɐ̯nəð ʋˈʔeð kˈʔɑwəʔen."
+    },
+    {
+      "text": "Hvornår kører det næste tog til Aarhus?",
+      "kind": "conversation",
+      "phonemes": "ʋɒnˈɒ kˈœʔʌ dˈe nˈɛsdə tˈɒw tˈʔel ˈaɑhˌʔusʔ"
+    },
+    {
+      "text": "Det kører om tyve minutter fra perron tre.",
+      "kind": "conversation",
+      "phonemes": "dˈe kˈœʔʌ ˈʔʌm tˈyːw mʔinˈʔutʔʌ fʁˈɑ pˈɛɐ̯ʔʌn tʁˈɛ."
+    },
+    {
+      "text": "Undskyld, jeg forstod ikke, hvad du sagde.",
+      "kind": "conversation",
+      "phonemes": "ˈɒnskʔyl, jˈɑj fʔʌstˈʔoð ˈʔekə, ʋˈa dˈu sˈaə."
+    },
+    {
+      "text": "Jeg gentager det gerne en gang til.",
+      "kind": "conversation",
+      "phonemes": "jˈɑj ɡˈɛntajˌʔʌ dˈe ɡˈɛɐ̯nə ˈʔen ɡˈʔɑŋ tˈʔel."
+    },
+    {
+      "text": "Skal vi mødes i morgen efter arbejde?",
+      "kind": "conversation",
+      "phonemes": "skˈal ʋˈi mˈœðəs ˈi mˈɒɒən ˈɛftʔʌ ˈɑbʔɑjdəʔ"
+    },
+    {
+      "text": "Det passer fint, hvis det bliver efter klokken fem.",
+      "kind": "conversation",
+      "phonemes": "dˈe pˈasʔʌ fˈʔint, ʋˈes dˈe blˈʔiɐ̯ ˈɛftʔʌ klˈʔʌkən fˈɛm."
+    },
+    {
+      "text": "Jeg ringer, når jeg er på vej.",
+      "kind": "conversation",
+      "phonemes": "jˈɑj ʁˈʔeŋʔʌ, nˈʌ jˈɑj ˈɛɐ̯ pˈɒ ʋˈʔɑj."
+    },
+    {
+      "text": "Husk at tage nøglen med, døren smækker.",
+      "kind": "conversation",
+      "phonemes": "hˈʔusk ˈa tˈajə nˈʔʌjlən mˈɛð, dˈœʔʌn smˈɛkʔʌ."
+    },
+    {
+      "text": "Vi ses senere. Pas på dig selv.",
+      "kind": "conversation",
+      "phonemes": "ʋˈi sˈʔes sˈenʔʌʔʌ. pˈas pˈɒ dˈʔɑj sˈɛl."
+    },
+    {
+      "text": "Tak for hjælpen. Det var virkelig rart.",
+      "kind": "conversation",
+      "phonemes": "tˈʔɑk fˈʌ jˈɛlpən. dˈe ʋˈɑ ʋˈʔiɐ̯kəlʔi ʁˈʔɑɐ̯t."
+    },
+    {
+      "text": "Må jeg stille et kort spørgsmål?",
+      "kind": "conversation",
+      "phonemes": "mˈɒ jˈɑj stˈʔelə ˈet kˈɒɒt spˈœɐ̯smɒlʔ"
+    },
+    {
+      "text": "Selvom det regnede hele formiddagen, gik de alligevel en lang tur langs havnen og talte om den bog, de begge havde læst i weekenden.",
+      "kind": "long",
+      "phonemes": "sˈɛlʔʌm dˈe ʁˈɛjnəðə hˈʔelə fˈɒɒmʔedˌaj-ən, ɡˈʔik dˈʔi alˈiəʋɛl ˈʔen lˈʔɑŋ tˈʔuɐ̯ lˈʔɑŋs hˈɑʔunən ˈʌ tˈaldə ˈʔʌm dˈɛn bˈɒw, dˈʔi bˈɛɡə hˈaðə lˈɛst ˈi wˈiːɡɛndən."
+    },
+    {
+      "text": "Når toget endelig ankom, var perronen fyldt med mennesker, der havde ventet i over en halv time uden at få en forklaring.",
+      "kind": "long",
+      "phonemes": "nˈʌ tˈɒwəð ˈɛnəlʔi ˈankʔʌm, ʋˈɑ pˌɛɐ̯ʔonˈʔeŋ fˈʔylt mˈɛð mˈɛnɛskˌʔʌ, dˈɛɐ̯ hˈaðə ʋˈɛntəð ˈi ˈɒwʔʌ ˈʔen hˈal tˈimə ˈʔuðən ˈa fˈɒ ˈʔen fʔʌklˈɑʁʔeŋ."
+    },
+    {
+      "text": "Hun forklarede roligt, at mødet var flyttet til torsdag, fordi flere kolleger var syge, og at den nye dagsorden ville komme samme aften.",
+      "kind": "long",
+      "phonemes": "hˈʔun fʔʌklˈɑɑðə ʁˈolʔit, ˈa mˈœðəð ʋˈɑ flˈʔœtəð tˈʔel tˈɒɒsda, fʔʌdˈʔi flˈʔeʔʌ kˈʔʌlʔeɡˌʔʌ ʋˈɑ sˈyə, ˈʌ ˈa dˈɛn nˈyə dˈʔɑɡsɒɒdˌʔʌn ʋˈʔilə kˈʔʌmə sˈʔɑmə ˈʔɑfdən."
+    },
+    {
+      "text": "Hvis du vil forstå historien, skal du læse både indledningen og de sidste kapitler, for ellers mangler du den vigtigste sammenhæng.",
+      "kind": "long",
+      "phonemes": "ʋˈes dˈu ʋˈʔel fʔʌstˈɒ hʔistˈʔoɐ̯jən, skˈal dˈu lˈɛsə bˈɒðə ˈʔenlʔeðnˌʔeŋən ˈʌ dˈʔi sˈʔisdə kˈapʔitlˌʔʌ, fˈʌ ˈɛlʔʌs mˈʔɑŋlʔʌ dˈu dˈɛn ʋˈʔeɡtʔisdə sˈʔɑmənhɛŋ."
+    },
+    {
+      "text": "Efter forestillingen gik publikum langsomt ud i den kolde aften, mens nogle blev stående og diskuterede, hvad stykket egentlig handlede om.",
+      "kind": "long",
+      "phonemes": "ˈɛftʔʌ fˈɒɒstˌʔelʔʌŋən ɡˈʔik pˈʔublʔikˌɒm lˈʔɑŋsʔʌmt ˈʔuð ˈi dˈɛn kˈʔʌlə ˈʔɑfdən, mˈɛns nˈoən blˈʔe stˈɒənə ˈʌ dˈʔiskʔutˌʔʌðə, ʋˈa stˈʔœkəð ˈʔejəntlʔi hˈanləðə ˈʔʌm."
+    },
+    {
+      "text": "Åse spiser et æble og drikker øl.",
+      "kind": "vowels",
+      "phonemes": "ˈɒsə spˈisʔʌ ˈet ˈɛblə ˈʌ dʁˈʔekʔʌ ˈʔœl."
+    },
+    {
+      "text": "Rødgrød med fløde er svært at sige.",
+      "kind": "vowels",
+      "phonemes": "ʁˈʔœðɡʁʔœð mˈɛð flˈœðə ˈɛɐ̯ sʋˈɛɐ̯t ˈa sˈiə."
+    },
+    {
+      "text": "Hun købte smør, æg og mælk i byen.",
+      "kind": "vowels",
+      "phonemes": "hˈʔun kˈʔœbdə smˈʔœɐ̯, ˈɛɡ ˈʌ mˈɛlk ˈi bˈʔyən."
+    },
+    {
+      "text": "Den røde dør står åben ud til gården.",
+      "kind": "vowels",
+      "phonemes": "dˈɛn ʁˈœðə dˈʔœɐ̯ stˈɒ ˈɒbən ˈʔuð tˈʔel ɡˈɒɒdən."
+    },
+    {
+      "text": "Øjet, øret og hånden hører sammen.",
+      "kind": "vowels",
+      "phonemes": "ˈʌjəð, ˈœʔʌt ˈʌ hˈʔʌnən hˈœʔʌ sˈʔɑmən."
+    },
+    {
+      "text": "Børnene plukkede bær i den lyse skov.",
+      "kind": "vowels",
+      "phonemes": "bˈʔœɐ̯nənə plˈɒkəðə bˈɛɐ̯ ˈi dˈɛn lˈʔysə skˈɔw."
+    },
+    {
+      "text": "Søren kørte over broen ved søen.",
+      "kind": "vowels",
+      "phonemes": "sˈœʔʌn kˈʔœɐ̯də ˈɒwʔʌ bɐ̯ˈʔoən ʋˈʔeð sˈʔœən."
+    },
+    {
+      "text": "København ligger ved Øresund.",
+      "kind": "vowels",
+      "phonemes": "kœbənhˈɑwn lˈʔeɡʔʌ ʋˈʔeð ˈœʔʌsˌɒn."
+    },
+    {
+      "text": "Hunden løb hen til manden.",
+      "kind": "stod",
+      "phonemes": "hˈɒnən lˈʔœb hˈɛn tˈʔel mˈanən."
+    },
+    {
+      "text": "Hun sagde, at hun ville vente.",
+      "kind": "stod",
+      "phonemes": "hˈʔun sˈaə, ˈa hˈʔun ʋˈʔilə ʋˈɛndə."
+    },
+    {
+      "text": "Der er stød i ordet hund.",
+      "kind": "stod",
+      "phonemes": "dˈɛɐ̯ ˈɛɐ̯ stˈʔœð ˈi ˈʔoɐ̯ʌð hˈʔun."
+    },
+    {
+      "text": "Han fandt en sten på stranden.",
+      "kind": "stod",
+      "phonemes": "hˈan fˈant ˈʔen sdˈʔen pˈɒ stʁˈʔɑnən."
+    },
+    {
+      "text": "Barnet sov, mens huset var stille.",
+      "kind": "stod",
+      "phonemes": "bˈɑnəð sˈɔw, mˈɛns hˈʔusəð ʋˈɑ stˈʔelə."
+    },
+    {
+      "text": "Hun vil hjælpe, hvis hun kan.",
+      "kind": "stod",
+      "phonemes": "hˈʔun ʋˈʔel jˈɛlpə, ʋˈes hˈʔun kˈan."
+    },
+    {
+      "text": "Manden tog hatten og gik.",
+      "kind": "stod",
+      "phonemes": "mˈanən tˈɒw hˈatən ˈʌ ɡˈʔik."
+    },
+    {
+      "text": "Vandet i åen var koldt.",
+      "kind": "stod",
+      "phonemes": "ʋˈanəð ˈi ˈɒən ʋˈɑ kˈʔʌlt."
+    },
+    {
+      "text": "Snedkeren sagde splat.",
+      "kind": "clusters",
+      "phonemes": "snˈʔekʔʌˌʔʌn sˈaə splˈat."
+    },
+    {
+      "text": "Statsministeren talte i radioen.",
+      "kind": "clusters",
+      "phonemes": "stˈatsmʔinˌʔistʌːʌn tˈaldə ˈi ʁˈɑdjʔoən."
+    },
+    {
+      "text": "Fem flade flyttekasser stod i entreen.",
+      "kind": "clusters",
+      "phonemes": "fˈɛm flˈaðə flˈʔœtəkasˌʔʌ stˈʔoð ˈi ˈɛntʁʔʌn."
+    },
+    {
+      "text": "Skrædderen strøg skjorten.",
+      "kind": "clusters",
+      "phonemes": "sɡʁˈɛdʔʌˌʔʌn stʁˈʔœj skjˈʔoɐ̯dən."
+    },
+    {
+      "text": "Springvandet plaskede i gården.",
+      "kind": "clusters",
+      "phonemes": "spʁˈʔeŋɡanəð plˈʔɑskəðə ˈi ɡˈɒɒdən."
+    },
+    {
+      "text": "Hun strikkede en stribet trøje.",
+      "kind": "clusters",
+      "phonemes": "hˈʔun stʁˈʔekəðə ˈʔen stʁˈibəð tʁˈʔʌjə."
+    },
+    {
+      "text": "Psykologen skrev et brev.",
+      "kind": "clusters",
+      "phonemes": "sˌʔykʔolˈoən sɡʁˈʔew ˈet bɐ̯ˈɛw."
+    },
+    {
+      "text": "Instrumentet faldt ned fra hylden.",
+      "kind": "clusters",
+      "phonemes": "ˌʔenstʁumˈɛntəð fˈalt nˈʔeð fʁˈɑ hˈʔylən."
+    },
+    {
+      "text": "Marie mødte Søren på Nørrebro.",
+      "kind": "names",
+      "phonemes": "mˈɑʁʔiə mˈʔœdə sˈœʔʌn pˈɒ nˈʔœɐ̯əbɐ̯ʔo."
+    },
+    {
+      "text": "Lars og Åse bor i Odense.",
+      "kind": "names",
+      "phonemes": "lˈɑs ˈʌ ˈɒsə bˈʔoɐ̯ ˈi ˈoðənsə."
+    },
+    {
+      "text": "Jens Peter Hansen kommer fra Aalborg.",
+      "kind": "names",
+      "phonemes": "jˈɛns pˈʔetʔʌ hˈansən kˈʔʌmʔʌ fʁˈɑ ˈaalbˌɒɒw."
+    },
+    {
+      "text": "Tórshavn ligger på Færøerne.",
+      "kind": "names",
+      "phonemes": "tˈʔoɐ̯shɑˌʔun lˈʔeɡʔʌ pˈɒ fˈɛʁʔœˌʔʌnə."
+    },
+    {
+      "text": "Mette Frederiksen talte på Christiansborg.",
+      "kind": "names",
+      "phonemes": "mˈʔetə fʁˈɛðəʁʔeksən tˈaldə pˈɒ kʁˈʔistʔiˌansbɒɒw."
+    },
+    {
+      "text": "Anders Andersen ringede til Hanne Nielsen.",
+      "kind": "names",
+      "phonemes": "ˈanʔʌs ˈanʔʌsən ʁˈʔeŋəðə tˈʔel hˈanə nˈʔiəlsən."
+    },
+    {
+      "text": "Familien Jensen holder jul i Roskilde.",
+      "kind": "names",
+      "phonemes": "famˈʔiljən jˈʔensən hˈʔʌlʔʌ jˈʔul ˈi ɐ̯ˈʔʌskʔilə."
+    },
+    {
+      "text": "Ida og Emil rejser til Skagen.",
+      "kind": "names",
+      "phonemes": "ˈʔiða ˈʌ ˈɛmʔil ʁˈʔɑjsʔʌ tˈʔel skˈajən."
+    },
+    {
+      "text": "Mødet er den 25. december 2026.",
+      "kind": "dates",
+      "phonemes": "mˈœðəð ˈɛɐ̯ dˈɛn fˈɛmʔʌtˌyːwnə desˈɛmbʔʌ tˈʔo tˈʔusən sˈɛksʔʌtˌyːw."
+    },
+    {
+      "text": "Hun blev født den 3. maj 1998.",
+      "kind": "dates",
+      "phonemes": "hˈʔun blˈʔe fˈʔœt dˈɛn tʁˈɛðjə mˈʔɑj ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ ˈʔotəʔoɡhˌalfɛms."
+    },
+    {
+      "text": "Vi ses den første januar.",
+      "kind": "dates",
+      "phonemes": "ʋˈi sˈʔes dˈɛn fˈʔœɐ̯sdə jˈanʔuˌɑ."
+    },
+    {
+      "text": "Fristen er den 12. marts.",
+      "kind": "dates",
+      "phonemes": "fʁˈʔesdən ˈɛɐ̯ dˈɛn tˈʔʌldə mˈɑts."
+    },
+    {
+      "text": "Det skete den 17. juni 2024.",
+      "kind": "dates",
+      "phonemes": "dˈe skˈʔetə dˈɛn sˈʔœdənə jˈʔunʔi tˈʔo tˈʔusən fˈiːʌtˌyːw."
+    },
+    {
+      "text": "Påsken falder tidligt i år.",
+      "kind": "dates",
+      "phonemes": "pˈɒɒskən fˈalʔʌ tˈʔiðlʔit ˈi ˈɒ."
+    },
+    {
+      "text": "Koncerten er den 8. august.",
+      "kind": "dates",
+      "phonemes": "kʔʌnsˈɛɐ̯dən ˈɛɐ̯ dˈɛn ˈʔʌdənə ɑwɡˈɒst."
+    },
+    {
+      "text": "Regnskabet lukker den 31. december.",
+      "kind": "dates",
+      "phonemes": "ʁˈʔɑjnskabəð lˈɒkʔʌ dˈɛn ˈʔenɒwtʁˌɛðʔiʋdə desˈɛmbʔʌ."
+    },
+    {
+      "text": "Toget kører klokken 14.30.",
+      "kind": "times",
+      "phonemes": "tˈɒwəð kˈœʔʌ klˈʔʌkən fjˈʔoɐ̯dən tʁˈʔaðʋə."
+    },
+    {
+      "text": "Butikken åbner kl. 08:05.",
+      "kind": "times",
+      "phonemes": "bˈʔutʔekən ˈɒbnʔʌ klˈʔʌkən ˈʔotə fˈɛm."
+    },
+    {
+      "text": "Filmen starter kvart over syv.",
+      "kind": "times",
+      "phonemes": "fˈʔilmən stˈɑtʔʌ kʋˈɑt ˈɒwʔʌ sˈyw."
+    },
+    {
+      "text": "Vi mødes halv ni i aften.",
+      "kind": "times",
+      "phonemes": "ʋˈi mˈœðəs hˈal nˈʔi ˈi ˈʔɑfdən."
+    },
+    {
+      "text": "Vækkeuret ringer klokken seks.",
+      "kind": "times",
+      "phonemes": "ʋɛkˈʔeʔuɐ̯ˌʔʌð ʁˈʔeŋʔʌ klˈʔʌkən sˈʔeks."
+    },
+    {
+      "text": "Pausen varer ti minutter.",
+      "kind": "times",
+      "phonemes": "pˈɑwsən ʋˈʔɑʔʌ tˈʔi mʔinˈʔutʔʌ."
+    },
+    {
+      "text": "Forestillingen slutter lidt over ti.",
+      "kind": "times",
+      "phonemes": "fˈɒɒstˌʔelʔʌŋən slˈʔutʔʌ lˈʔet ˈɒwʔʌ tˈʔi."
+    },
+    {
+      "text": "Bussen kommer om fem minutter.",
+      "kind": "times",
+      "phonemes": "bˈʔusən kˈʔʌmʔʌ ˈʔʌm fˈɛm mʔinˈʔutʔʌ."
+    },
+    {
+      "text": "Bogen koster 149 kr.",
+      "kind": "currency",
+      "phonemes": "bˈɒwən kˈʔʌstʔʌ ˈet hˈʔunɐ̯ʌðə ˈʌ nˈʔiʔoɡfˌʔœːʌ kʁˈonʔʌ"
+    },
+    {
+      "text": "Hun betalte 12,50 kr. for kaffen.",
+      "kind": "currency",
+      "phonemes": "hˈʔun bʔetˈaldə tˈʔʌl kʁˈonʔʌ ˈʌ hˈaltʁɛðs ˈœʔʌ fˈʌ kˈʔɑfən."
+    },
+    {
+      "text": "Huslejen er 8.450 kroner om måneden.",
+      "kind": "currency",
+      "phonemes": "hˈʔuslʔɑjən ˈɛɐ̯ ˈʔotə tˈʔusən fˈiʌ hˈʔunɐ̯ʌðə ˈʌ hˈaltʁɛðs kʁˈonʔʌ ˈʔʌm mˈɒnəðən."
+    },
+    {
+      "text": "Rabatten er 20 procent.",
+      "kind": "currency",
+      "phonemes": "ʁˈɑbatən ˈɛɐ̯ tˈyːw pʁosˈɛnt."
+    },
+    {
+      "text": "Han vandt 1,2 millioner kroner.",
+      "kind": "currency",
+      "phonemes": "hˈan ʋˈant ˈʔen kˈʔʌma tˈʔo mˌʔilʔiˈʔonʔʌ kʁˈonʔʌ."
+    },
+    {
+      "text": "Billetten koster 75 kr. for voksne.",
+      "kind": "currency",
+      "phonemes": "bʔilˈɛtən kˈʔʌstʔʌ fˈɛmɒwhˌalfjʔeɐ̯ds kʁˈonʔʌ fˈʌ ʋˈʔʌksnə."
+    },
+    {
+      "text": "De indsamlede 3.200 kr. til klubben.",
+      "kind": "currency",
+      "phonemes": "dˈʔi ˈʔensʔɑmlˌʔeðləð tʁˈɛ tˈʔusən tˈʔo hˈʔunɐ̯ʌðə kʁˈonʔʌ tˈʔel klˈʔubən."
+    },
+    {
+      "text": "Prisen steg med 4,5 procent.",
+      "kind": "currency",
+      "phonemes": "pʁˈʔisən sdˈaj mˈɛð fˈiʌ kˈʔʌma fˈɛm pʁosˈɛnt."
+    },
+    {
+      "text": "Der bor 21 mennesker i huset.",
+      "kind": "numbers",
+      "phonemes": "dˈɛɐ̯ bˈʔoɐ̯ ˈʔenʔʌtˌyːw mˈɛnɛskˌʔʌ ˈi hˈʔusəð."
+    },
+    {
+      "text": "Hun har 7 katte og 2 hunde.",
+      "kind": "numbers",
+      "phonemes": "hˈʔun hˈɑ sˈyw kˈatə ˈʌ tˈʔo hˈʔunə."
+    },
+    {
+      "text": "Nummer 100 står øverst på listen.",
+      "kind": "numbers",
+      "phonemes": "nˈɒmʔʌ ˈet hˈʔunɐ̯ʌðə stˈɒ ˈœʋʔʌst pˈɒ lˈʔesdən."
+    },
+    {
+      "text": "Året 2026 begynder på en torsdag.",
+      "kind": "numbers",
+      "phonemes": "ˈɒɒð tˈʔo tˈʔusən sˈɛksʔʌtˌyːw bʔeɡˈʔœnʔʌ pˈɒ ˈʔen tˈɒɒsda."
+    },
+    {
+      "text": "Han løb 42 kilometer.",
+      "kind": "numbers",
+      "phonemes": "hˈan lˈʔœb tˈoʌfˌʔœːʌ kˌʔilʔomˈʔetʔʌ."
+    },
+    {
+      "text": "Der kom 99 breve i dag.",
+      "kind": "numbers",
+      "phonemes": "dˈɛɐ̯ kˈʔʌm nˈʔiʔoɡhˌalfɛms bɐ̯ˈɛʋə ˈi dˈaj."
+    },
+    {
+      "text": "De talte til 1000.",
+      "kind": "numbers",
+      "phonemes": "dˈʔi tˈaldə tˈʔel ˈet tˈʔusən."
+    },
+    {
+      "text": "Kun 1 af 11 svarede rigtigt.",
+      "kind": "numbers",
+      "phonemes": "kˈɔn ˈʔen ˈa ˈɛlʋə sʋˈɑʔɑðə ʁˈʔeɡtʔit."
+    },
+    {
+      "text": "Jeg downloadede appen og sendte en e-mail.",
+      "kind": "loanwords",
+      "phonemes": "jˈɑj dˈɑwnlowdəðə ˈapən ˈʌ sˈɛndə ˈʔen ˈʔimɛjl."
+    },
+    {
+      "text": "Mødet er på Teams klokken ni.",
+      "kind": "loanwords",
+      "phonemes": "mˈœðəð ˈɛɐ̯ pˈɒ tˈiːms klˈʔʌkən nˈʔi."
+    },
+    {
+      "text": "Han googler restauranten i weekenden.",
+      "kind": "loanwords",
+      "phonemes": "hˈan ɡˈuɡəlɐ̯ ʁˌɛstoʁˈʔɑŋən ˈi wˈiːɡɛndən."
+    },
+    {
+      "text": "Vi streamer en podcast om design.",
+      "kind": "loanwords",
+      "phonemes": "ʋˈi stʁˈɛamˌʔʌ ˈʔen pˈʔʌðkast ˈʔʌm dˈesʔɑˌin."
+    },
+    {
+      "text": "Caféen serverer latte og sandwich.",
+      "kind": "loanwords",
+      "phonemes": "kafˈʔeən sɛɐ̯ʋˈʔeʔʌ lˈatə ˈʌ sˈanwʔitʃ."
+    },
+    {
+      "text": "Hun tjekkede sit password to gange.",
+      "kind": "loanwords",
+      "phonemes": "hˈʔun tʃˈʔekəðə sˈit pˈaswɜːd tˈʔo ɡˈʔɑŋə."
+    },
+    {
+      "text": "Taxaen holdt ved stationen.",
+      "kind": "loanwords",
+      "phonemes": "tˈʔɑɡsaən hˈʔʌlt ʋˈʔeð staʃˈʔonən."
+    },
+    {
+      "text": "De uploadede filen til skyen.",
+      "kind": "loanwords",
+      "phonemes": "dˈʔi uplˈʔoaðəðə fˈilən tˈʔel skˈyən."
+    },
+    {
+      "text": "Weekendens brunch var hyggelig.",
+      "kind": "loanwords",
+      "phonemes": "wˈiːɡɛndəns bɐ̯ˈʌnʃ ʋˈɑ hˈʔyɡəlʔi."
+    },
+    {
+      "text": "Softwaren crashede midt i mødet.",
+      "kind": "loanwords",
+      "phonemes": "sˈʔʌftwaaɐ̯n kʁˈʔɑshəðə mˈʔet ˈi mˈœðəð."
+    },
+    {
+      "text": "rødgrød med fløde",
+      "kind": "heldout",
+      "phonemes": "ʁˈʔœðɡʁʔœð mˈɛð flˈœðə"
+    },
+    {
+      "text": "jeg vil hjælpe",
+      "kind": "heldout",
+      "phonemes": "jˈɑj ʋˈʔel jˈɛlpə"
+    },
+    {
+      "text": "der er stød i ordet hund",
+      "kind": "heldout",
+      "phonemes": "dˈɛɐ̯ ˈɛɐ̯ stˈʔœð ˈi ˈʔoɐ̯ʌð hˈʔun"
+    },
+    {
+      "text": "hun spiste et æble",
+      "kind": "heldout",
+      "phonemes": "hˈʔun spˈʔisdə ˈet ˈɛblə"
+    },
+    {
+      "text": "et rødt hus",
+      "kind": "heldout",
+      "phonemes": "ˈet ʁˈʔœt hˈʔus"
+    },
+    {
+      "text": "bløde boller",
+      "kind": "heldout",
+      "phonemes": "blˈœðə bˈʔʌlʔʌ"
+    },
+    {
+      "text": "snedkeren sagde splat",
+      "kind": "heldout",
+      "phonemes": "snˈʔekʔʌˌʔʌn sˈaə splˈat"
+    },
+    {
+      "text": "statsministeren talte",
+      "kind": "heldout",
+      "phonemes": "stˈatsmʔinˌʔistʌːʌn tˈaldə"
+    },
+    {
+      "text": "fem flade flyttekasser",
+      "kind": "heldout",
+      "phonemes": "fˈɛm flˈaðə flˈʔœtəkasˌʔʌ"
+    },
+    {
+      "text": "hun hedder Åse",
+      "kind": "heldout",
+      "phonemes": "hˈʔun hˈʔeðʔʌ ˈɒsə"
+    },
+    {
+      "text": "rødgrød med fløde.",
+      "kind": "heldout",
+      "phonemes": "ʁˈʔœðɡʁʔœð mˈɛð flˈœðə."
+    },
+    {
+      "text": "jeg vil hjælpe.",
+      "kind": "heldout",
+      "phonemes": "jˈɑj ʋˈʔel jˈɛlpə."
+    },
+    {
+      "text": "der er stød i ordet hund.",
+      "kind": "heldout",
+      "phonemes": "dˈɛɐ̯ ˈɛɐ̯ stˈʔœð ˈi ˈʔoɐ̯ʌð hˈʔun."
+    },
+    {
+      "text": "hun spiste et æble.",
+      "kind": "heldout",
+      "phonemes": "hˈʔun spˈʔisdə ˈet ˈɛblə."
+    },
+    {
+      "text": "et rødt hus.",
+      "kind": "heldout",
+      "phonemes": "ˈet ʁˈʔœt hˈʔus."
+    },
+    {
+      "text": "bløde boller.",
+      "kind": "heldout",
+      "phonemes": "blˈœðə bˈʔʌlʔʌ."
+    },
+    {
+      "text": "snedkeren sagde splat.",
+      "kind": "heldout",
+      "phonemes": "snˈʔekʔʌˌʔʌn sˈaə splˈat."
+    },
+    {
+      "text": "statsministeren talte.",
+      "kind": "heldout",
+      "phonemes": "stˈatsmʔinˌʔistʌːʌn tˈaldə."
+    },
+    {
+      "text": "fem flade flyttekasser.",
+      "kind": "heldout",
+      "phonemes": "fˈɛm flˈaðə flˈʔœtəkasˌʔʌ."
+    },
+    {
+      "text": "hun hedder Åse.",
+      "kind": "heldout",
+      "phonemes": "hˈʔun hˈʔeðʔʌ ˈɒsə."
+    },
+    {
+      "text": "Mette.",
+      "kind": "heldout",
+      "phonemes": "mˈʔetə."
+    },
+    {
+      "text": "Lars.",
+      "kind": "heldout",
+      "phonemes": "lˈɑs."
+    },
+    {
+      "text": "Søren.",
+      "kind": "heldout",
+      "phonemes": "sˈœʔʌn."
+    },
+    {
+      "text": "Åse.",
+      "kind": "heldout",
+      "phonemes": "ˈɒsə."
+    },
+    {
+      "text": "Øjvind.",
+      "kind": "heldout",
+      "phonemes": "ˈʔœjʋʔen."
+    },
+    {
+      "text": "Kierkegaard.",
+      "kind": "heldout",
+      "phonemes": "kˈʔiɛɐ̯kˌʔeɡaˌɑd."
+    },
+    {
+      "text": "H.C. Andersen.",
+      "kind": "heldout",
+      "phonemes": "hˈɒɒ.sˈe. ˈanʔʌsən."
+    },
+    {
+      "text": "Niels Bohr.",
+      "kind": "heldout",
+      "phonemes": "nˈʔiəls bˈʔoɐ̯."
+    },
+    {
+      "text": "Margrethe.",
+      "kind": "heldout",
+      "phonemes": "mˈɑɡʁʔathə."
+    },
+    {
+      "text": "Frederik.",
+      "kind": "heldout",
+      "phonemes": "fʁˈɛðəʁʔek."
+    },
+    {
+      "text": "Aarhus.",
+      "kind": "heldout",
+      "phonemes": "ˈaɑhˌʔus."
+    },
+    {
+      "text": "København.",
+      "kind": "heldout",
+      "phonemes": "kœbənhˈɑwn."
+    },
+    {
+      "text": "Odense.",
+      "kind": "heldout",
+      "phonemes": "ˈoðənsə."
+    },
+    {
+      "text": "Aalborg.",
+      "kind": "heldout",
+      "phonemes": "ˈaalbˌɒɒw."
+    },
+    {
+      "text": "Esbjerg.",
+      "kind": "heldout",
+      "phonemes": "ˈʔesbjɛɐ̯w."
+    },
+    {
+      "text": "Rønne.",
+      "kind": "heldout",
+      "phonemes": "ʁˈʔœnə."
+    },
+    {
+      "text": "Tórshavn.",
+      "kind": "heldout",
+      "phonemes": "tˈʔoɐ̯shɑˌʔun."
+    },
+    {
+      "text": "Nuuk.",
+      "kind": "heldout",
+      "phonemes": "nˈʔuʔuk."
+    },
+    {
+      "text": "Malmö.",
+      "kind": "heldout",
+      "phonemes": "mˈalmʔœ."
+    },
+    {
+      "text": "Berlin.",
+      "kind": "heldout",
+      "phonemes": "bʔeɐ̯lˈʔin."
+    },
+    {
+      "text": "Mette 1.",
+      "kind": "heldout",
+      "phonemes": "mˈʔetə ˈʔen."
+    },
+    {
+      "text": "Lars 2.",
+      "kind": "heldout",
+      "phonemes": "lˈɑs tˈʔo."
+    },
+    {
+      "text": "Søren 3.",
+      "kind": "heldout",
+      "phonemes": "sˈœʔʌn tʁˈɛ."
+    },
+    {
+      "text": "Åse 4.",
+      "kind": "heldout",
+      "phonemes": "ˈɒsə fˈiʌ."
+    },
+    {
+      "text": "Øjvind 5.",
+      "kind": "heldout",
+      "phonemes": "ˈʔœjʋʔen fˈɛm."
+    },
+    {
+      "text": "Kierkegaard 6.",
+      "kind": "heldout",
+      "phonemes": "kˈʔiɛɐ̯kˌʔeɡaˌɑd sˈʔeks."
+    },
+    {
+      "text": "H.C. Andersen 7.",
+      "kind": "heldout",
+      "phonemes": "hˈɒɒ.sˈe. ˈanʔʌsən sˈyw."
+    },
+    {
+      "text": "Niels Bohr 8.",
+      "kind": "heldout",
+      "phonemes": "nˈʔiəls bˈʔoɐ̯ ˈʔotə."
+    },
+    {
+      "text": "Margrethe 9.",
+      "kind": "heldout",
+      "phonemes": "mˈɑɡʁʔathə nˈʔi."
+    },
+    {
+      "text": "Frederik 10.",
+      "kind": "heldout",
+      "phonemes": "fʁˈɛðəʁʔek tˈʔi."
+    },
+    {
+      "text": "Aarhus 11.",
+      "kind": "heldout",
+      "phonemes": "ˈaɑhˌʔus ˈɛlʋə."
+    },
+    {
+      "text": "København 12.",
+      "kind": "heldout",
+      "phonemes": "kœbənhˈɑwn tˈʔʌl."
+    },
+    {
+      "text": "Odense 13.",
+      "kind": "heldout",
+      "phonemes": "ˈoðənsə tʁˈʔatən."
+    },
+    {
+      "text": "Aalborg 14.",
+      "kind": "heldout",
+      "phonemes": "ˈaalbˌɒɒw fjˈʔoɐ̯dən."
+    },
+    {
+      "text": "Esbjerg 15.",
+      "kind": "heldout",
+      "phonemes": "ˈʔesbjɛɐ̯w fˈɛmdən."
+    },
+    {
+      "text": "Rønne 16.",
+      "kind": "heldout",
+      "phonemes": "ʁˈʔœnə sˈaɪsdən."
+    },
+    {
+      "text": "Tórshavn 17.",
+      "kind": "heldout",
+      "phonemes": "tˈʔoɐ̯shɑˌʔun sˈʔœdən."
+    },
+    {
+      "text": "Nuuk 18.",
+      "kind": "heldout",
+      "phonemes": "nˈʔuʔuk ˈadən."
+    },
+    {
+      "text": "Malmö 19.",
+      "kind": "heldout",
+      "phonemes": "mˈalmʔœ nˈʔedən."
+    },
+    {
+      "text": "Berlin 20.",
+      "kind": "heldout",
+      "phonemes": "bʔeɐ̯lˈʔin tˈyːw."
+    },
+    {
+      "text": "Tallet er 0.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ nˈɒl."
+    },
+    {
+      "text": "Tallet er 1.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ ˈʔen."
+    },
+    {
+      "text": "Tallet er 2.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ tˈʔo."
+    },
+    {
+      "text": "Tallet er 7.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ sˈyw."
+    },
+    {
+      "text": "Tallet er 11.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ ˈɛlʋə."
+    },
+    {
+      "text": "Tallet er 21.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ ˈʔenʔʌtˌyːw."
+    },
+    {
+      "text": "Tallet er 42.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ tˈoʌfˌʔœːʌ."
+    },
+    {
+      "text": "Tallet er 70.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ hˈalfjʔeɐ̯ds."
+    },
+    {
+      "text": "Tallet er 99.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ nˈʔiʔoɡhˌalfɛms."
+    },
+    {
+      "text": "Tallet er 100.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ ˈet hˈʔunɐ̯ʌðə."
+    },
+    {
+      "text": "Tallet er 101.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ ˈet hˈʔunɐ̯ʌðə ˈʌ ˈʔen."
+    },
+    {
+      "text": "Tallet er 1000.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ ˈet tˈʔusən."
+    },
+    {
+      "text": "Tallet er 2026.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ tˈʔo tˈʔusən sˈɛksʔʌtˌyːw."
+    },
+    {
+      "text": "Tallet er 25.12.2026.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ fˈɛmʔʌtˌyːwnə desˈɛmbʔʌ tˈʔo tˈʔusən sˈɛksʔʌtˌyːw."
+    },
+    {
+      "text": "Tallet er 1. januar 2026.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ fˈʔœɐ̯sdə jˈanʔuˌɑ tˈʔo tˈʔusən sˈɛksʔʌtˌyːw."
+    },
+    {
+      "text": "Tallet er kl. 14.30.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ klˈʔʌkən fjˈʔoɐ̯dən tʁˈʔaðʋə."
+    },
+    {
+      "text": "Tallet er 08:05.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ klˈʔʌkən ˈʔotə fˈɛm."
+    },
+    {
+      "text": "Tallet er 12,50 kr..",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ tˈʔʌl kʁˈonʔʌ ˈʌ hˈaltʁɛðs ˈœʔʌ."
+    },
+    {
+      "text": "Tallet er 1 kr..",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ ˈʔen kʁˈonə."
+    },
+    {
+      "text": "Tallet er 3,5 %.",
+      "kind": "heldout",
+      "phonemes": "tˈaləð ˈɛɐ̯ tʁˈɛ kˈʔʌma fˈɛm pʁosˈɛnt ."
+    },
+    {
+      "text": "Maria Anne Mikkelsen, jordemoder.",
+      "kind": "heldout",
+      "phonemes": "mɑʁˈʔia ˈanə mˈʔekəlsən, jˈʔoʁɛmˌʔoɐ̯."
+    },
+    {
+      "text": "Og Slejpnersgade blev til det skrå stykke gade der forbinder Heimdalsgade med Mimersgade.",
+      "kind": "heldout",
+      "phonemes": "ˈʌ slˈʔɑjpnʔʌsɡˌaðə blˈʔe tˈʔel dˈe sɡʁˈɒ stˈʔœkə ɡˈaðə dˈɛɐ̯ fʔʌbˈʔenʔʌ hˈaɪmdalsɡˌaðə mˈɛð mˈimʔʌsɡˌaðə."
+    },
+    {
+      "text": "Aalborg Havn Teknisk",
+      "kind": "heldout",
+      "phonemes": "ˈaalbˌɒɒw hˈɑʔun tˈʔeknʔisk"
+    },
+    {
+      "text": "Lystfisketegnet giver dig ret til at fiske med lette håndredskaber, fx fiskestang, mens fritidsfisketegnet også giver dig tilladelse til at fiske med faststående redskaber som fx garn og ruser.",
+      "kind": "heldout",
+      "phonemes": "lˈœstfʔeskətˌʔɑjnəð ɡˈʔiɐ̯ dˈʔɑj ʁˈat tˈʔel ˈa fˈʔeskə mˈɛð lˈɛtə hˈʔʌnʁɛðskˌabʔʌ, fˈʌ ɛksˈɛmpəl fˈʔeskəstʔɑŋ, mˈɛns fʁˈʔitʔiðsfˌʔeskətʔɑjnəð ˈʔʌsə ɡˈʔiɐ̯ dˈʔɑj tˈʔelaðəlsə tˈʔel ˈa fˈʔeskə mˈɛð fˈaststɒənə ʁˈɛðskabˌʔʌ sˈʔʌm fˈʌ ɛksˈɛmpəl ɡˈɑn ˈʌ ʁˈusʔʌ."
+    },
+    {
+      "text": "Men lige i det her tilfælde har han krydset en grænse.",
+      "kind": "heldout",
+      "phonemes": "mˈɛn lˈiə ˈi dˈe hˈʔeɐ̯ tˈʔelfɛlə hˈɑ hˈan kʁˈʔysəð ˈʔen ɡʁˈʔansə."
+    },
+    {
+      "text": "Sønder Felding Station",
+      "kind": "heldout",
+      "phonemes": "sˈʔœnʔʌ fˈɛldʔeŋ staʃˈʔon"
+    },
+    {
+      "text": "Det er vigtigt, at du tjekker om oplysningerne om din indkomst er rigtige.",
+      "kind": "heldout",
+      "phonemes": "dˈe ˈɛɐ̯ ʋˈʔeɡtʔit, ˈa dˈu tʃˈʔekʔʌ ˈʔʌm ˈʔʌplʔysnˌʔeŋʔʌnə ˈʔʌm dˈin ˈʔenkʔʌmst ˈɛɐ̯ ʁˈʔeɡtˌʔiə."
+    },
+    {
+      "text": "Hjallerup",
+      "kind": "heldout",
+      "phonemes": "jˈalʔeʁˌɒp"
+    },
+    {
+      "text": "Orloven kan forlænges eller udskydes frem til barnet fylder 9 år, hvis betingelserne for det er opfyldt.",
+      "kind": "heldout",
+      "phonemes": "ˈɒɒlɒʋən kˈan fʔʌlˈɛŋəs ˈɛlʔʌ ˈʔuðskˌyðəs fʁˈʔam tˈʔel bˈɑnəð fˈʔylʔʌ nˈʔi ˈɒ, ʋˈes bʔetˈʔeŋəlsʔʌnə fˈʌ dˈe ˈɛɐ̯ ˈʔʌpfʔylt."
+    },
+    {
+      "text": "Han er også blevet anklaget for at retfærdiggøre antisemitisme, for at ville begrænse antallet af folk i visse religiøse og etniske grupper, for at påstå at dovenskab hos sorte er genetisk bestemt og for at mene det er i orden at dræbe handicappede nyfødte.",
+      "kind": "heldout",
+      "phonemes": "hˈan ˈɛɐ̯ ˈʔʌsə blˈeəð ˈanklajət fˈʌ ˈa ʁʔatfˈɛɐ̯diɡˌœʔʌ ˈantʔisəmˌʔitʔismə, fˈʌ ˈa ʋˈʔilə bʔeɡʁˈʔansə ˈantaləð ˈa fˈʔʌlk ˈi ʋˈʔesə ʁˌɛlʔiɡjˈʔœsə ˈʌ ˈʔetnʔiskə ɡʁˈʔupʔʌ, fˈʌ ˈa pˈʔʌstˌɒ ˈa dˈɒwənskab hˈʔos sˈoɐ̯də ˈɛɐ̯ ɡenˈʔetʔisɡ bʔestˈɛmt ˈʌ fˈʌ ˈa mˈenə dˈe ˈɛɐ̯ ˈi ˈɒdən ˈa dʁˈɛbə hˈandʔikˌʔɑpəðə nˈʔyfʔœdə."
+    },
+    {
+      "text": "Luft det for jeres forældre.",
+      "kind": "heldout",
+      "phonemes": "lˈɒft dˈe fˈʌ jˈɛʌs fʔʌˈɛldʁʔʌ."
+    },
+    {
+      "text": "11. januar 2002",
+      "kind": "heldout",
+      "phonemes": "ˈɛləʋdə jˈanʔuˌɑ tˈʔo tˈʔusən tˈʔo"
+    },
+    {
+      "text": "Havrebjerg",
+      "kind": "heldout",
+      "phonemes": "hˈɑʔuɐ̯ˌʌbjɛɐ̯w"
+    },
+    {
+      "text": "Dette gælder uanset, om du derved bliver statsløs.",
+      "kind": "heldout",
+      "phonemes": "dˈʔetə ɡˈɛlʔʌ uˈansʔet, ˈʔʌm dˈu dˈɛɐ̯ʋʔeð blˈʔiɐ̯ stˈatslʔœs."
+    },
+    {
+      "text": "Nej, pterygium er ikke arveligt.",
+      "kind": "heldout",
+      "phonemes": "nˈʔɑj, ptˈʔeʁʔœɡjˌɒm ˈɛɐ̯ ˈʔekə ˈɑʋəlʔit."
+    },
+    {
+      "text": "Dog vil unge i alderen 18 til 21 år der er født efter den 31. december 2003, vil have adgang til gratis tandpleje i børne- og ungdomstandplejen indtil de fylder 22 år.",
+      "kind": "heldout",
+      "phonemes": "dˈʔʌw ʋˈʔel ˈɒŋə ˈi ˈalʌːʌn ˈadən tˈʔel ˈʔenʔʌtˌyːw ˈɒ dˈɛɐ̯ ˈɛɐ̯ fˈʔœt ˈɛftʔʌ dˈɛn ˈʔenɒwtʁˌɛðʔiʋdə desˈɛmbʔʌ tˈʔo tˈʔusən tʁˈɛ, ʋˈʔel hˈaʋə ˈaðɡʔɑŋ tˈʔel ɡʁˈʔɑtʔis tˈanplʔɑjə ˈi bˈʔœɐ̯nə ˈʌ ˈɒŋdʔʌmstˌanplʔɑjən ˈʔentʔel dˈʔi fˈʔylʔʌ tˈoʌtˌyːw ˈɒ."
+    },
+    {
+      "text": "Havrebjerg Station",
+      "kind": "heldout",
+      "phonemes": "hˈɑʔuɐ̯ˌʌbjɛɐ̯w staʃˈʔon"
+    },
+    {
+      "text": "Hvis du er uenig i en afgørelse om dine barselsdagpenge, har du mulighed for at klage over den.",
+      "kind": "heldout",
+      "phonemes": "ʋˈes dˈu ˈɛɐ̯ uˈenʔi ˈi ˈʔen ˈʔɑwɡœˌʔʌlsə ˈʔʌm dˈinə bˈɑsəlsdapˌɛŋə, hˈɑ dˈu mˈulʔihˌʔeð fˈʌ ˈa klˈajə ˈɒwʔʌ dˈɛn."
+    },
+    {
+      "text": "Minimer indtag af sukker og hvidt brød.",
+      "kind": "heldout",
+      "phonemes": "mˌʔinimˈʔeɐ̯ ˈʔentaj ˈa sˈɒkʔʌ ˈʌ ʋˈʔit bɐ̯ˈʔœð."
+    },
+    {
+      "text": "Vedsted-Hvidding Station",
+      "kind": "heldout",
+      "phonemes": "ʋˈʔestɛðʋˈʔiðʔeŋ staʃˈʔon"
+    },
+    {
+      "text": "Sinkbæk",
+      "kind": "heldout",
+      "phonemes": "sˈʔenkbɛk"
+    },
+    {
+      "text": "Holte Banegården",
+      "kind": "heldout",
+      "phonemes": "hˈʔʌldə bˈanəɡɒɒˌʔʌn"
+    },
+    {
+      "text": "Storhjernen er 15 cm lang og 11 cm bred og udgør omkring 90 % af hjernevævet.",
+      "kind": "heldout",
+      "phonemes": "stˈʔoɐ̯jɛɐ̯nən ˈɛɐ̯ fˈɛmdən sˌeˈɛm lˈʔɑŋ ˈʌ ˈɛlʋə sˌeˈɛm bɐ̯ˈɛð ˈʌ ˈʔuðɡʔœɐ̯ ˈʔʌmkʁˈʔeŋ hˈalfɛms pʁosˈɛnt ˈa jˈɛɐ̯nəʋɛʋəð."
+    },
+    {
+      "text": "Branderslev",
+      "kind": "heldout",
+      "phonemes": "bɐ̯ˈʔɑnʔʌslˌʔew"
+    },
+    {
+      "text": "Hovmarken",
+      "kind": "heldout",
+      "phonemes": "hˈɔwmɑkən"
+    },
+    {
+      "text": "Hvor mange har åndedrætsbesvær?",
+      "kind": "heldout",
+      "phonemes": "ʋˈɒ mˈʔɑŋə hˈɑ ˌʔʌnəðʁʔatsbʔesʋˈɛɐ̯ʔ"
+    },
+    {
+      "text": "Både fysiske og juridiske personer, fx et selskab eller en forening, kan som udgangspunkt søge om fri proces.",
+      "kind": "heldout",
+      "phonemes": "bˈɒðə fˈysʔiskə ˈʌ jˈʔuʁʔiðˌiskə pɛɐ̯sˈʔonʔʌ, fˈʌ ɛksˈɛmpəl ˈet sˈɛlskab ˈɛlʔʌ ˈʔen fʌˈeːnʔeŋ, kˈan sˈʔʌm ˈʔuðɡˌʔɑŋspɒŋt sˈœjə ˈʔʌm fʁˈʔi pʁˈosəs."
+    },
+    {
+      "text": "Oplysninger der vises i sundhedskort-appen stammer fra flere forskellige datakilder.",
+      "kind": "heldout",
+      "phonemes": "ˈʔʌplʔysnˌʔeŋʔʌ dˈɛɐ̯ ʋˈisəs ˈi sˈɒnhʔeðskˌɒɒtˈapən stˈʔɑmʔʌ fʁˈɑ flˈʔeʔʌ fɒɒskˈɛllʔiə dˈaatʔɑkˌʔilʔʌ."
+    },
+    {
+      "text": "Er hyppig ved dårligt kredsløb, ødem og sår.",
+      "kind": "heldout",
+      "phonemes": "ˈɛɐ̯ hˈʔypʔik ʋˈʔeð dˈɒɒlʔit kʁˈɛslʔœb, œdˈʔem ˈʌ sˈɒ."
+    },
+    {
+      "text": "Det bliver ikke muligt at låse ting op med brug af XP, f.eks. perks, våben osv. Der skal man bruge de såkaldte cod-point, som man enten kan få via normalt spil i Team Deathmatch, FFA (Free for All) eller i Wager Match, hvor man satser 10, 1000 eller 10000 cod-point pr. spil.",
+      "kind": "heldout",
+      "phonemes": "dˈe blˈʔiɐ̯ ˈʔekə mˈulʔit ˈa lˈɒsə tˈʔeŋ ˈʔʌp mˈɛð bɐ̯ˈu ˈa ˌɛkspˈe, fˈʌ ɛksˈɛmpəl pˈɛɐ̯ks, ʋˈɔbən ˈʌ sˈɒ ʋˈiðʔʌʔʌ dˈɛɐ̯ skˈal mˈan bɐ̯ˈuə dˈʔi sˈʌkaldə kˈʔʌðpwˈɛŋ, sˈʔʌm mˈan ˈɛndən kˈan fˈɒ ʋˈʔia nɒmˈalt spˈʔel ˈi tˈiːm dˈʔeathmˌatʃ, fˈa (fʁˈiː fˈʌ ˈal) ˈɛlʔʌ ˈi wˈajʌ mˈatʃ, ʋˈɒ mˈan sˈatsʔʌ tˈʔi, ˈet tˈʔusən ˈɛlʔʌ tˈʔi tˈʔusən kˈʔʌðpwˈɛŋ pˌeˈɛɐ̯. spˈʔel."
+    },
+    {
+      "text": "Der bliver ikke trukket skat af beløbet, hvis du får tilkendt et skattefrit engangsbeløb.",
+      "kind": "heldout",
+      "phonemes": "dˈɛɐ̯ blˈʔiɐ̯ ˈʔekə tʁˈɒkəð skˈat ˈa bʔelˈœbəð, ʋˈes dˈu fˈɒ tˈʔelkɛnt ˈet skˈatəfʁʔit ɛnɡˈʔɑŋsbʔelˌʔœb."
+    },
+    {
+      "text": "Du skal blot undgå at komme i kontakt med den forurenede jord.",
+      "kind": "heldout",
+      "phonemes": "dˈu skˈal blˈʔʌt ˈɒnɡɒ ˈa kˈʔʌmə ˈi kʔʌntˈʔɑkt mˈɛð dˈɛn fʔʌuʁˈɛnəðə jˈʔoɐ̯."
+    },
+    {
+      "text": "Hvis din hjertepumpe er svært nedsat, eller hvis du har meget udbredte forkalkninger, kan dette øge risikoen.",
+      "kind": "heldout",
+      "phonemes": "ʋˈes dˈin jˈɛɐ̯təpɒmpə ˈɛɐ̯ sʋˈɛɐ̯t nˈʔeðsat, ˈɛlʔʌ ʋˈes dˈu hˈɑ mˈɑɑəð ˈʔuðbɐ̯ˌɛdə fʔʌkˈalknʔeŋˌʔʌ, kˈan dˈʔetə ˈœjə ʁˈʔisʔikˌʔoən."
+    },
+    {
+      "text": "Når du giver digital fuldmagt til en anden, kan personen handle på dine vegne i forhold til ATP Livslang Pension (herunder Obligatorisk Pensionsordning og Supplerende Arbejdsmarkedspension).",
+      "kind": "heldout",
+      "phonemes": "nˈʌ dˈu ɡˈʔiɐ̯ dˌʔiɡʔitˈal fˈʔulmɑɡt tˈʔel ˈʔen ˈanən, kˈan pɛɐ̯sˈʔonən hˈanlə pˈɒ dˈinə ʋˈʔɑjnə ˈi fˈɒhʔʌl tˈʔel ˈatp lˈʔiwslʔɑŋ pɑŋʃˈʔon (hˈʔeʁɒnˌʔʌ ˌʔobliɡˌadˈoʁʔisɡ pɑŋʃˈʔonsˈɒɒdnʔeŋ ˈʌ sʔuplˈʔeɐ̯ənə ˈɑbʔɑjdsmˌɑkəðspɑŋʃˌʔon)."
+    },
+    {
+      "text": "Ved blødningstendens - afhængig af defekt, følger sædvanlige principper.",
+      "kind": "heldout",
+      "phonemes": "ʋˈʔeð blˈʔœðnʔeŋstˌɛndəns ˈeˈe ʔɑwhˈɛŋi ˈa dʔefˈɛɡt, fˈʔœljʔʌ sɛðʋˈanliə pʁʔensˈʔipʔʌ."
+    },
+    {
+      "text": "Hende damen der nævner at det er udansk er en kæmpe klaphat.",
+      "kind": "heldout",
+      "phonemes": "hˈʔenə dˈamən dˈɛɐ̯ nˈɛwnʔʌ ˈa dˈe ˈɛɐ̯ ˈʔuðansk ˈɛɐ̯ ˈʔen kˈɛmpə klˈʔɑphat."
+    },
+    {
+      "text": "Forandringerne opstår oftest kun i det ene ankelled.",
+      "kind": "heldout",
+      "phonemes": "fʔʌˈɑndʁʔeŋˌʔʌnə ˈʔʌpstɒ ˈʔʌftəst kˈɔn ˈi dˈe ˈenə ˈʔɑnkələð."
+    },
+    {
+      "text": "Harboøre Station",
+      "kind": "heldout",
+      "phonemes": "hˈɑbʔoˌœʔʌ staʃˈʔon"
+    },
+    {
+      "text": "Du vil få tilsendt et indbetalingskort med Digital Post inden for 8 uger.",
+      "kind": "heldout",
+      "phonemes": "dˈu ʋˈʔel fˈɒ tˈʔelsʔent ˈet ˈʔenbʔetˌalʔeŋskˌɒɒt mˈɛð dˌʔiɡʔitˈal pˈʔʌsd ˈʔenən fˈʌ ˈʔotə ˈuʌ."
+    },
+    {
+      "text": "Røgelhede Station",
+      "kind": "heldout",
+      "phonemes": "ʁˈʔœjəlhəðə staʃˈʔon"
+    },
+    {
+      "text": "Edward ofrede da sin højre arm for at forsegle Alphonse's sjæl i en rustning.",
+      "kind": "heldout",
+      "phonemes": "ˈʔeðwɑd ˈʔʌfɐ̯ʔʌðə dˈa sˈin hˈʔʌjʁʔʌ ˈɑm fˈʌ ˈa fʔʌsˈɑjlə ˈalphʔonsə ˈes sjˈɛl ˈi ˈʔen ʁˈɒstnʔeŋ."
+    },
+    {
+      "text": "Hvis du har en fuldt dækkende fremtidsfuldmagt, som er sat i.",
+      "kind": "heldout",
+      "phonemes": "ʋˈes dˈu hˈɑ ˈʔen fˈʔult dˈɛkənə fʁˈʔamtʔiðsfˌʔulmɑɡt, sˈʔʌm ˈɛɐ̯ sˈat ˈi."
+    },
+    {
+      "text": "Lakhous’ først udgivne bog (1999) er “Le cimici e il pirata”, oversat til engelsk “The bug and the Pirate”.",
+      "kind": "heldout",
+      "phonemes": "lˈʔɑkhʔus fˈʔœɐ̯st ˈʔuðɡˌʔiwnə bˈɒw (ˈet tˈʔusən nˈʔi hˈʔunɐ̯ʌðə ˈʌ nˈʔiʔoɡhˌalfɛms) ˈɛɐ̯ “lˈʔe sˈʔimʔisˌʔi ˈʔe ˈʔil pʔiʁˈʔɑta”, ˈɒwʔʌsˌat tˈʔel ˈɛŋəlsk “ðˈə bˈʔuɡ ˈan ðˈə pʔiʁˈʔɑtə”."
+    },
+    {
+      "text": "Det ser ellers meget fedt ud, og så lige hvor jeg bor!",
+      "kind": "heldout",
+      "phonemes": "dˈe sˈʔeɐ̯ ˈɛlʔʌs mˈɑɑəð fˈʔet ˈʔuð, ˈʌ sˈɒ lˈiə ʋˈɒ jˈɑj bˈʔoɐ̯!"
+    },
+    {
+      "text": "Kaperkaptajnen John Norcross, der blev fanget af Tordenskjold, flygtede så mange gange fra sin celle, at han til sidst sad i et tremmebur i hjørnet af cellen.",
+      "kind": "heldout",
+      "phonemes": "kapˈʔeɐ̯kʔɑptˌʔɑjnən dʒˈʌn nˈɒkɐ̯ʔʌs, dˈɛɐ̯ blˈʔe fˈʔɑŋəð ˈa tˈʔoɐ̯dənskjʔʌl, flˈʔœɡtəðə sˈɒ mˈʔɑŋə ɡˈʔɑŋə fʁˈɑ sˈin sˈɛlə, ˈa hˈan tˈʔel sˈʔist sˈað ˈi ˈet tʁˈʔaməbʔuɐ̯ ˈi jˈʔœɐ̯nəð ˈa sˈɛlən."
+    },
+    {
+      "text": "Du kan få overblik over SU, lån og tillægsydelser i Uddannelses- og Forskningsstyrelsens selvbetjening minSU.",
+      "kind": "heldout",
+      "phonemes": "dˈu kˈan fˈɒ ˈɒwʔʌblˌʔek ˈɒwʔʌ sˈʔu, lˈɒn ˈʌ tˈʔelɛɡsˌyðəlsʔʌ ˈi ˈʔuðdˌanəlsəs ˈʌ fˈɒɒsknʔeŋstˌyʔʌlsəns sˈɛlbʔetjˌʔenʔeŋ mˈʔensʔu."
+    },
+    {
+      "text": "Horbelev",
+      "kind": "heldout",
+      "phonemes": "hˈɒbʔelˌʔew"
+    },
+    {
+      "text": "Nogle ting har mere mana end andre, f.eks. en sjælden sten eller et særligt højt bjerg eller en særlig betydningsfuld person som høvdingen.",
+      "kind": "heldout",
+      "phonemes": "nˈoən tˈʔeŋ hˈɑ mˈeɐ̯ mˈana ˈɛn ˈʔɑndʁʔʌ, fˈʌ ɛksˈɛmpəl ˈʔen sjˈɛlən sdˈʔen ˈɛlʔʌ ˈet sˈɛɐ̯lʔit hˈʔʌjt bjˈɛɐ̯w ˈɛlʔʌ ˈʔen sˈɛɐ̯lʔi bʔetˈʔyðnʔeŋsfˌʔul pɛɐ̯sˈʔon sˈʔʌm hˈʔœʋdʔeŋən."
+    },
+    {
+      "text": "Normalt er der ikke væsentlige restriktioner efter behandlingen.",
+      "kind": "heldout",
+      "phonemes": "nɒmˈalt ˈɛɐ̯ dˈɛɐ̯ ˈʔekə ʋˈɛsəntlˌiə ʁˌʔastʁʔikʃˈʔonʔʌ ˈɛftʔʌ bʔehˈanlʔeŋən."
+    },
+    {
+      "text": "Der kan være synligt pus under huden og neglen, og det kan sive ud.",
+      "kind": "heldout",
+      "phonemes": "dˈɛɐ̯ kˈan ʋˈɛʔʌ sˈʔynlʔit pˈʔus ˈɒnʔʌ hˈʔuðən ˈʌ nˈʔɑjlən, ˈʌ dˈe kˈan sˈiʋə ˈʔuð."
+    },
+    {
+      "text": "Hvis dit spørgsmål ikke var retorisk.",
+      "kind": "heldout",
+      "phonemes": "ʋˈes dˈit spˈœɐ̯smɒl ˈʔekə ʋˈɑ ʁɛtˈoʁʔisɡ."
+    },
+    {
+      "text": "Kommunen kan eksempelvis vælge at tilrettelægge det forebyggende hjemmebesøg som et kollektivt arrangement.",
+      "kind": "heldout",
+      "phonemes": "komˈuːnən kˈan ɛksˈɛmpɛlʋˌʔis ʋˈɛljə ˈa telʁˈʔatʔelˌɛɡə dˈe fˈɒɒbˌʔyɡənə jˈɛməbʔesˌʔœj sˈʔʌm ˈet kˈʔʌlɛktˌʔiwt ˌɑʁʔɑŋʃəmˈʔɑŋ."
+    },
+    {
+      "text": "Falder klagen ud til din fordel, vil ankenævnet pålægge entreprenøren at udbedre fejlene, og hvis det ikke sker, træder brancheorganisationens garantiordning i kraft, hvis entreprenøren er medlem af en organisation.",
+      "kind": "heldout",
+      "phonemes": "fˈalʔʌ klˈaj-ən ˈʔuð tˈʔel dˈin fˈɒɒdʔel, ʋˈʔel ˈʔɑnkənɛwnəð pˈʔʌlɛɡə ˌaŋtɐ̯ʔʌpʁɛnˈʔœʔʌn ˈa ˈʔuðbˌɛðʁʔʌ fˈʔɑjlənə, ˈʌ ʋˈes dˈe ˈʔekə skˈʔeɐ̯, tʁˈɛðʔʌ bɐ̯ˈɑŋʃʔeˌɒɡanˌʔisaʃˌonəns ɡɑʁˈʔɑntˈʔiˈɒɒdnʔeŋ ˈi kʁˈʔɑft, ʋˈes ˌaŋtɐ̯ʔʌpʁɛnˈʔœʔʌn ˈɛɐ̯ mˈɛðlɛm ˈa ˈʔen ˌɒɡanˌʔisaʃˈʔon."
+    },
+    {
+      "text": "Kan jeg få mononukleose mere end én gang?",
+      "kind": "heldout",
+      "phonemes": "kˈan jˈɑj fˈɒ mˈʔonʔonˌʔuklʔeˌosə mˈeɐ̯ ˈɛn ˈʔen ɡˈʔɑŋʔ"
+    },
+    {
+      "text": "Du kan kun klage over forhold, der ligger maksimalt fem år tilbage fra den dag, du indsender klagen digitalt til Styrelsen for Patientklager.",
+      "kind": "heldout",
+      "phonemes": "dˈu kˈan kˈɔn klˈajə ˈɒwʔʌ fˈɒhʔʌl, dˈɛɐ̯ lˈʔeɡʔʌ mˌʔɑksʔimˈalt fˈɛm ˈɒ telbˈajə fʁˈɑ dˈɛn dˈaj, dˈu ˈʔensɛnˌʔʌ klˈaj-ən dˌʔiɡʔitˈalt tˈʔel stˈyʔʌlsən fˈʌ pˈaʃɛntklˌajʌ."
+    }
+  ]
+}

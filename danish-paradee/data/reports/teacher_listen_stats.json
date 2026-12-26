@@ -1,0 +1,9 @@
+{
+  "count": 200,
+  "sr_ok": true,
+  "mean_seconds": 3.76,
+  "mean_rms": 0.06312813514843583,
+  "clipped": 0,
+  "near_silent": 0,
+  "silent_files": []
+}
