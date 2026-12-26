@@ -6,7 +6,7 @@ This folder holds the training project. The live page stays at the repo root.
 
 ## Status
 
-M1-M5 are complete. The Danish student vhead scores UTMOS 3.65 against teacher 3.91 on 8 held-out sentences. Export is next.
+M1-M6 are complete. INT8 Danish Paradee is 8.49 MB. T-tek integration is next.
 
 ## Pins
 
