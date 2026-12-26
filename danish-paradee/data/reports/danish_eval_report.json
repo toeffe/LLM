@@ -1,0 +1,67 @@
+{
+  "synth": {
+    "count": 229,
+    "audio_s": 947.6500000000003,
+    "synth_s": 16.925920900102938,
+    "rtf": 0.017860941170371902
+  },
+  "sizes": {
+    "int8_bytes": 8489132,
+    "g2p_encoder_bytes": 2143757,
+    "g2p_decoder_bytes": 1150071
+  },
+  "asr": {
+    "model": "syvai/hviske-v5.3",
+    "wer": 0.20730897009966778,
+    "samples": [
+      {
+        "text": "Hej, hvordan har du det i dag?",
+        "asr": "Hej hvordan har du det i dag"
+      },
+      {
+        "text": "Jeg har det godt, tak. Hvad med dig?",
+        "asr": "Jeg har det godt tak hvad med dig"
+      },
+      {
+        "text": "Kan du hjælpe mig med at finde stationen?",
+        "asr": "Kan du hjælpe mig med at finde stationen"
+      },
+      {
+        "text": "Ja, den ligger lige om hjørnet ved cafeen.",
+        "asr": "Ja den ligger lige om hjørnet ved Karreen"
+      },
+      {
+        "text": "Hvornår kører det næste tog til Aarhus?",
+        "asr": "Hvornår kører det næste tog til Aarhus"
+      },
+      {
+        "text": "Det kører om tyve minutter fra perron tre.",
+        "asr": "Det kører om 20 minutter fra pern 3"
+      },
+      {
+        "text": "Undskyld, jeg forstod ikke, hvad du sagde.",
+        "asr": "Undskyld jeg forstod ikke hvad du sagde"
+      },
+      {
+        "text": "Jeg gentager det gerne en gang til.",
+        "asr": "Jeg gentager det gerne en gang til"
+      },
+      {
+        "text": "Skal vi mødes i morgen efter arbejde?",
+        "asr": "Skal vi mødes i morgen efter arbejde"
+      },
+      {
+        "text": "Det passer fint, hvis det bliver efter klokken fem.",
+        "asr": "Det passer fint hvis det bliver efter klokken 5"
+      },
+      {
+        "text": "Jeg ringer, når jeg er på vej.",
+        "asr": "Jeg ringer når jeg er på vej"
+      },
+      {
+        "text": "Husk at tage nøglen med, døren smækker.",
+        "asr": "Husk at tage nøglen med Dørn Smekker"
+      }
+    ]
+  }
+}

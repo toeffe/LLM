@@ -6,7 +6,9 @@ This folder holds the training project. The live page stays at the repo root.
 
 ## Status
 
-M1-M6 are complete. INT8 Danish Paradee is 8.49 MB. T-tek integration is next.
+M1-M8 are complete. INT8 Danish Paradee is 8.49 MB. T-tek voice: Mic · Danish.
+
+Eval summary: `docs/eval-report.md`.
 
 ## Pins
 
@@ -21,6 +23,8 @@ See `configs/pins.json`.
 - `docs/teacher-gate.md`
 - `docs/student-gate.md`
 - `docs/export-gate.md`
+- `docs/ttek-danish-backend.md`
+- `docs/eval-report.md`
 
 ## Layout
 

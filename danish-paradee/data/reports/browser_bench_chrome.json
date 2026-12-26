@@ -1,0 +1,15 @@
+{
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.36.4 Chrome/150.0.7871.250 Electron/43.8.9 Safari/537.36",
+  "sentence": "Hej, hvordan har du det i dag?",
+  "times_ms": [
+    162.27500000596046,
+    162.02500000596046,
+    162.78499999642372,
+    163.64499999582767,
+    163.40499998629093
+  ],
+  "mean_ms": 162.82699999809265,
+  "wav_bytes": 150044,
+  "seconds": 3.125,
+  "rtf": 0.05210463999938964
+}

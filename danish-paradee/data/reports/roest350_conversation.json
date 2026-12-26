@@ -1,0 +1,114 @@
+{
+  "count": 15,
+  "audio_s": 47.96000000000001,
+  "synth_s": 77.19301289999567,
+  "rtf": 1.6095290429523696,
+  "sr": 24000,
+  "items": [
+    {
+      "i": 1,
+      "text": "Hej, hvordan har du det i dag?",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\01.wav",
+      "seconds": 2.48,
+      "synth_s": 4.754465799996979
+    },
+    {
+      "i": 2,
+      "text": "Jeg har det godt, tak. Hvad med dig?",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\02.wav",
+      "seconds": 3.0,
+      "synth_s": 5.007357800001046
+    },
+    {
+      "i": 3,
+      "text": "Kan du hjælpe mig med at finde stationen?",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\03.wav",
+      "seconds": 2.96,
+      "synth_s": 5.11322790000122
+    },
+    {
+      "i": 4,
+      "text": "Ja, den ligger lige om hjørnet ved cafeen.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\04.wav",
+      "seconds": 3.44,
+      "synth_s": 5.634086900012335
+    },
+    {
+      "i": 5,
+      "text": "Hvornår kører det næste tog til Aarhus?",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\05.wav",
+      "seconds": 2.88,
+      "synth_s": 4.639193499999237
+    },
+    {
+      "i": 6,
+      "text": "Det kører om tyve minutter fra perron tre.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\06.wav",
+      "seconds": 3.8,
+      "synth_s": 5.951597499995842
+    },
+    {
+      "i": 7,
+      "text": "Undskyld, jeg forstod ikke, hvad du sagde.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\07.wav",
+      "seconds": 3.04,
+      "synth_s": 4.994861400002264
+    },
+    {
+      "i": 8,
+      "text": "Jeg gentager det gerne en gang til.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\08.wav",
+      "seconds": 3.2,
+      "synth_s": 4.964347999994061
+    },
+    {
+      "i": 9,
+      "text": "Skal vi mødes i morgen efter arbejde?",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\09.wav",
+      "seconds": 3.16,
+      "synth_s": 4.799425299992436
+    },
+    {
+      "i": 10,
+      "text": "Det passer fint, hvis det bliver efter klokken fem.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\10.wav",
+      "seconds": 3.68,
+      "synth_s": 5.742142500006594
+    },
+    {
+      "i": 11,
+      "text": "Jeg ringer, når jeg er på vej.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\11.wav",
+      "seconds": 2.6,
+      "synth_s": 4.409852099997806
+    },
+    {
+      "i": 12,
+      "text": "Husk at tage nøglen med, døren smækker.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\12.wav",
+      "seconds": 3.72,
+      "synth_s": 5.767000099993311
+    },
+    {
+      "i": 13,
+      "text": "Vi ses senere. Pas på dig selv.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\13.wav",
+      "seconds": 3.6,
+      "synth_s": 5.576738500007195
+    },
+    {
+      "i": 14,
+      "text": "Tak for hjælpen. Det var virkelig rart.",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\14.wav",
+      "seconds": 3.24,
+      "synth_s": 4.941648799998802
+    },
+    {
+      "i": 15,
+      "text": "Må jeg stille et kort spørgsmål?",
+      "wav": "E:\\Projects\\minimind-browser\\danish-paradee\\data\\listen\\roest350\\15.wav",
+      "seconds": 3.16,
+      "synth_s": 4.897066799996537
+    }
+  ]
+}

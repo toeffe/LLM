@@ -16,7 +16,11 @@ danish-paradee/student/models/
 danish-paradee/student/out/
 danish-paradee/student/scripts/
 danish-paradee/**/.venv/
+danish-paradee/.venv/
 danish-paradee/.venv-train/
+danish-paradee/.venv-roest/
+danish-paradee/data/baselines/
+danish-paradee/data/ff-bench-profile/
 danish-paradee/node_modules/
 danish-paradee/package-lock.json
 danish-paradee/package.json

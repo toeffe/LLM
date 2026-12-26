@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <title>Danish Paradee bench</title>
+</head>
+<body>
+<pre id="out">running</pre>
+<script type="module">
+const out = document.getElementById('out');
+const sentence = 'Hej, hvordan har du det i dag?';
+try {
+  const { initialize, speak } = await import('/vendor/speech/danish/tts.js');
+  await initialize();
+  await speak(sentence);
+  const times = [];
+  let seconds = 0;
+  let bytes = 0;
+  for (let i = 0; i < 5; i++) {
+    const t0 = performance.now();
+    const { blob } = await speak(sentence);
+    times.push(performance.now() - t0);
+    const buf = await blob.arrayBuffer();
+    bytes = buf.byteLength;
+    seconds = (bytes - 44) / 2 / 24000;
+  }
+  const mean = times.reduce((a, b) => a + b, 0) / times.length;
+  const payload = {
+    ua: navigator.userAgent,
+    sentence,
+    times_ms: times,
+    mean_ms: mean,
+    wav_bytes: bytes,
+    seconds,
+    rtf: (mean / 1000) / seconds,
+  };
+  out.textContent = JSON.stringify(payload, null, 2);
+  await fetch('http://127.0.0.1:8081/result', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+  });
+} catch (err) {
+  const payload = { error: String(err && err.stack || err), ua: navigator.userAgent };
+  out.textContent = JSON.stringify(payload, null, 2);
+  try {
+    await fetch('http://127.0.0.1:8081/result', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+  } catch (_) {}
+}
+</script>
+</body>
+</html>

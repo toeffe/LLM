@@ -1,0 +1,271 @@
+{
+  "asr_model": "syvai/hviske-v5.3",
+  "danish_paradee_kinds": {
+    "conversation": {
+      "n": 15,
+      "wer": 0.06363636363636363
+    },
+    "long": {
+      "n": 5,
+      "wer": 0.05405405405405406
+    },
+    "vowels": {
+      "n": 8,
+      "wer": 0.018867924528301886
+    },
+    "stod": {
+      "n": 8,
+      "wer": 0.06666666666666667
+    },
+    "clusters": {
+      "n": 8,
+      "wer": 0.08823529411764706
+    },
+    "names": {
+      "n": 8,
+      "wer": 0.022727272727272728
+    },
+    "dates": {
+      "n": 8,
+      "wer": 0.045454545454545456
+    },
+    "times": {
+      "n": 8,
+      "wer": 0.23076923076923078
+    },
+    "currency": {
+      "n": 8,
+      "wer": 0.2553191489361702
+    },
+    "numbers": {
+      "n": 8,
+      "wer": 0.08888888888888889
+    },
+    "loanwords": {
+      "n": 10,
+      "wer": 0.1111111111111111
+    },
+    "heldout": {
+      "n": 135,
+      "wer": 0.2935153583617747
+    },
+    "overall": {
+      "n": 229,
+      "wer": 0.20730897009966778
+    }
+  },
+  "conversation_n": 15,
+  "danish_paradee_conversation_wer": 0.06363636363636363,
+  "roest350_conversation_wer": 0.1,
+  "english_paradee_conversation_wer": 0.8090909090909091,
+  "roest350": {
+    "rtf": 1.6095290429523696,
+    "sr": 24000,
+    "items": [
+      {
+        "text": "Hej, hvordan har du det i dag?",
+        "asr": "Hej hvordan har du det i dag"
+      },
+      {
+        "text": "Jeg har det godt, tak. Hvad med dig?",
+        "asr": "Jeg har det godt tak hvad med dig"
+      },
+      {
+        "text": "Kan du hjælpe mig med at finde stationen?",
+        "asr": "Kan du hjælpe mig med at finde stationen"
+      },
+      {
+        "text": "Ja, den ligger lige om hjørnet ved cafeen.",
+        "asr": "Ja den ligger lige om hjørnet ved cafeen"
+      },
+      {
+        "text": "Hvornår kører det næste tog til Aarhus?",
+        "asr": "Hvornår kører det næste tog til Aarhus"
+      },
+      {
+        "text": "Det kører om tyve minutter fra perron tre.",
+        "asr": "Det kører om 20 minutter fra perron 3"
+      },
+      {
+        "text": "Undskyld, jeg forstod ikke, hvad du sagde.",
+        "asr": "Undskyld jeg forstod ikke hvad du sagde"
+      },
+      {
+        "text": "Jeg gentager det gerne en gang til.",
+        "asr": "Jeg gentager det gerne en gang til"
+      },
+      {
+        "text": "Skal vi mødes i morgen efter arbejde?",
+        "asr": "Skal vi mødes i morgen efter arbejde"
+      },
+      {
+        "text": "Det passer fint, hvis det bliver efter klokken fem.",
+        "asr": "Det passer fint hvis det bliver efter klokken 5"
+      },
+      {
+        "text": "Jeg ringer, når jeg er på vej.",
+        "asr": "Jeg tænker når jeg er på vej"
+      },
+      {
+        "text": "Husk at tage nøglen med, døren smækker.",
+        "asr": "Hun skal tage nøglen med Daens makker"
+      },
+      {
+        "text": "Vi ses senere. Pas på dig selv.",
+        "asr": "Vi ses senere og passer på dig selv"
+      },
+      {
+        "text": "Tak for hjælpen. Det var virkelig rart.",
+        "asr": "Tak for hjælpen Det var virkelig hårdt"
+      },
+      {
+        "text": "Må jeg stille et kort spørgsmål?",
+        "asr": "Må jeg stille et kort spørgsmål"
+      }
+    ]
+  },
+  "english_paradee": {
+    "rtf": 0.03718471907622192,
+    "phoneme_chars_kept": 649,
+    "phoneme_chars_dropped": 0,
+    "items": [
+      {
+        "text": "Hej, hvordan har du det i dag?",
+        "asr": "Hedge Edgeford and her do that i dad",
+        "phonemes": "hˈɛʤ ˈAʧvˈɔɹdən hˈɑɹ dˈu dˈɛt ˈI dˈæɡ"
+      },
+      {
+        "text": "Jeg har det godt, tak. Hvad med dig?",
+        "asr": "Jack har dad godt tag Edge fad med dig",
+        "phonemes": "ʤˈɛɡ hˈɑɹ dˈɛt ɡˈɑt tˈæk ˈAʧvˈæd mˈɛd dˈɪɡ"
+      },
+      {
+        "text": "Kan du hjælpe mig med at finde stationen?",
+        "asr": "Can Do It Shall Be Meg Mat at Find Stationen",
+        "phonemes": "kˈæn dˈu ˈAʧjˈAlp mˈɪɡ mˈɛd æt fˈInd stˈAʃənən"
+      },
+      {
+        "text": "Ja, den ligger lige om hjørnet ved cafeen.",
+        "asr": "Ja den ligger leicht om et sådan et værd cafeen",
+        "phonemes": "jˈɑ dˈɛn lˈɪɡəɹ lˈIʤ ˈɑm ˈAʧʤˈɔɹnɪt vˈɛd kˈæfin"
+      },
+      {
+        "text": "Hvornår kører det næste tog til Aarhus?",
+        "asr": "H1Ocorer Det nystag til Arras",
+        "phonemes": "ˈAʧvˈɔɹnɑɹ kˈɔɹəɹ dˈɛt nˈist tˈɑɡ tˈɪl ˈɑɹhəs"
+      },
+      {
+        "text": "Det kører om tyve minutter fra perron tre.",
+        "asr": "Decorum on 5 Minutter Fra Parentry",
+        "phonemes": "dˈɛt kˈɔɹəɹɹ ˈɑm tˈIv mˈɪnɪTəɹ fɹˈɑ pˈɛɹən tɹˈi"
+      },
+      {
+        "text": "Undskyld, jeg forstod ikke, hvad du sagde.",
+        "asr": "Unskilled Jack forstår ikke hvad du sagde",
+        "phonemes": "ʌndskˈɪld ʤˈɛɡ fɔɹstˈɑd ˈɪk ˈAʧvˈæd dˈu sˈæɡd"
+      },
+      {
+        "text": "Jeg gentager det gerne en gang til.",
+        "asr": "Jack Gentleman Death Journal and Gangtale",
+        "phonemes": "ʤˈɛɡ ʤˈɛntɪʤəɹ dˈɛt ʤˈɜɹn ˈɛn ɡˈæŋ tˈɪl"
+      },
+      {
+        "text": "Skal vi mødes i morgen efter arbejde?",
+        "asr": "Scal Romance 6 Mods I Morgan after Ar badged",
+        "phonemes": "skˈæl ɹˌOmən sˈɪks mˈɑdz ˈI mˈɔɹʤən ˈɛftəɹɹ ˈɑɹbɛʤd"
+      },
+      {
+        "text": "Det passer fint, hvis det bliver efter klokken fem.",
+        "asr": "That Passer Fined Age Fest That Bliver After Clock Enfam",
+        "phonemes": "dˈɛt pˈæsəɹ fˈɪnt ˈAʧvˈɪs dˈɛt blˈɪvəɹɹ ˈɛftəɹ klˈɑkən fˈɛm"
+      },
+      {
+        "text": "Jeg ringer, når jeg er på vej.",
+        "asr": "Jeg ringer nar jeg gør pave",
+        "phonemes": "ʤˈɛɡ ɹˈɪŋəɹ nˈɑɹ ʤˈɛɡ ˈɜɹ pˈɑ vˈA"
+      },
+      {
+        "text": "Husk at tage nøglen med, døren smækker.",
+        "asr": "Husketagen Knucklen med Doran Schmecker",
+        "phonemes": "hˈʌsk æt tˈAʤ nˈɑɡlən mˈɛd dˈɔɹən smˈikəɹ"
+      },
+      {
+        "text": "Vi ses senere. Pas på dig selv.",
+        "asr": "Vice er at sende pas på digtsalve",
+        "phonemes": "vˈI sˈɛᵻz sˈɛnəɹ pˈæs pˈɑ dˈɪɡ sˈɛlv"
+      },
+      {
+        "text": "Tak for hjælpen. Det var virkelig rart.",
+        "asr": "Thank you for helping me. That was really great",
+        "phonemes": "tˈæk fɔɹ ˈAʧjˈAlpən dˈɛt vˈɑɹ vˈɜɹkɪlˌɪɡ ɹˈɑɹt"
+      },
+      {
+        "text": "Må jeg stille et kort spørgsmål?",
+        "asr": "Majak Still er et kort spørgsmål",
+        "phonemes": "mˈɑ ʤˈɛɡ stˈɪl ˈɛt kˈɔɹt spˈɔɹɡsmᵊl"
+      }
+    ]
+  },
+  "danish_paradee_conversation": [
+    {
+      "text": "Hej, hvordan har du det i dag?",
+      "asr": "Hej hvordan har du det i dag"
+    },
+    {
+      "text": "Jeg har det godt, tak. Hvad med dig?",
+      "asr": "Jeg har det godt tak hvad med dig"
+    },
+    {
+      "text": "Kan du hjælpe mig med at finde stationen?",
+      "asr": "Kan du hjælpe mig med at finde stationen"
+    },
+    {
+      "text": "Ja, den ligger lige om hjørnet ved cafeen.",
+      "asr": "Ja den ligger lige om hjørnet ved Karreen"
+    },
+    {
+      "text": "Hvornår kører det næste tog til Aarhus?",
+      "asr": "Hvornår kører det næste tog til Aarhus"
+    },
+    {
+      "text": "Det kører om tyve minutter fra perron tre.",
+      "asr": "Det kører om 20 minutter fra pern 3"
+    },
+    {
+      "text": "Undskyld, jeg forstod ikke, hvad du sagde.",
+      "asr": "Undskyld jeg forstod ikke hvad du sagde"
+    },
+    {
+      "text": "Jeg gentager det gerne en gang til.",
+      "asr": "Jeg gentager det gerne en gang til"
+    },
+    {
+      "text": "Skal vi mødes i morgen efter arbejde?",
+      "asr": "Skal vi mødes i morgen efter arbejde"
+    },
+    {
+      "text": "Det passer fint, hvis det bliver efter klokken fem.",
+      "asr": "Det passer fint hvis det bliver efter klokken 5"
+    },
+    {
+      "text": "Jeg ringer, når jeg er på vej.",
+      "asr": "Jeg ringer når jeg er på vej"
+    },
+    {
+      "text": "Husk at tage nøglen med, døren smækker.",
+      "asr": "Husk at tage nøglen med Dørn Smekker"
+    },
+    {
+      "text": "Vi ses senere. Pas på dig selv.",
+      "asr": "Vi ses senere Pas på dig selv"
+    },
+    {
+      "text": "Tak for hjælpen. Det var virkelig rart.",
+      "asr": "Tak for hjælpen det var virkelig rart"
+    },
+    {
+      "text": "Må jeg stille et kort spørgsmål?",
+      "asr": "Må jeg stille et kort spørgsmål"
+    }
+  ]
+}

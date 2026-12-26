@@ -1,0 +1,16 @@
+{
+  "fp32": {
+    "file": "paradee_da_fp32.onnx",
+    "bytes": 34806162,
+    "samples": 45600,
+    "seconds": 1.9,
+    "peak": 0.386059433221817
+  },
+  "int8": {
+    "file": "paradee_da_int8.onnx",
+    "bytes": 8489132,
+    "samples": 45600,
+    "seconds": 1.9,
+    "peak": 0.3378481864929199
+  }
+}
