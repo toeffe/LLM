@@ -6,7 +6,7 @@ This folder holds the training project. The live page stays at the repo root.
 
 ## Status
 
-M1-M3 are complete. The Danish Kokoro teacher emits Paradee intermediates for 9026 sentences. Student distillation is running on CUDA.
+M1-M5 are complete. The Danish student vhead scores UTMOS 3.65 against teacher 3.91 on 8 held-out sentences. Export is next.
 
 ## Pins
 
@@ -19,6 +19,7 @@ See `configs/pins.json`.
 - `docs/ttek-integration-audit.md`
 - `docs/speaker-selection.md`
 - `docs/teacher-gate.md`
+- `docs/student-gate.md`
 
 ## Layout
 

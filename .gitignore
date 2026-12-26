@@ -13,6 +13,8 @@ danish-paradee/data/distill/
 danish-paradee/student/data/
 danish-paradee/student/checkpoints/
 danish-paradee/student/models/
+danish-paradee/student/out/
+danish-paradee/student/scripts/
 danish-paradee/**/.venv/
 danish-paradee/.venv-train/
 danish-paradee/node_modules/
